@@ -68,6 +68,17 @@
    "guide": true
   },
   {
+   "key": "bio-12-1",
+   "subject": "الأحياء",
+   "grade": 12,
+   "semester": 1,
+   "title": "الأحياء، الصف الثاني عشر، الفصل الدراسي الأول (منهج سلطنة عُمان، سلسلة كامبريدج)",
+   "folder": "lessons/bio-12-1",
+   "lessons": 25,
+   "activity": true,
+   "guide": true
+  },
+  {
    "key": "chem-12-1",
    "subject": "الكيمياء",
    "grade": 12,
