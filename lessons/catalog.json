@@ -24,6 +24,17 @@
    "guide": false
   },
   {
+   "key": "english-10-1",
+   "subject": "اللغة الإنجليزية",
+   "grade": 10,
+   "semester": 1,
+   "title": "اللغة الإنجليزية English for Me 10A، الصف العاشر، الفصل الدراسي الأول",
+   "folder": "lessons/english-10-1",
+   "lessons": 20,
+   "activity": true,
+   "guide": false
+  },
+  {
    "key": "math-10-1",
    "subject": "الرياضيات",
    "grade": 10,

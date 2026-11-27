@@ -1,0 +1,319 @@
+{
+ "subject": "english",
+ "grade": 10,
+ "semester": 1,
+ "title": "اللغة الإنجليزية English for Me 10A، الصف العاشر، الفصل الدراسي الأول",
+ "edition": "English for Me 10A، Classbook وSkills Book طبعة 2026 (بوابة الوزارة)",
+ "pdf_offsets": {
+  "student": 14,
+  "activity": 11
+ },
+ "note": "كتب اللغة الإنجليزية بلا دروس مرقّمة؛ كل وحدة (١١ صفحة في Classbook) مقسومة إلى خمسة أقسام ثابتة بعناوين صفحاتها، فاعتُبر كل قسم درساً: Reading and Understanding (مع صفحة افتتاح الوحدة)، Grammar and Vocabulary، Listening and Speaking، Writing، Project. صفحات Skills Book المقابلة بالعنوان نفسه؛ ومع Writing صفحتا Writing Plan وWriting Reference للوحدة، ومع Project صفحتا Review. خريطة الحضارات القديمة (Skills Book ص ٤٣) مع ٤-١. لا يوجد دليل معلّم للفصل الأول في أفدني (يوجد دليل الفصل الثاني). مستبعَد: Word Lists وGrammar Reference العامة.",
+ "page_numbers": "أرقام مطبوعة",
+ "units": {
+  "١": "New Media",
+  "٢": "Climate Change",
+  "٣": "Renewable Energy",
+  "٤": "Civilisation"
+ },
+ "lessons": [
+  {
+   "code": "١-١",
+   "title": "New Media: Reading and Understanding",
+   "unit": "New Media",
+   "book_pages": [
+    1,
+    2,
+    3
+   ],
+   "activity_printed_pages": [
+    2,
+    3
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "١-٢",
+   "title": "New Media: Grammar and Vocabulary",
+   "unit": "New Media",
+   "book_pages": [
+    4,
+    5
+   ],
+   "activity_printed_pages": [
+    4,
+    5
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "١-٣",
+   "title": "New Media: Listening and Speaking",
+   "unit": "New Media",
+   "book_pages": [
+    6,
+    7
+   ],
+   "activity_printed_pages": [
+    6,
+    7
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "١-٤",
+   "title": "New Media: Writing",
+   "unit": "New Media",
+   "book_pages": [
+    8,
+    9
+   ],
+   "activity_printed_pages": [
+    8,
+    9,
+    44,
+    54,
+    55
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "١-٥",
+   "title": "New Media: Project",
+   "unit": "New Media",
+   "book_pages": [
+    10,
+    11
+   ],
+   "activity_printed_pages": [
+    10,
+    11
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "٢-١",
+   "title": "Climate Change: Reading and Understanding",
+   "unit": "Climate Change",
+   "book_pages": [
+    13,
+    14,
+    15
+   ],
+   "activity_printed_pages": [
+    12,
+    13
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "٢-٢",
+   "title": "Climate Change: Grammar and Vocabulary",
+   "unit": "Climate Change",
+   "book_pages": [
+    16,
+    17
+   ],
+   "activity_printed_pages": [
+    14,
+    15
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "٢-٣",
+   "title": "Climate Change: Listening and Speaking",
+   "unit": "Climate Change",
+   "book_pages": [
+    18,
+    19
+   ],
+   "activity_printed_pages": [
+    16,
+    17
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "٢-٤",
+   "title": "Climate Change: Writing",
+   "unit": "Climate Change",
+   "book_pages": [
+    20,
+    21
+   ],
+   "activity_printed_pages": [
+    18,
+    19,
+    45,
+    56,
+    57
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "٢-٥",
+   "title": "Climate Change: Project",
+   "unit": "Climate Change",
+   "book_pages": [
+    22,
+    23
+   ],
+   "activity_printed_pages": [
+    20,
+    21
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "٣-١",
+   "title": "Renewable Energy: Reading and Understanding",
+   "unit": "Renewable Energy",
+   "book_pages": [
+    25,
+    26,
+    27
+   ],
+   "activity_printed_pages": [
+    22,
+    23
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "٣-٢",
+   "title": "Renewable Energy: Grammar and Vocabulary",
+   "unit": "Renewable Energy",
+   "book_pages": [
+    28,
+    29
+   ],
+   "activity_printed_pages": [
+    24,
+    25
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "٣-٣",
+   "title": "Renewable Energy: Listening and Speaking",
+   "unit": "Renewable Energy",
+   "book_pages": [
+    30,
+    31
+   ],
+   "activity_printed_pages": [
+    26,
+    27
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "٣-٤",
+   "title": "Renewable Energy: Writing",
+   "unit": "Renewable Energy",
+   "book_pages": [
+    32,
+    33
+   ],
+   "activity_printed_pages": [
+    28,
+    29,
+    46,
+    58,
+    59
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "٣-٥",
+   "title": "Renewable Energy: Project",
+   "unit": "Renewable Energy",
+   "book_pages": [
+    34,
+    35
+   ],
+   "activity_printed_pages": [
+    30,
+    31
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "٤-١",
+   "title": "Civilisation: Reading and Understanding",
+   "unit": "Civilisation",
+   "book_pages": [
+    37,
+    38,
+    39
+   ],
+   "activity_printed_pages": [
+    32,
+    33,
+    43
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "٤-٢",
+   "title": "Civilisation: Grammar and Vocabulary",
+   "unit": "Civilisation",
+   "book_pages": [
+    40,
+    41
+   ],
+   "activity_printed_pages": [
+    34,
+    35
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "٤-٣",
+   "title": "Civilisation: Listening and Speaking",
+   "unit": "Civilisation",
+   "book_pages": [
+    42,
+    43
+   ],
+   "activity_printed_pages": [
+    36,
+    37
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "٤-٤",
+   "title": "Civilisation: Writing",
+   "unit": "Civilisation",
+   "book_pages": [
+    44,
+    45
+   ],
+   "activity_printed_pages": [
+    38,
+    39,
+    47,
+    60,
+    61
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "٤-٥",
+   "title": "Civilisation: Project",
+   "unit": "Civilisation",
+   "book_pages": [
+    46,
+    47
+   ],
+   "activity_printed_pages": [
+    40,
+    41
+   ],
+   "guide_pages": []
+  }
+ ],
+ "verified": "٢٠٢٦-١١-٢٧: نظرتُ في لوحات الكتابين كاملين، وفي صور أول صفحة من الأقسام ١-١ و٢-٤ و٤-٢ و٤-٥ في الكتابين (عنوان القسم ورقم الصفحة المطبوع)؛ بنية الوحدات الأربع ثابتة وتحقّقت من عناوين الأقسام في النص؛ لا دليل معلّم؛ التقطيع الكامل بلا تنبيهات."
+}

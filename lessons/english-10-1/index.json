@@ -1,0 +1,367 @@
+{
+ "subject": "english",
+ "grade": 10,
+ "semester": 1,
+ "title": "اللغة الإنجليزية English for Me 10A، الصف العاشر، الفصل الدراسي الأول",
+ "edition": "English for Me 10A، Classbook وSkills Book طبعة 2026 (بوابة الوزارة)",
+ "page_numbers": "أرقام مطبوعة",
+ "lessons": [
+  {
+   "code": "١-١",
+   "title": "New Media: Reading and Understanding",
+   "unit": "New Media",
+   "sessions": null,
+   "file": "١-١ New Media Reading and Understanding/صفحات-الدرس.pdf",
+   "pages": 5,
+   "size_mb": 6.29,
+   "book_pages": [
+    1,
+    2,
+    3
+   ],
+   "activity_printed_pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "code": "١-٢",
+   "title": "New Media: Grammar and Vocabulary",
+   "unit": "New Media",
+   "sessions": null,
+   "file": "١-٢ New Media Grammar and Vocabulary/صفحات-الدرس.pdf",
+   "pages": 4,
+   "size_mb": 2.17,
+   "book_pages": [
+    4,
+    5
+   ],
+   "activity_printed_pages": [
+    4,
+    5
+   ]
+  },
+  {
+   "code": "١-٣",
+   "title": "New Media: Listening and Speaking",
+   "unit": "New Media",
+   "sessions": null,
+   "file": "١-٣ New Media Listening and Speaking/صفحات-الدرس.pdf",
+   "pages": 4,
+   "size_mb": 2.21,
+   "book_pages": [
+    6,
+    7
+   ],
+   "activity_printed_pages": [
+    6,
+    7
+   ]
+  },
+  {
+   "code": "١-٤",
+   "title": "New Media: Writing",
+   "unit": "New Media",
+   "sessions": null,
+   "file": "١-٤ New Media Writing/صفحات-الدرس.pdf",
+   "pages": 7,
+   "size_mb": 4.94,
+   "book_pages": [
+    8,
+    9
+   ],
+   "activity_printed_pages": [
+    8,
+    9,
+    44,
+    54,
+    55
+   ]
+  },
+  {
+   "code": "١-٥",
+   "title": "New Media: Project",
+   "unit": "New Media",
+   "sessions": null,
+   "file": "١-٥ New Media Project/صفحات-الدرس.pdf",
+   "pages": 4,
+   "size_mb": 2.3,
+   "book_pages": [
+    10,
+    11
+   ],
+   "activity_printed_pages": [
+    10,
+    11
+   ]
+  },
+  {
+   "code": "٢-١",
+   "title": "Climate Change: Reading and Understanding",
+   "unit": "Climate Change",
+   "sessions": null,
+   "file": "٢-١ Climate Change Reading and Understanding/صفحات-الدرس.pdf",
+   "pages": 5,
+   "size_mb": 3.26,
+   "book_pages": [
+    13,
+    14,
+    15
+   ],
+   "activity_printed_pages": [
+    12,
+    13
+   ]
+  },
+  {
+   "code": "٢-٢",
+   "title": "Climate Change: Grammar and Vocabulary",
+   "unit": "Climate Change",
+   "sessions": null,
+   "file": "٢-٢ Climate Change Grammar and Vocabulary/صفحات-الدرس.pdf",
+   "pages": 4,
+   "size_mb": 9.3,
+   "book_pages": [
+    16,
+    17
+   ],
+   "activity_printed_pages": [
+    14,
+    15
+   ]
+  },
+  {
+   "code": "٢-٣",
+   "title": "Climate Change: Listening and Speaking",
+   "unit": "Climate Change",
+   "sessions": null,
+   "file": "٢-٣ Climate Change Listening and Speaking/صفحات-الدرس.pdf",
+   "pages": 4,
+   "size_mb": 2.49,
+   "book_pages": [
+    18,
+    19
+   ],
+   "activity_printed_pages": [
+    16,
+    17
+   ]
+  },
+  {
+   "code": "٢-٤",
+   "title": "Climate Change: Writing",
+   "unit": "Climate Change",
+   "sessions": null,
+   "file": "٢-٤ Climate Change Writing/صفحات-الدرس.pdf",
+   "pages": 7,
+   "size_mb": 5.16,
+   "book_pages": [
+    20,
+    21
+   ],
+   "activity_printed_pages": [
+    18,
+    19,
+    45,
+    56,
+    57
+   ]
+  },
+  {
+   "code": "٢-٥",
+   "title": "Climate Change: Project",
+   "unit": "Climate Change",
+   "sessions": null,
+   "file": "٢-٥ Climate Change Project/صفحات-الدرس.pdf",
+   "pages": 4,
+   "size_mb": 4.7,
+   "book_pages": [
+    22,
+    23
+   ],
+   "activity_printed_pages": [
+    20,
+    21
+   ]
+  },
+  {
+   "code": "٣-١",
+   "title": "Renewable Energy: Reading and Understanding",
+   "unit": "Renewable Energy",
+   "sessions": null,
+   "file": "٣-١ Renewable Energy Reading and Understanding/صفحات-الدرس.pdf",
+   "pages": 5,
+   "size_mb": 2.88,
+   "book_pages": [
+    25,
+    26,
+    27
+   ],
+   "activity_printed_pages": [
+    22,
+    23
+   ]
+  },
+  {
+   "code": "٣-٢",
+   "title": "Renewable Energy: Grammar and Vocabulary",
+   "unit": "Renewable Energy",
+   "sessions": null,
+   "file": "٣-٢ Renewable Energy Grammar and Vocabulary/صفحات-الدرس.pdf",
+   "pages": 4,
+   "size_mb": 2.48,
+   "book_pages": [
+    28,
+    29
+   ],
+   "activity_printed_pages": [
+    24,
+    25
+   ]
+  },
+  {
+   "code": "٣-٣",
+   "title": "Renewable Energy: Listening and Speaking",
+   "unit": "Renewable Energy",
+   "sessions": null,
+   "file": "٣-٣ Renewable Energy Listening and Speaking/صفحات-الدرس.pdf",
+   "pages": 4,
+   "size_mb": 2.22,
+   "book_pages": [
+    30,
+    31
+   ],
+   "activity_printed_pages": [
+    26,
+    27
+   ]
+  },
+  {
+   "code": "٣-٤",
+   "title": "Renewable Energy: Writing",
+   "unit": "Renewable Energy",
+   "sessions": null,
+   "file": "٣-٤ Renewable Energy Writing/صفحات-الدرس.pdf",
+   "pages": 7,
+   "size_mb": 3.71,
+   "book_pages": [
+    32,
+    33
+   ],
+   "activity_printed_pages": [
+    28,
+    29,
+    46,
+    58,
+    59
+   ]
+  },
+  {
+   "code": "٣-٥",
+   "title": "Renewable Energy: Project",
+   "unit": "Renewable Energy",
+   "sessions": null,
+   "file": "٣-٥ Renewable Energy Project/صفحات-الدرس.pdf",
+   "pages": 4,
+   "size_mb": 3.75,
+   "book_pages": [
+    34,
+    35
+   ],
+   "activity_printed_pages": [
+    30,
+    31
+   ]
+  },
+  {
+   "code": "٤-١",
+   "title": "Civilisation: Reading and Understanding",
+   "unit": "Civilisation",
+   "sessions": null,
+   "file": "٤-١ Civilisation Reading and Understanding/صفحات-الدرس.pdf",
+   "pages": 6,
+   "size_mb": 13.48,
+   "book_pages": [
+    37,
+    38,
+    39
+   ],
+   "activity_printed_pages": [
+    32,
+    33,
+    43
+   ]
+  },
+  {
+   "code": "٤-٢",
+   "title": "Civilisation: Grammar and Vocabulary",
+   "unit": "Civilisation",
+   "sessions": null,
+   "file": "٤-٢ Civilisation Grammar and Vocabulary/صفحات-الدرس.pdf",
+   "pages": 4,
+   "size_mb": 4.26,
+   "book_pages": [
+    40,
+    41
+   ],
+   "activity_printed_pages": [
+    34,
+    35
+   ]
+  },
+  {
+   "code": "٤-٣",
+   "title": "Civilisation: Listening and Speaking",
+   "unit": "Civilisation",
+   "sessions": null,
+   "file": "٤-٣ Civilisation Listening and Speaking/صفحات-الدرس.pdf",
+   "pages": 4,
+   "size_mb": 3.33,
+   "book_pages": [
+    42,
+    43
+   ],
+   "activity_printed_pages": [
+    36,
+    37
+   ]
+  },
+  {
+   "code": "٤-٤",
+   "title": "Civilisation: Writing",
+   "unit": "Civilisation",
+   "sessions": null,
+   "file": "٤-٤ Civilisation Writing/صفحات-الدرس.pdf",
+   "pages": 7,
+   "size_mb": 5.47,
+   "book_pages": [
+    44,
+    45
+   ],
+   "activity_printed_pages": [
+    38,
+    39,
+    47,
+    60,
+    61
+   ]
+  },
+  {
+   "code": "٤-٥",
+   "title": "Civilisation: Project",
+   "unit": "Civilisation",
+   "sessions": null,
+   "file": "٤-٥ Civilisation Project/صفحات-الدرس.pdf",
+   "pages": 4,
+   "size_mb": 2.19,
+   "book_pages": [
+    46,
+    47
+   ],
+   "activity_printed_pages": [
+    40,
+    41
+   ]
+  }
+ ]
+}
