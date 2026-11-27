@@ -1,0 +1,41 @@
+{
+ "_about": "كتالوج الكتب: لكل مادة وصف وفصل روابط كتاب الطالب ودليل المعلم وكتاب النشاط (إن وُجد)، وفهرسها الجاهز إن وُجد. يملؤه مقدّم الورشة. الرابط يقبل PDF مباشراً، أو Google Drive، أو صفحة أفدني. اترك الحقل null إن لم يتوفّر.",
+ "books": [
+  {
+   "key": "math-7-1",
+   "subject": "الرياضيات",
+   "grade": 7,
+   "semester": 1,
+   "source": "بوابة وزارة التربية والتعليم",
+   "student": "https://home.moe.gov.om/images/manaheg/file/Book748213.pdf",
+   "activity": "https://home.moe.gov.om/images/manaheg/file/Book547761.pdf",
+   "guide": null,
+   "index": "indexes/math-7-1.json",
+   "tested": "٢٠٢٦-١١-٢٧: نُزِّل الكتابان وقُطِّعت الدروس الـ٤٤ وتحقّق التقطيع بالنظر"
+  },
+  {
+   "key": "math-7-2",
+   "subject": "الرياضيات",
+   "grade": 7,
+   "semester": 2,
+   "source": "بوابة وزارة التربية والتعليم + أفدني",
+   "student": "https://home.moe.gov.om/images/manaheg/file/Book339733.pdf",
+   "activity": "https://home.moe.gov.om/images/manaheg/file/Book613565.pdf",
+   "guide": "https://om.afedne.com/library/file/903",
+   "index": "indexes/math-7-2.json",
+   "tested": null
+  },
+  {
+   "key": "مثال-فقه-10-1",
+   "subject": "الفقه",
+   "grade": 10,
+   "semester": 1,
+   "source": "معهد العلوم الشرعية",
+   "student": null,
+   "activity": null,
+   "guide": null,
+   "index": null,
+   "tested": null
+  }
+ ]
+}
