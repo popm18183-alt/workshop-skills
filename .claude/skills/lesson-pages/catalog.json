@@ -336,6 +336,19 @@
    "index": "indexes/it-12-1.json",
    "lessons": "lessons/it-12-1",
    "tested": "٢٠٢٦-١١-٢٧: ١٣ درساً ومشروعاً بكتاب الطالب (من أفدني لأن ملف البوابة فارغ) ودليل المعلم (نسخة Draft)؛ تحقّق التقطيع بالنظر بلا تنبيهات."
+  },
+  {
+   "key": "social-10-1",
+   "subject": "الدراسات الاجتماعية",
+   "grade": 10,
+   "semester": 1,
+   "source": "بوابة وزارة التربية والتعليم",
+   "student": "https://home.moe.gov.om/files/manaheg/ict-g10-cls10-social-p1.pdf",
+   "activity": null,
+   "guide": null,
+   "index": "indexes/social-10-1.json",
+   "lessons": "lessons/social-10-1",
+   "tested": "٢٠٢٦-١١-٢٧: ١٠ دروس بكتاب الطالب؛ لا كتاب نشاط ولا دليل معلّم متاح؛ تحقّق التقطيع بالنظر بلا تنبيهات."
   }
  ]
 }

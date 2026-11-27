@@ -68,6 +68,17 @@
    "guide": false
   },
   {
+   "key": "social-10-1",
+   "subject": "الدراسات الاجتماعية",
+   "grade": 10,
+   "semester": 1,
+   "title": "الدراسات الاجتماعية، الصف العاشر، الفصل الدراسي الأول",
+   "folder": "lessons/social-10-1",
+   "lessons": 10,
+   "activity": false,
+   "guide": false
+  },
+  {
    "key": "bio-11-1",
    "subject": "الأحياء",
    "grade": 11,
