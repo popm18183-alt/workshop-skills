@@ -375,6 +375,19 @@
    "index": "indexes/geo-econ-11.json",
    "lessons": "lessons/geo-econ-11",
    "tested": "٢٠٢٦-١١-٢٧: ١٥ درساً (كتاب السنة كاملة) بكتاب الطالب ودليل المعلم؛ تحقّق التقطيع بالنظر بلا تنبيهات."
+  },
+  {
+   "key": "hadhara-11",
+   "subject": "الحضارة الإسلامية",
+   "grade": 11,
+   "semester": null,
+   "source": "بوابة وزارة التربية والتعليم + أفدني (دليل المعلم)",
+   "student": "https://home.moe.gov.om/files/manaheg/ict-g11-cls11-hadhara-alislamia.pdf",
+   "activity": null,
+   "guide": "https://om.afedne.com/library/file/291",
+   "index": "indexes/hadhara-11.json",
+   "lessons": "lessons/hadhara-11",
+   "tested": "٢٠٢٦-١١-٢٧: ١٥ درساً (كتاب السنة) بكتاب الطالب ودليل المعلم (صفحات الدليل على مستوى الوحدة)؛ تحقّق التقطيع بالنظر بلا تنبيهات."
   }
  ]
 }

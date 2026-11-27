@@ -123,6 +123,17 @@
    "guide": true
   },
   {
+   "key": "hadhara-11",
+   "subject": "الحضارة الإسلامية",
+   "grade": 11,
+   "semester": null,
+   "title": "الحضارة الإسلامية، الصف الحادي عشر (كتاب السنة كاملة)",
+   "folder": "lessons/hadhara-11",
+   "lessons": 15,
+   "activity": false,
+   "guide": true
+  },
+  {
    "key": "insights2-11",
    "subject": "اللغة الإنجليزية (English Insights 2)",
    "grade": 11,
