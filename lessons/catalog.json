@@ -110,6 +110,17 @@
    "lessons": 21,
    "activity": true,
    "guide": true
+  },
+  {
+   "key": "sci12-12-1",
+   "subject": "العلوم البيئية",
+   "grade": 12,
+   "semester": 1,
+   "title": "العلوم البيئية، الصف الثاني عشر، الفصل الدراسي الأول (منهج سلطنة عُمان، سلسلة كامبريدج)",
+   "folder": "lessons/sci12-12-1",
+   "lessons": 13,
+   "activity": true,
+   "guide": true
   }
  ]
 }
