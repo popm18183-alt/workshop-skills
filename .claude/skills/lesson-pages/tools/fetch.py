@@ -35,84 +35,92 @@ def links(page_html):
         yield m.group(1), re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', m.group(2)))).strip()
 
 
-def find_link(page_html, words, pattern=r'manaheg/\d+$'):
-    for href, text in links(page_html):
-        if re.search(pattern, href) and any(w in text for w in words):
-            return urllib.parse.urljoin(MOE + '/', href)
-    return None
-
-
 def moe_books(subject, grade, sem):
-    """يعيد {'student': url, 'activity': url} من بوابة الوزارة."""
+    """يعيد {'student': url, 'activity': url} من بوابة الوزارة (بالبنية الجديدة؛ المنطق نفسه في crawl_moe.py)."""
+    from crawl_moe import grade_urls, list_books, parse_title
     names = SUBJECTS.get(subject, [subject])
-    home = http_get(MOE + '/ar/manaheg')
-    g = None
-    for href, text in links(home):
-        if re.search(r'manaheg/\d+$', href) and text.replace('الصف ', '').strip() == GRADE_AR[grade]:
-            g = urllib.parse.urljoin(MOE + '/', href)
-    if not g:
+    gu = grade_urls()
+    if grade not in gu:
         raise RuntimeError(f'لم أجد الصف {GRADE_AR[grade]} في البوابة')
-    s = find_link(http_get(g), names)
-    if not s:
-        raise RuntimeError(f'لم أجد مادّة {names[0]} للصف {GRADE_AR[grade]}')
-    p = find_link(http_get(s), SEM_AR[sem])
-    if not p:
-        raise RuntimeError(f'لم أجد {SEM_AR[sem][0]}')
-    page = http_get(p)
-    out = {}
-    unnamed = []
-    # كل كتاب: نصّ العنوان قبل رابط Book…pdf
-    for m in re.finditer(r"(.{0,500}?)(/images/manaheg/file/Book\d+\.pdf)", page, re.S):
-        title = re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', m.group(1)))).strip()[-120:]
-        url = MOE + m.group(2)
-        if any(w in title for w in SKIP):
+    cands = []
+    for u, t in list_books(gu[grade]).items():
+        subj, s, kind, extra = parse_title(t)
+        if any(w in t for w in SKIP + ['Story', 'السبورة']):
             continue
-        kind = 'activity' if 'النشاط' in title else ('student' if 'الطالب' in title else None)
-        if kind and kind not in out:
-            out[kind] = url
-            log(f'البوابة: {kind} ← {url} ({title[-50:]})')
-        elif not kind:
-            unnamed.append((url, title))
-    if 'student' not in out and len(unnamed) >= 1:   # كتاب واحد بلا «كتاب الطالب» في عنوانه (مثل «ديني قيمي»)
-        out['student'] = unnamed[0][0]
-        log(f'البوابة: student ← {unnamed[0][0]} (بلا تسمية؛ تحقّق من الغلاف)')
+        if not any(n in subj or n in extra for n in names):
+            continue
+        if s not in (sem, None):
+            continue
+        cands.append((0 if s == sem else 1, kind, u, t))   # كتاب الفصل نفسه قبل كتاب السنة الكاملة
+    cands.sort(key=lambda c: c[0])
+    out = {}
+    for _, kind, u, t in cands:
+        if kind in out:
+            log(f'البوابة: تُرك كتاب {kind} آخر ({t}); تحقّق بالغلاف أو استعمل catalog.json')
+            continue
+        m = re.search(r'(files/manaheg/[^"\'<>\s]+\.pdf)', http_get(u))
+        if m:
+            out[kind] = urllib.parse.urljoin(MOE + '/', m.group(1))
+            log(f'البوابة: {kind} ← {out[kind]} ({t})')
+    if not out:
+        raise RuntimeError(f'لم أجد {names[0]} للصف {GRADE_AR[grade]} الفصل {sem}')
     return out
 
 
 def afedne_guide(subject, grade, sem):
-    """يبحث في أفدني عن دليل المعلم ويعيد قائمة مرشّحين [(العنوان، رابط الصفحة)] مرتّبة."""
+    """يبحث في أفدني عن دليل المعلم ويعيد قائمة مرشّحين [(العنوان، رابط الصفحة)] مرتّبة.
+    بحث أفدني يطابق العبارة كاملة، فنبحث بـ«دليل المعلم» و«دليل معلم» ونصفّي العناوين بأنفسنا."""
     names = SUBJECTS.get(subject, [subject])
     found = []
-    for q in [f'دليل المعلم {names[0]} {GRADE_AR[grade]}', f'دليل المعلم {names[0]}']:
-        for pg in (1, 2, 3):
+    for q in ['دليل المعلم', 'دليل معلم']:
+        for pg in range(1, 31):
             try:
                 s = http_get(f'{AFEDNE}/library?search={urllib.parse.quote(q)}&page={pg}')
             except RuntimeError as e:
                 log(e); break
+            new = 0
             for href, text in links(s):
-                if '/library/file/' in href and 'دليل' in text and (href, text) not in found:
-                    found.append((text, href))
+                if '/library/file/' in href and 'دليل' in text and all(href != h for _, h in found):
+                    found.append((text, href)); new += 1
+            if not new:
+                break
+    def has_grade(t):
+        w = GRADE_SHORT[grade]
+        for m in re.finditer(r'(?:ال)?' + w, t):
+            after = t[m.end():m.end() + 4]
+            if grade < 10 and 'عشر' in after:   # «الثاني» ليست «الثاني عشر»
+                continue
+            before = t[max(0, m.start() - 8):m.start()]
+            if 'الفصل' in before or 'فصل' in before[-5:]:   # «الفصل الأول» ليست الصف الأول
+                continue
+            return True
+        return False
     def score(t):
-        g = (GRADE_AR[grade] in t or GRADE_SHORT[grade] in t)
-        sm = any(w in t for w in SEM_SHORT[sem])
-        other = any(w in t for w in SEM_SHORT[3 - sem])
+        sm = any(re.search(r'فصل\s*(?:ال)?' + w.replace('ال', '', 1), t) for w in SEM_SHORT[sem])
+        other = any(re.search(r'فصل\s*(?:ال)?' + w.replace('ال', '', 1), t) for w in SEM_SHORT[3 - sem])
         subj = any(n.replace('ال', '', 1) in t for n in names)
-        return (g and subj) * 4 + sm * 2 - other * 3
+        return (has_grade(t) and subj) * 4 + sm * 2 - other * 3
     found = [f for f in found if score(f[0]) >= 4]
     found.sort(key=lambda f: -score(f[0]))
     return found
 
 
 def drive_id(text):
-    m = re.search(r'drive\.google\.com/(?:file/d/|u/\d/uc\?id=|uc\?id=|open\?id=)([A-Za-z0-9_-]{20,})', text)
+    m = re.search(r'(?:drive|docs)\.google\.com/(?:file/d/|u/\d/uc\?id=|uc\?id=|uc\?export=download&(?:amp;)?id=|open\?id=)([A-Za-z0-9_-]{20,})', text)
     return m.group(1) if m else None
+
+
+def is_afedne(host):
+    return host in ('afedne.com', 'www.afedne.com', 'om.afedne.com', 'afidni.com') or host.endswith('.afedne.com') or host.endswith('.afidni.com')
 
 
 def resolve(url):
     """يحوّل رابط صفحة أفدني أو Drive إلى رابط تنزيل مباشر."""
     u = urllib.parse.urlparse(url)
     host = (u.hostname or '').lower()
-    if (host in ('afedne.com', 'www.afedne.com') and u.path.startswith('/library/file/')) or host == 'afidni.com' or host.endswith('.afidni.com'):
+    if is_afedne(host) and u.path.startswith('/library/file/'):
+        if re.fullmatch(r'/library/file/\d+/?', u.path):   # الصفحة بلا «اسم» تعيد 404؛ أيّ اسم يكفي
+            url = url.rstrip('/') + '/file'
         did = drive_id(http_get(url))
         if not did:
             raise RuntimeError('لم أجد رابط Drive في صفحة الملف')
@@ -120,6 +128,38 @@ def resolve(url):
     did = drive_id(url)
     if did:
         return f'https://drive.usercontent.google.com/download?id={did}&export=download&confirm=t'
+    return url
+
+
+def drive_confirm_url(page):
+    """صفحة Drive «لا يمكن فحص الملف بحثاً عن فيروسات»: نموذج إلى drive.usercontent.google.com/download
+    بحقول مخفية (id، export، confirm، uuid…). يعيد رابط التنزيل المؤكَّد أو None."""
+    m = re.search(r'<form[^>]+action="([^"]*drive\.usercontent\.google\.com/download[^"]*)"[^>]*>(.*?)</form>', page, re.S)
+    if not m:
+        return None
+    fields = {}
+    for inp in re.findall(r'<input[^>]*>', m.group(2)):
+        n = re.search(r'name="([^"]+)"', inp); v = re.search(r'value="([^"]*)"', inp)
+        if n:
+            fields[n.group(1)] = html.unescape(v.group(1)) if v else ''
+    if 'id' not in fields:
+        return None
+    return html.unescape(m.group(1)).split('?')[0] + '?' + urllib.parse.urlencode(fields)
+
+
+def fetch_file(url, dest):
+    """ينزّل الملف؛ إن أعاد Drive صفحة تأكيد بدل PDF، يقرأ نموذجها ويعيد المحاولة (حتى مرّتين)."""
+    for _ in range(3):
+        download(url, dest)
+        if is_pdf(dest):
+            return url
+        with open(dest, 'rb') as f:
+            head = f.read(400000).decode('utf-8', 'ignore')
+        nxt = drive_confirm_url(head)
+        if not nxt or nxt == url:
+            break
+        log(f'Drive: صفحة تأكيد (ملف كبير) ← إعادة المحاولة بـ {nxt}')
+        url = nxt
     return url
 
 
@@ -179,7 +219,7 @@ def main():
             try:
                 du = resolve(u)
                 log(f'{kind}: تنزيل {du}')
-                download(du, dest)
+                du = fetch_file(du, dest)
                 info = verify(dest, kind, a.out)
                 sources[kind] = {'url': u, 'download': du, **info}
                 log(f'{kind}: ✔ {info["pages"]} صفحة، {info["size_mb"]} م.ب، الطبعة: {info["edition_hints"] or "اقرأها من صور _check"}')

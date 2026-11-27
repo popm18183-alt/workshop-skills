@@ -26,16 +26,17 @@
    "tested": null
   },
   {
-   "key": "مثال-فقه-10-1",
-   "subject": "الفقه",
+   "key": "math-10-1",
+   "subject": "الرياضيات",
    "grade": 10,
    "semester": 1,
-   "source": "معهد العلوم الشرعية",
-   "student": null,
-   "activity": null,
+   "source": "بوابة وزارة التربية والتعليم",
+   "student": "https://home.moe.gov.om/files/manaheg/ict-g10-cls10-math-s1-book.pdf",
+   "activity": "https://home.moe.gov.om/files/manaheg/ict-g10-cls10-math-ab-p1.pdf",
    "guide": null,
-   "index": null,
-   "tested": null
+   "index": "indexes/math-10-1.json",
+   "lessons": "lessons/math-10-1",
+   "tested": "٢٠٢٦-١١-٢٧: ١٩ درساً؛ فُهرس كتابا الطالب والنشاط من المحتويات وتحقّق التقطيع بالنظر (أول درس وأوسطه وآخره) بلا تنبيهات. لا يوجد دليل معلّم للفصل الأول في أفدني."
   }
  ]
 }
