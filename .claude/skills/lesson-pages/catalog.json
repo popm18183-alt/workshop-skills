@@ -219,6 +219,19 @@
    "index": "indexes/bio-10-1.json",
    "lessons": "lessons/bio-10-1",
    "tested": "٢٠٢٦-١١-٢٧: ١٣ موضوعاً بكتاب الطالب وكتاب النشاط؛ لا يوجد دليل معلّم للفصل الأول في أفدني؛ تحقّق التقطيع بالنظر بلا تنبيهات."
+  },
+  {
+   "key": "sci-env-11-1",
+   "subject": "العلوم البيئية",
+   "grade": 11,
+   "semester": 1,
+   "source": "بوابة وزارة التربية والتعليم + أفدني (دليل المعلم)",
+   "student": "https://home.moe.gov.om/files/manaheg/ict-g11-cls11-student-science-environment.pdf",
+   "activity": "https://home.moe.gov.om/files/manaheg/ict-g11-cls11-environmentsciences-practical-experiments-activities-s1-book.pdf",
+   "guide": "https://om.afedne.com/library/file/5787",
+   "index": "indexes/sci-env-11-1.json",
+   "lessons": "lessons/sci-env-11-1",
+   "tested": "٢٠٢٦-١١-٢٧: ١٠ موضوعات بكتاب الطالب وكتاب التجارب والأنشطة ودليل المعلم؛ تحقّق التقطيع بالنظر بلا تنبيهات."
   }
  ]
 }

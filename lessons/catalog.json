@@ -101,6 +101,17 @@
    "guide": true
   },
   {
+   "key": "sci-env-11-1",
+   "subject": "العلوم البيئية",
+   "grade": 11,
+   "semester": 1,
+   "title": "العلوم البيئية، الصف الحادي عشر، الفصل الدراسي الأول (منهج سلطنة عُمان، سلسلة كامبريدج)",
+   "folder": "lessons/sci-env-11-1",
+   "lessons": 10,
+   "activity": true,
+   "guide": true
+  },
+  {
    "key": "bio-12-1",
    "subject": "الأحياء",
    "grade": 12,
