@@ -22,6 +22,17 @@
    "lessons": 29,
    "activity": true,
    "guide": true
+  },
+  {
+   "key": "math-applied-12-1",
+   "subject": "الرياضيات الأساسية (التطبيقية)",
+   "grade": 12,
+   "semester": 1,
+   "title": "الرياضيات الأساسية (التطبيقية)، الصف الثاني عشر، الفصل الدراسي الأول (منهج سلطنة عُمان، سلسلة كامبريدج)",
+   "folder": "lessons/math-applied-12-1",
+   "lessons": 13,
+   "activity": true,
+   "guide": true
   }
  ]
 }

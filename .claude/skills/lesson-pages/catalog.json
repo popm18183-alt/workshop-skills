@@ -50,6 +50,19 @@
    "index": "indexes/math-adv-11-1.json",
    "lessons": "lessons/math-adv-11-1",
    "tested": "٢٠٢٦-١١-٢٧: ٢٩ درساً بكتاب الطالب وكتاب النشاط ودليل المعلم (ملاحظات المعلّم لكل درس)؛ تحقّق التقطيع بالنظر بلا تنبيهات."
+  },
+  {
+   "key": "math-applied-12-1",
+   "subject": "الرياضيات الأساسية (التطبيقية)",
+   "grade": 12,
+   "semester": 1,
+   "source": "بوابة وزارة التربية والتعليم",
+   "student": null,
+   "activity": "https://home.moe.gov.om/files/manaheg/ict-g12-cls12-mathbasicwb-p1.pdf",
+   "guide": null,
+   "index": "indexes/math-applied-12-1.json",
+   "lessons": "lessons/math-applied-12-1",
+   "tested": "٢٠٢٦-١١-٢٧: ١٣ درساً بكتاب الطالب وكتاب النشاط ودليل المعلم؛ تحقّق التقطيع بالنظر بلا تنبيهات. الغلاف: «الرياضيات الأساسية»."
   }
  ]
 }
