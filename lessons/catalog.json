@@ -178,6 +178,17 @@
    "guide": true
   },
   {
+   "key": "watani-11",
+   "subject": "هذا وطني (الدراسات الاجتماعية)",
+   "grade": 11,
+   "semester": 1,
+   "title": "هذا وطني (الدراسات الاجتماعية)، الصف الحادي عشر، الفصل الدراسي الأول",
+   "folder": "lessons/watani-11",
+   "lessons": 7,
+   "activity": false,
+   "guide": true
+  },
+  {
    "key": "bio-12-1",
    "subject": "الأحياء",
    "grade": 12,

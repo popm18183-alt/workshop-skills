@@ -349,6 +349,19 @@
    "index": "indexes/social-10-1.json",
    "lessons": "lessons/social-10-1",
    "tested": "٢٠٢٦-١١-٢٧: ١٠ دروس بكتاب الطالب؛ لا كتاب نشاط ولا دليل معلّم متاح؛ تحقّق التقطيع بالنظر بلا تنبيهات."
+  },
+  {
+   "key": "watani-11",
+   "subject": "هذا وطني (الدراسات الاجتماعية)",
+   "grade": 11,
+   "semester": 1,
+   "source": "بوابة وزارة التربية والتعليم + أفدني (دليل المعلم)",
+   "student": "https://home.moe.gov.om/files/manaheg/ict-g11-cls11-watani.pdf",
+   "activity": null,
+   "guide": "https://om.afedne.com/library/file/2060",
+   "index": "indexes/watani-11.json",
+   "lessons": "lessons/watani-11",
+   "tested": "٢٠٢٦-١١-٢٧: ٧ دروس (الفصل الأول من كتاب السنة) بكتاب الطالب ودليل المعلم؛ تحقّق التقطيع بالنظر بلا تنبيهات."
   }
  ]
 }
