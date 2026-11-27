@@ -319,6 +319,17 @@
    "lessons": 13,
    "activity": true,
    "guide": true
+  },
+  {
+   "key": "world-12",
+   "subject": "العالم من حولي",
+   "grade": 12,
+   "semester": 1,
+   "title": "العالم من حولي، الصف الثاني عشر، الفصل الدراسي الأول",
+   "folder": "lessons/world-12",
+   "lessons": 9,
+   "activity": false,
+   "guide": true
   }
  ]
 }
