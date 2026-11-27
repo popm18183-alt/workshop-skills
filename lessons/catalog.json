@@ -211,6 +211,17 @@
    "guide": true
   },
   {
+   "key": "it-12-1",
+   "subject": "تقنية المعلومات",
+   "grade": 12,
+   "semester": 1,
+   "title": "تقنية المعلومات، الصف الثاني عشر، الفصل الدراسي الأول",
+   "folder": "lessons/it-12-1",
+   "lessons": 13,
+   "activity": false,
+   "guide": true
+  },
+  {
    "key": "math-applied-12-1",
    "subject": "الرياضيات الأساسية (التطبيقية)",
    "grade": 12,
