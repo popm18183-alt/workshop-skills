@@ -193,6 +193,19 @@
    "index": "indexes/phys-10-1.json",
    "lessons": "lessons/phys-10-1",
    "tested": "٢٠٢٦-١١-٢٧: ٢٩ موضوعاً بكتاب الطالب وكتاب النشاط؛ لا يوجد دليل معلّم للفصل الأول في أفدني؛ تحقّق التقطيع بالنظر بلا تنبيهات."
+  },
+  {
+   "key": "chem-10-1",
+   "subject": "الكيمياء",
+   "grade": 10,
+   "semester": 1,
+   "source": "بوابة وزارة التربية والتعليم",
+   "student": "https://home.moe.gov.om/files/manaheg/ict-g10-cls10-chem-sb-p1.pdf",
+   "activity": "https://home.moe.gov.om/files/manaheg/ict-g10-cls10-chem-ab-p1.pdf",
+   "guide": null,
+   "index": "indexes/chem-10-1.json",
+   "lessons": "lessons/chem-10-1",
+   "tested": "٢٠٢٦-١١-٢٧: ١٦ موضوعاً بكتاب الطالب وكتاب النشاط؛ لا يوجد دليل معلّم للفصل الأول في أفدني؛ تحقّق التقطيع بالنظر بلا تنبيهات."
   }
  ]
 }
