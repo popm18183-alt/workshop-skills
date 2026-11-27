@@ -79,6 +79,17 @@
    "guide": true
   },
   {
+   "key": "english-11-1",
+   "subject": "اللغة الإنجليزية",
+   "grade": 11,
+   "semester": 1,
+   "title": "اللغة الإنجليزية Engage with English 11A، الصف الحادي عشر، الفصل الدراسي الأول",
+   "folder": "lessons/english-11-1",
+   "lessons": 28,
+   "activity": true,
+   "guide": true
+  },
+  {
    "key": "math-adv-11-1",
    "subject": "الرياضيات المتقدمة",
    "grade": 11,

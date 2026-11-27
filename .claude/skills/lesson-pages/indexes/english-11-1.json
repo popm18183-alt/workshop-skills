@@ -1,0 +1,506 @@
+{
+ "subject": "english",
+ "grade": 11,
+ "semester": 1,
+ "title": "اللغة الإنجليزية Engage with English 11A، الصف الحادي عشر، الفصل الدراسي الأول",
+ "edition": "Coursebook وWorkbook طبعة 2026 المنقّحة (بوابة الوزارة)؛ دليل المعلّم Teacher's Book 11A طبعة 2017 من أفدني",
+ "pdf_offsets": {
+  "student": 18,
+  "activity": 11,
+  "guide": 0
+ },
+ "note": "الكتاب مقسوم إلى أربعة محاور (Themes)، في كل محور خمس وحدات (Reading، Grammar، Vocabulary، Listening and Speaking، Writing) ثم Across Cultures وReading for Pleasure؛ كل منها درس هنا، وصفحة افتتاح المحور مع الوحدة الأولى. مستبعَد: Review and Reference والمسرد وCommunication Activities. دليل المعلّم طبعة 2017 والكتاب طبعة منقّحة، لكن أسماء الوحدات وترتيبها في رؤوس صفحات الدليل تطابق الكتاب؛ صفحات الدليل بلا ترقيم مطبوع متصل (كل محور يبدأ من 1)، فأرقامه هنا هي أرقام صفحات ملف PDF. Across Cultures وReading for Pleasure بلا قسم مستقل في الدليل.",
+ "page_numbers": "أرقام مطبوعة",
+ "units": {
+  "١": "Communication",
+  "٢": "Those Teenage Things",
+  "٣": "Travellers and Tourists",
+  "٤": "Innovation"
+ },
+ "lessons": [
+  {
+   "code": "١-١",
+   "title": "Unit 1 Body Language (Reading)",
+   "unit": "Communication",
+   "book_pages": [
+    1,
+    2,
+    3
+   ],
+   "activity_printed_pages": [
+    2,
+    3
+   ],
+   "guide_pages": [
+    28,
+    29,
+    30,
+    31
+   ]
+  },
+  {
+   "code": "١-٢",
+   "title": "Unit 2 The Internet (Grammar)",
+   "unit": "Communication",
+   "book_pages": [
+    4,
+    5
+   ],
+   "activity_printed_pages": [
+    4,
+    5
+   ],
+   "guide_pages": [
+    32,
+    33,
+    34
+   ]
+  },
+  {
+   "code": "١-٣",
+   "title": "Unit 3 Mobile Phones (Vocabulary)",
+   "unit": "Communication",
+   "book_pages": [
+    6,
+    7
+   ],
+   "activity_printed_pages": [
+    6,
+    7
+   ],
+   "guide_pages": [
+    35,
+    36,
+    37,
+    38
+   ]
+  },
+  {
+   "code": "١-٤",
+   "title": "Unit 4 Making Conversation (Listening and Speaking)",
+   "unit": "Communication",
+   "book_pages": [
+    8,
+    9
+   ],
+   "activity_printed_pages": [
+    8,
+    9
+   ],
+   "guide_pages": [
+    39,
+    40,
+    41,
+    42
+   ]
+  },
+  {
+   "code": "١-٥",
+   "title": "Unit 5 E-Mail (Writing)",
+   "unit": "Communication",
+   "book_pages": [
+    10,
+    11
+   ],
+   "activity_printed_pages": [
+    10,
+    11
+   ],
+   "guide_pages": [
+    43,
+    44,
+    45,
+    46
+   ]
+  },
+  {
+   "code": "١-٦",
+   "title": "Across Cultures",
+   "unit": "Communication",
+   "book_pages": [
+    12,
+    13
+   ],
+   "activity_printed_pages": [
+    12
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "١-٧",
+   "title": "Reading for Pleasure",
+   "unit": "Communication",
+   "book_pages": [
+    14,
+    15
+   ],
+   "activity_printed_pages": [
+    13
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "٢-١",
+   "title": "Unit 1 Goodbye to Childhood (Reading)",
+   "unit": "Those Teenage Things",
+   "book_pages": [
+    17,
+    18,
+    19
+   ],
+   "activity_printed_pages": [
+    16,
+    17
+   ],
+   "guide_pages": [
+    48,
+    49,
+    50
+   ]
+  },
+  {
+   "code": "٢-٢",
+   "title": "Unit 2 Teens and Adults (Grammar)",
+   "unit": "Those Teenage Things",
+   "book_pages": [
+    20,
+    21
+   ],
+   "activity_printed_pages": [
+    18,
+    19
+   ],
+   "guide_pages": [
+    51,
+    52,
+    53,
+    54
+   ]
+  },
+  {
+   "code": "٢-٣",
+   "title": "Unit 3 Teenage Friendships (Vocabulary)",
+   "unit": "Those Teenage Things",
+   "book_pages": [
+    22,
+    23
+   ],
+   "activity_printed_pages": [
+    20,
+    21
+   ],
+   "guide_pages": [
+    55,
+    56,
+    57
+   ]
+  },
+  {
+   "code": "٢-٤",
+   "title": "Unit 4 Western Influence – Good or Bad? (Listening and Speaking)",
+   "unit": "Those Teenage Things",
+   "book_pages": [
+    24,
+    25
+   ],
+   "activity_printed_pages": [
+    22,
+    23
+   ],
+   "guide_pages": [
+    58,
+    59,
+    60
+   ]
+  },
+  {
+   "code": "٢-٥",
+   "title": "Unit 5 Teenage Angst (Writing)",
+   "unit": "Those Teenage Things",
+   "book_pages": [
+    26,
+    27
+   ],
+   "activity_printed_pages": [
+    24,
+    25
+   ],
+   "guide_pages": [
+    61,
+    62,
+    63,
+    64
+   ]
+  },
+  {
+   "code": "٢-٦",
+   "title": "Across Cultures",
+   "unit": "Those Teenage Things",
+   "book_pages": [
+    28,
+    29
+   ],
+   "activity_printed_pages": [
+    26
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "٢-٧",
+   "title": "Reading for Pleasure",
+   "unit": "Those Teenage Things",
+   "book_pages": [
+    30,
+    31
+   ],
+   "activity_printed_pages": [
+    27
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "٣-١",
+   "title": "Unit 1 Types of Tourism (Reading)",
+   "unit": "Travellers and Tourists",
+   "book_pages": [
+    33,
+    34,
+    35
+   ],
+   "activity_printed_pages": [
+    30,
+    31
+   ],
+   "guide_pages": [
+    66,
+    67,
+    68,
+    69,
+    70
+   ]
+  },
+  {
+   "code": "٣-٢",
+   "title": "Unit 2 Getting There (Grammar)",
+   "unit": "Travellers and Tourists",
+   "book_pages": [
+    36,
+    37
+   ],
+   "activity_printed_pages": [
+    32,
+    33
+   ],
+   "guide_pages": [
+    71,
+    72,
+    73,
+    74
+   ]
+  },
+  {
+   "code": "٣-٣",
+   "title": "Unit 3 Destinations (Vocabulary)",
+   "unit": "Travellers and Tourists",
+   "book_pages": [
+    38,
+    39
+   ],
+   "activity_printed_pages": [
+    34,
+    35
+   ],
+   "guide_pages": [
+    75,
+    76,
+    77
+   ]
+  },
+  {
+   "code": "٣-٤",
+   "title": "Unit 4 Tourist Information (Listening and Speaking)",
+   "unit": "Travellers and Tourists",
+   "book_pages": [
+    40,
+    41
+   ],
+   "activity_printed_pages": [
+    36,
+    37
+   ],
+   "guide_pages": [
+    78,
+    79,
+    80
+   ]
+  },
+  {
+   "code": "٣-٥",
+   "title": "Unit 5 Designing a Tour (Writing)",
+   "unit": "Travellers and Tourists",
+   "book_pages": [
+    42,
+    43
+   ],
+   "activity_printed_pages": [
+    38,
+    39
+   ],
+   "guide_pages": [
+    81,
+    82,
+    83,
+    84,
+    85,
+    86
+   ]
+  },
+  {
+   "code": "٣-٦",
+   "title": "Across Cultures",
+   "unit": "Travellers and Tourists",
+   "book_pages": [
+    44,
+    45
+   ],
+   "activity_printed_pages": [
+    40
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "٣-٧",
+   "title": "Reading for Pleasure",
+   "unit": "Travellers and Tourists",
+   "book_pages": [
+    46,
+    47
+   ],
+   "activity_printed_pages": [
+    41
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "٤-١",
+   "title": "Unit 1 Smart Homes (Reading)",
+   "unit": "Innovation",
+   "book_pages": [
+    49,
+    50,
+    51
+   ],
+   "activity_printed_pages": [
+    44,
+    45
+   ],
+   "guide_pages": [
+    88,
+    89,
+    90,
+    91
+   ]
+  },
+  {
+   "code": "٤-٢",
+   "title": "Unit 2 Questions and Answers (Grammar)",
+   "unit": "Innovation",
+   "book_pages": [
+    52,
+    53
+   ],
+   "activity_printed_pages": [
+    46,
+    47
+   ],
+   "guide_pages": [
+    92,
+    93,
+    94,
+    95
+   ]
+  },
+  {
+   "code": "٤-٣",
+   "title": "Unit 3 The Best and the Worst (Vocabulary)",
+   "unit": "Innovation",
+   "book_pages": [
+    54,
+    55
+   ],
+   "activity_printed_pages": [
+    48,
+    49
+   ],
+   "guide_pages": [
+    96,
+    97
+   ]
+  },
+  {
+   "code": "٤-٤",
+   "title": "Unit 4 Virtual Reality (Listening and Speaking)",
+   "unit": "Innovation",
+   "book_pages": [
+    56,
+    57
+   ],
+   "activity_printed_pages": [
+    50,
+    51
+   ],
+   "guide_pages": [
+    98,
+    99,
+    100
+   ]
+  },
+  {
+   "code": "٤-٥",
+   "title": "Unit 5 E-Shopping (Writing)",
+   "unit": "Innovation",
+   "book_pages": [
+    58,
+    59
+   ],
+   "activity_printed_pages": [
+    52,
+    53
+   ],
+   "guide_pages": [
+    101,
+    102,
+    103,
+    104,
+    105
+   ]
+  },
+  {
+   "code": "٤-٦",
+   "title": "Across Cultures",
+   "unit": "Innovation",
+   "book_pages": [
+    60,
+    61
+   ],
+   "activity_printed_pages": [
+    54
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "٤-٧",
+   "title": "Reading for Pleasure",
+   "unit": "Innovation",
+   "book_pages": [
+    62,
+    63
+   ],
+   "activity_printed_pages": [
+    55
+   ],
+   "guide_pages": []
+  }
+ ],
+ "verified": "٢٠٢٦-١١-٢٧: نظرتُ في لوحات الكتب الثلاثة، وفي رؤوس كل صفحات الدليل (اسم المحور والوحدة)، وفي صور أول صفحة من ١-١ و٢-٣ و٣-٧ و٤-٥ في كل جزء؛ الدليل طبعة 2017 والكتاب منقّح 2026 لكن أسماء الوحدات وترتيبها متطابقة؛ التقطيع الكامل بلا تنبيهات."
+}

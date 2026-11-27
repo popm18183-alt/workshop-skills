@@ -1,0 +1,597 @@
+{
+ "subject": "english",
+ "grade": 11,
+ "semester": 1,
+ "title": "اللغة الإنجليزية Engage with English 11A، الصف الحادي عشر، الفصل الدراسي الأول",
+ "edition": "Coursebook وWorkbook طبعة 2026 المنقّحة (بوابة الوزارة)؛ دليل المعلّم Teacher's Book 11A طبعة 2017 من أفدني",
+ "page_numbers": "أرقام مطبوعة",
+ "lessons": [
+  {
+   "code": "١-١",
+   "title": "Unit 1 Body Language (Reading)",
+   "unit": "Communication",
+   "sessions": null,
+   "file": "١-١ Unit 1 Body Language (Reading)/صفحات-الدرس.pdf",
+   "pages": 9,
+   "size_mb": 2.55,
+   "book_pages": [
+    1,
+    2,
+    3
+   ],
+   "activity_printed_pages": [
+    2,
+    3
+   ],
+   "guide_pages": [
+    28,
+    29,
+    30,
+    31
+   ]
+  },
+  {
+   "code": "١-٢",
+   "title": "Unit 2 The Internet (Grammar)",
+   "unit": "Communication",
+   "sessions": null,
+   "file": "١-٢ Unit 2 The Internet (Grammar)/صفحات-الدرس.pdf",
+   "pages": 7,
+   "size_mb": 2.5,
+   "book_pages": [
+    4,
+    5
+   ],
+   "activity_printed_pages": [
+    4,
+    5
+   ],
+   "guide_pages": [
+    32,
+    33,
+    34
+   ]
+  },
+  {
+   "code": "١-٣",
+   "title": "Unit 3 Mobile Phones (Vocabulary)",
+   "unit": "Communication",
+   "sessions": null,
+   "file": "١-٣ Unit 3 Mobile Phones (Vocabulary)/صفحات-الدرس.pdf",
+   "pages": 8,
+   "size_mb": 1.68,
+   "book_pages": [
+    6,
+    7
+   ],
+   "activity_printed_pages": [
+    6,
+    7
+   ],
+   "guide_pages": [
+    35,
+    36,
+    37,
+    38
+   ]
+  },
+  {
+   "code": "١-٤",
+   "title": "Unit 4 Making Conversation (Listening and Speaking)",
+   "unit": "Communication",
+   "sessions": null,
+   "file": "١-٤ Unit 4 Making Conversation (Listening and Speaking)/صفحات-الدرس.pdf",
+   "pages": 8,
+   "size_mb": 2.2,
+   "book_pages": [
+    8,
+    9
+   ],
+   "activity_printed_pages": [
+    8,
+    9
+   ],
+   "guide_pages": [
+    39,
+    40,
+    41,
+    42
+   ]
+  },
+  {
+   "code": "١-٥",
+   "title": "Unit 5 E-Mail (Writing)",
+   "unit": "Communication",
+   "sessions": null,
+   "file": "١-٥ Unit 5 E-Mail (Writing)/صفحات-الدرس.pdf",
+   "pages": 8,
+   "size_mb": 1.76,
+   "book_pages": [
+    10,
+    11
+   ],
+   "activity_printed_pages": [
+    10,
+    11
+   ],
+   "guide_pages": [
+    43,
+    44,
+    45,
+    46
+   ]
+  },
+  {
+   "code": "١-٦",
+   "title": "Across Cultures",
+   "unit": "Communication",
+   "sessions": null,
+   "file": "١-٦ Across Cultures/صفحات-الدرس.pdf",
+   "pages": 3,
+   "size_mb": 1.16,
+   "book_pages": [
+    12,
+    13
+   ],
+   "activity_printed_pages": [
+    12
+   ]
+  },
+  {
+   "code": "١-٧",
+   "title": "Reading for Pleasure",
+   "unit": "Communication",
+   "sessions": null,
+   "file": "١-٧ Reading for Pleasure/صفحات-الدرس.pdf",
+   "pages": 3,
+   "size_mb": 1.33,
+   "book_pages": [
+    14,
+    15
+   ],
+   "activity_printed_pages": [
+    13
+   ]
+  },
+  {
+   "code": "٢-١",
+   "title": "Unit 1 Goodbye to Childhood (Reading)",
+   "unit": "Those Teenage Things",
+   "sessions": null,
+   "file": "٢-١ Unit 1 Goodbye to Childhood (Reading)/صفحات-الدرس.pdf",
+   "pages": 8,
+   "size_mb": 2.32,
+   "book_pages": [
+    17,
+    18,
+    19
+   ],
+   "activity_printed_pages": [
+    16,
+    17
+   ],
+   "guide_pages": [
+    48,
+    49,
+    50
+   ]
+  },
+  {
+   "code": "٢-٢",
+   "title": "Unit 2 Teens and Adults (Grammar)",
+   "unit": "Those Teenage Things",
+   "sessions": null,
+   "file": "٢-٢ Unit 2 Teens and Adults (Grammar)/صفحات-الدرس.pdf",
+   "pages": 8,
+   "size_mb": 2.45,
+   "book_pages": [
+    20,
+    21
+   ],
+   "activity_printed_pages": [
+    18,
+    19
+   ],
+   "guide_pages": [
+    51,
+    52,
+    53,
+    54
+   ]
+  },
+  {
+   "code": "٢-٣",
+   "title": "Unit 3 Teenage Friendships (Vocabulary)",
+   "unit": "Those Teenage Things",
+   "sessions": null,
+   "file": "٢-٣ Unit 3 Teenage Friendships (Vocabulary)/صفحات-الدرس.pdf",
+   "pages": 7,
+   "size_mb": 2.3,
+   "book_pages": [
+    22,
+    23
+   ],
+   "activity_printed_pages": [
+    20,
+    21
+   ],
+   "guide_pages": [
+    55,
+    56,
+    57
+   ]
+  },
+  {
+   "code": "٢-٤",
+   "title": "Unit 4 Western Influence – Good or Bad? (Listening and Speaking)",
+   "unit": "Those Teenage Things",
+   "sessions": null,
+   "file": "٢-٤ Unit 4 Western Influence – Good or Bad (Listening and Speaking)/صفحات-الدرس.pdf",
+   "pages": 7,
+   "size_mb": 1.91,
+   "book_pages": [
+    24,
+    25
+   ],
+   "activity_printed_pages": [
+    22,
+    23
+   ],
+   "guide_pages": [
+    58,
+    59,
+    60
+   ]
+  },
+  {
+   "code": "٢-٥",
+   "title": "Unit 5 Teenage Angst (Writing)",
+   "unit": "Those Teenage Things",
+   "sessions": null,
+   "file": "٢-٥ Unit 5 Teenage Angst (Writing)/صفحات-الدرس.pdf",
+   "pages": 8,
+   "size_mb": 1.84,
+   "book_pages": [
+    26,
+    27
+   ],
+   "activity_printed_pages": [
+    24,
+    25
+   ],
+   "guide_pages": [
+    61,
+    62,
+    63,
+    64
+   ]
+  },
+  {
+   "code": "٢-٦",
+   "title": "Across Cultures",
+   "unit": "Those Teenage Things",
+   "sessions": null,
+   "file": "٢-٦ Across Cultures/صفحات-الدرس.pdf",
+   "pages": 3,
+   "size_mb": 0.95,
+   "book_pages": [
+    28,
+    29
+   ],
+   "activity_printed_pages": [
+    26
+   ]
+  },
+  {
+   "code": "٢-٧",
+   "title": "Reading for Pleasure",
+   "unit": "Those Teenage Things",
+   "sessions": null,
+   "file": "٢-٧ Reading for Pleasure/صفحات-الدرس.pdf",
+   "pages": 3,
+   "size_mb": 1.16,
+   "book_pages": [
+    30,
+    31
+   ],
+   "activity_printed_pages": [
+    27
+   ]
+  },
+  {
+   "code": "٣-١",
+   "title": "Unit 1 Types of Tourism (Reading)",
+   "unit": "Travellers and Tourists",
+   "sessions": null,
+   "file": "٣-١ Unit 1 Types of Tourism (Reading)/صفحات-الدرس.pdf",
+   "pages": 10,
+   "size_mb": 3.09,
+   "book_pages": [
+    33,
+    34,
+    35
+   ],
+   "activity_printed_pages": [
+    30,
+    31
+   ],
+   "guide_pages": [
+    66,
+    67,
+    68,
+    69,
+    70
+   ]
+  },
+  {
+   "code": "٣-٢",
+   "title": "Unit 2 Getting There (Grammar)",
+   "unit": "Travellers and Tourists",
+   "sessions": null,
+   "file": "٣-٢ Unit 2 Getting There (Grammar)/صفحات-الدرس.pdf",
+   "pages": 8,
+   "size_mb": 2.23,
+   "book_pages": [
+    36,
+    37
+   ],
+   "activity_printed_pages": [
+    32,
+    33
+   ],
+   "guide_pages": [
+    71,
+    72,
+    73,
+    74
+   ]
+  },
+  {
+   "code": "٣-٣",
+   "title": "Unit 3 Destinations (Vocabulary)",
+   "unit": "Travellers and Tourists",
+   "sessions": null,
+   "file": "٣-٣ Unit 3 Destinations (Vocabulary)/صفحات-الدرس.pdf",
+   "pages": 7,
+   "size_mb": 2.23,
+   "book_pages": [
+    38,
+    39
+   ],
+   "activity_printed_pages": [
+    34,
+    35
+   ],
+   "guide_pages": [
+    75,
+    76,
+    77
+   ]
+  },
+  {
+   "code": "٣-٤",
+   "title": "Unit 4 Tourist Information (Listening and Speaking)",
+   "unit": "Travellers and Tourists",
+   "sessions": null,
+   "file": "٣-٤ Unit 4 Tourist Information (Listening and Speaking)/صفحات-الدرس.pdf",
+   "pages": 7,
+   "size_mb": 2.13,
+   "book_pages": [
+    40,
+    41
+   ],
+   "activity_printed_pages": [
+    36,
+    37
+   ],
+   "guide_pages": [
+    78,
+    79,
+    80
+   ]
+  },
+  {
+   "code": "٣-٥",
+   "title": "Unit 5 Designing a Tour (Writing)",
+   "unit": "Travellers and Tourists",
+   "sessions": null,
+   "file": "٣-٥ Unit 5 Designing a Tour (Writing)/صفحات-الدرس.pdf",
+   "pages": 10,
+   "size_mb": 2.09,
+   "book_pages": [
+    42,
+    43
+   ],
+   "activity_printed_pages": [
+    38,
+    39
+   ],
+   "guide_pages": [
+    81,
+    82,
+    83,
+    84,
+    85,
+    86
+   ]
+  },
+  {
+   "code": "٣-٦",
+   "title": "Across Cultures",
+   "unit": "Travellers and Tourists",
+   "sessions": null,
+   "file": "٣-٦ Across Cultures/صفحات-الدرس.pdf",
+   "pages": 3,
+   "size_mb": 1.09,
+   "book_pages": [
+    44,
+    45
+   ],
+   "activity_printed_pages": [
+    40
+   ]
+  },
+  {
+   "code": "٣-٧",
+   "title": "Reading for Pleasure",
+   "unit": "Travellers and Tourists",
+   "sessions": null,
+   "file": "٣-٧ Reading for Pleasure/صفحات-الدرس.pdf",
+   "pages": 3,
+   "size_mb": 1.53,
+   "book_pages": [
+    46,
+    47
+   ],
+   "activity_printed_pages": [
+    41
+   ]
+  },
+  {
+   "code": "٤-١",
+   "title": "Unit 1 Smart Homes (Reading)",
+   "unit": "Innovation",
+   "sessions": null,
+   "file": "٤-١ Unit 1 Smart Homes (Reading)/صفحات-الدرس.pdf",
+   "pages": 9,
+   "size_mb": 3.1,
+   "book_pages": [
+    49,
+    50,
+    51
+   ],
+   "activity_printed_pages": [
+    44,
+    45
+   ],
+   "guide_pages": [
+    88,
+    89,
+    90,
+    91
+   ]
+  },
+  {
+   "code": "٤-٢",
+   "title": "Unit 2 Questions and Answers (Grammar)",
+   "unit": "Innovation",
+   "sessions": null,
+   "file": "٤-٢ Unit 2 Questions and Answers (Grammar)/صفحات-الدرس.pdf",
+   "pages": 8,
+   "size_mb": 3.03,
+   "book_pages": [
+    52,
+    53
+   ],
+   "activity_printed_pages": [
+    46,
+    47
+   ],
+   "guide_pages": [
+    92,
+    93,
+    94,
+    95
+   ]
+  },
+  {
+   "code": "٤-٣",
+   "title": "Unit 3 The Best and the Worst (Vocabulary)",
+   "unit": "Innovation",
+   "sessions": null,
+   "file": "٤-٣ Unit 3 The Best and the Worst (Vocabulary)/صفحات-الدرس.pdf",
+   "pages": 6,
+   "size_mb": 1.79,
+   "book_pages": [
+    54,
+    55
+   ],
+   "activity_printed_pages": [
+    48,
+    49
+   ],
+   "guide_pages": [
+    96,
+    97
+   ]
+  },
+  {
+   "code": "٤-٤",
+   "title": "Unit 4 Virtual Reality (Listening and Speaking)",
+   "unit": "Innovation",
+   "sessions": null,
+   "file": "٤-٤ Unit 4 Virtual Reality (Listening and Speaking)/صفحات-الدرس.pdf",
+   "pages": 7,
+   "size_mb": 2.12,
+   "book_pages": [
+    56,
+    57
+   ],
+   "activity_printed_pages": [
+    50,
+    51
+   ],
+   "guide_pages": [
+    98,
+    99,
+    100
+   ]
+  },
+  {
+   "code": "٤-٥",
+   "title": "Unit 5 E-Shopping (Writing)",
+   "unit": "Innovation",
+   "sessions": null,
+   "file": "٤-٥ Unit 5 E-Shopping (Writing)/صفحات-الدرس.pdf",
+   "pages": 9,
+   "size_mb": 2.06,
+   "book_pages": [
+    58,
+    59
+   ],
+   "activity_printed_pages": [
+    52,
+    53
+   ],
+   "guide_pages": [
+    101,
+    102,
+    103,
+    104,
+    105
+   ]
+  },
+  {
+   "code": "٤-٦",
+   "title": "Across Cultures",
+   "unit": "Innovation",
+   "sessions": null,
+   "file": "٤-٦ Across Cultures/صفحات-الدرس.pdf",
+   "pages": 3,
+   "size_mb": 2.26,
+   "book_pages": [
+    60,
+    61
+   ],
+   "activity_printed_pages": [
+    54
+   ]
+  },
+  {
+   "code": "٤-٧",
+   "title": "Reading for Pleasure",
+   "unit": "Innovation",
+   "sessions": null,
+   "file": "٤-٧ Reading for Pleasure/صفحات-الدرس.pdf",
+   "pages": 3,
+   "size_mb": 4.5,
+   "book_pages": [
+    62,
+    63
+   ],
+   "activity_printed_pages": [
+    55
+   ]
+  }
+ ]
+}
