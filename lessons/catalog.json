@@ -321,6 +321,17 @@
    "guide": true
   },
   {
+   "key": "watani-12",
+   "subject": "هذا وطني (الدراسات الاجتماعية)",
+   "grade": 12,
+   "semester": 1,
+   "title": "هذا وطني (الدراسات الاجتماعية)، الصف الثاني عشر، الفصل الدراسي الأول",
+   "folder": "lessons/watani-12",
+   "lessons": 6,
+   "activity": false,
+   "guide": true
+  },
+  {
    "key": "world-12",
    "subject": "العالم من حولي",
    "grade": 12,
