@@ -178,6 +178,17 @@
    "guide": false
   },
   {
+   "key": "insights3-12",
+   "subject": "اللغة الإنجليزية (English Insights 3)",
+   "grade": 12,
+   "semester": null,
+   "title": "اللغة الإنجليزية English Insights 3، الصف الثاني عشر (كتاب السنة كاملة)",
+   "folder": "lessons/insights3-12",
+   "lessons": 48,
+   "activity": true,
+   "guide": true
+  },
+  {
    "key": "math-applied-12-1",
    "subject": "الرياضيات الأساسية (التطبيقية)",
    "grade": 12,

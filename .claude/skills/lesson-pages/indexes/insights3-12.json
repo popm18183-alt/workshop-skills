@@ -1,0 +1,844 @@
+{
+ "subject": "english",
+ "grade": 12,
+ "semester": null,
+ "title": "اللغة الإنجليزية English Insights 3، الصف الثاني عشر (كتاب السنة كاملة)",
+ "edition": "Student's Book وWorkbook وTeacher's Guide طبعة 2021 (Cengage/National Geographic) (بوابة الوزارة؛ الدليل من أفدني)",
+ "pdf_offsets": {
+  "student": 6,
+  "activity": 4,
+  "guide": 6
+ },
+ "note": "كتاب سنة كاملة (٨ وحدات) لا يقسّمه الكتاب ولا البوابة إلى فصلين، فلم يمكن تحديد نصيب الفصل الأول بثقة؛ فُهرس الكتاب كله. رمز الدرس = رقم الوحدة وحرف القسم (A–E) كما في الكتاب، وW = Writing Insights. صفحة افتتاح الوحدة مع القسم A. مستبعَد: Starter وReview وGrammar challenge/consolidation وTrue story وWorking with words وGrammar GPS. Workbook: A (Vocabulary and skills) وB (Grammar) وC (Reading) وD (Everyday English) ربطت بالحرف نفسه، والقسم E (Culture) بلا Workbook. دليل المعلّم يكرّر صفحات الكتاب مع ملاحظاته، ورقم صفحته المطبوع = رقم صفحة الكتاب + ٢٦ (تحقّق في ١A و٥A و٨A).",
+ "page_numbers": "أرقام مطبوعة",
+ "units": {
+  "١": "The arts",
+  "٢": "Doing the right thing",
+  "٣": "Living in a changing world",
+  "٤": "Higher education",
+  "٥": "Important events",
+  "٦": "Get to work",
+  "٧": "The economy",
+  "٨": "Crossing borders"
+ },
+ "lessons": [
+  {
+   "code": "1A",
+   "title": "1A Architecture for the arts",
+   "unit": "The arts",
+   "book_pages": [
+    5,
+    6,
+    7
+   ],
+   "activity_printed_pages": [
+    8,
+    9
+   ],
+   "guide_pages": [
+    31,
+    32,
+    33
+   ]
+  },
+  {
+   "code": "1B",
+   "title": "1B On stage",
+   "unit": "The arts",
+   "book_pages": [
+    8,
+    9
+   ],
+   "activity_printed_pages": [
+    10,
+    11
+   ],
+   "guide_pages": [
+    34,
+    35
+   ]
+  },
+  {
+   "code": "1C",
+   "title": "1C Photographic art",
+   "unit": "The arts",
+   "book_pages": [
+    10,
+    11
+   ],
+   "activity_printed_pages": [
+    12,
+    13
+   ],
+   "guide_pages": [
+    36,
+    37
+   ]
+  },
+  {
+   "code": "1D",
+   "title": "1D Tastes in performing arts",
+   "unit": "The arts",
+   "book_pages": [
+    12,
+    13
+   ],
+   "activity_printed_pages": [
+    14,
+    15
+   ],
+   "guide_pages": [
+    38,
+    39
+   ]
+  },
+  {
+   "code": "1E",
+   "title": "1E Art in public places",
+   "unit": "The arts",
+   "book_pages": [
+    14,
+    15,
+    16
+   ],
+   "activity_printed_pages": [],
+   "guide_pages": [
+    40,
+    41,
+    42
+   ]
+  },
+  {
+   "code": "1W",
+   "title": "1W Writing Insights",
+   "unit": "The arts",
+   "book_pages": [
+    17,
+    18
+   ],
+   "activity_printed_pages": [
+    16,
+    17,
+    18
+   ],
+   "guide_pages": [
+    43,
+    44
+   ]
+  },
+  {
+   "code": "2A",
+   "title": "2A Human nature",
+   "unit": "Doing the right thing",
+   "book_pages": [
+    19,
+    20,
+    21
+   ],
+   "activity_printed_pages": [
+    20,
+    21
+   ],
+   "guide_pages": [
+    45,
+    46,
+    47
+   ]
+  },
+  {
+   "code": "2B",
+   "title": "2B Blowing the whistle",
+   "unit": "Doing the right thing",
+   "book_pages": [
+    22,
+    23
+   ],
+   "activity_printed_pages": [
+    22,
+    23
+   ],
+   "guide_pages": [
+    48,
+    49
+   ]
+  },
+  {
+   "code": "2C",
+   "title": "2C Ethical travel",
+   "unit": "Doing the right thing",
+   "book_pages": [
+    24,
+    25
+   ],
+   "activity_printed_pages": [
+    24,
+    25
+   ],
+   "guide_pages": [
+    50,
+    51
+   ]
+  },
+  {
+   "code": "2D",
+   "title": "2D The right thing to do",
+   "unit": "Doing the right thing",
+   "book_pages": [
+    26,
+    27
+   ],
+   "activity_printed_pages": [
+    26,
+    27
+   ],
+   "guide_pages": [
+    52,
+    53
+   ]
+  },
+  {
+   "code": "2E",
+   "title": "2E You’ve got to laugh",
+   "unit": "Doing the right thing",
+   "book_pages": [
+    28,
+    29
+   ],
+   "activity_printed_pages": [],
+   "guide_pages": [
+    54,
+    55
+   ]
+  },
+  {
+   "code": "2W",
+   "title": "2W Writing Insights",
+   "unit": "Doing the right thing",
+   "book_pages": [
+    31,
+    32
+   ],
+   "activity_printed_pages": [
+    28,
+    29
+   ],
+   "guide_pages": [
+    57,
+    58
+   ]
+  },
+  {
+   "code": "3A",
+   "title": "3A Embracing the future",
+   "unit": "Living in a changing world",
+   "book_pages": [
+    37,
+    38,
+    39
+   ],
+   "activity_printed_pages": [
+    34,
+    35
+   ],
+   "guide_pages": [
+    63,
+    64,
+    65
+   ]
+  },
+  {
+   "code": "3B",
+   "title": "3B Changing populations",
+   "unit": "Living in a changing world",
+   "book_pages": [
+    40,
+    41
+   ],
+   "activity_printed_pages": [
+    36,
+    37
+   ],
+   "guide_pages": [
+    66,
+    67
+   ]
+  },
+  {
+   "code": "3C",
+   "title": "3C Nanotechnology",
+   "unit": "Living in a changing world",
+   "book_pages": [
+    42,
+    43
+   ],
+   "activity_printed_pages": [
+    38,
+    39
+   ],
+   "guide_pages": [
+    68,
+    69
+   ]
+  },
+  {
+   "code": "3D",
+   "title": "3D Talking about the future",
+   "unit": "Living in a changing world",
+   "book_pages": [
+    44,
+    45
+   ],
+   "activity_printed_pages": [
+    40,
+    41
+   ],
+   "guide_pages": [
+    70,
+    71
+   ]
+  },
+  {
+   "code": "3E",
+   "title": "3E Changing food culture",
+   "unit": "Living in a changing world",
+   "book_pages": [
+    46,
+    47,
+    48
+   ],
+   "activity_printed_pages": [],
+   "guide_pages": [
+    72,
+    73,
+    74
+   ]
+  },
+  {
+   "code": "3W",
+   "title": "3W Writing Insights",
+   "unit": "Living in a changing world",
+   "book_pages": [
+    49,
+    50
+   ],
+   "activity_printed_pages": [
+    42,
+    43
+   ],
+   "guide_pages": [
+    75,
+    76
+   ]
+  },
+  {
+   "code": "4A",
+   "title": "4A Education systems",
+   "unit": "Higher education",
+   "book_pages": [
+    51,
+    52,
+    53
+   ],
+   "activity_printed_pages": [
+    46,
+    47
+   ],
+   "guide_pages": [
+    77,
+    78,
+    79
+   ]
+  },
+  {
+   "code": "4B",
+   "title": "4B Making the right choice",
+   "unit": "Higher education",
+   "book_pages": [
+    54,
+    55
+   ],
+   "activity_printed_pages": [
+    48,
+    49
+   ],
+   "guide_pages": [
+    80,
+    81
+   ]
+  },
+  {
+   "code": "4C",
+   "title": "4C Career paths",
+   "unit": "Higher education",
+   "book_pages": [
+    56,
+    57
+   ],
+   "activity_printed_pages": [
+    50,
+    51
+   ],
+   "guide_pages": [
+    82,
+    83
+   ]
+  },
+  {
+   "code": "4D",
+   "title": "4D Talking about obligations",
+   "unit": "Higher education",
+   "book_pages": [
+    58,
+    59
+   ],
+   "activity_printed_pages": [
+    52,
+    53
+   ],
+   "guide_pages": [
+    84,
+    85
+   ]
+  },
+  {
+   "code": "4E",
+   "title": "4E University life",
+   "unit": "Higher education",
+   "book_pages": [
+    60,
+    61
+   ],
+   "activity_printed_pages": [],
+   "guide_pages": [
+    86,
+    87
+   ]
+  },
+  {
+   "code": "4W",
+   "title": "4W Writing Insights",
+   "unit": "Higher education",
+   "book_pages": [
+    63,
+    64
+   ],
+   "activity_printed_pages": [
+    54,
+    55
+   ],
+   "guide_pages": [
+    89,
+    90
+   ]
+  },
+  {
+   "code": "5A",
+   "title": "5A Coming of age",
+   "unit": "Important events",
+   "book_pages": [
+    69,
+    70,
+    71
+   ],
+   "activity_printed_pages": [
+    60,
+    61
+   ],
+   "guide_pages": [
+    95,
+    96,
+    97
+   ]
+  },
+  {
+   "code": "5B",
+   "title": "5B Wedding traditions",
+   "unit": "Important events",
+   "book_pages": [
+    72,
+    73
+   ],
+   "activity_printed_pages": [
+    62,
+    63
+   ],
+   "guide_pages": [
+    98,
+    99
+   ]
+  },
+  {
+   "code": "5C",
+   "title": "5C Birth and birthdays",
+   "unit": "Important events",
+   "book_pages": [
+    74,
+    75
+   ],
+   "activity_printed_pages": [
+    64,
+    65
+   ],
+   "guide_pages": [
+    100,
+    101
+   ]
+  },
+  {
+   "code": "5D",
+   "title": "5D Traditions and festivals",
+   "unit": "Important events",
+   "book_pages": [
+    76,
+    77
+   ],
+   "activity_printed_pages": [
+    66,
+    67
+   ],
+   "guide_pages": [
+    102,
+    103
+   ]
+  },
+  {
+   "code": "5E",
+   "title": "5E How people celebrate",
+   "unit": "Important events",
+   "book_pages": [
+    78,
+    79,
+    80
+   ],
+   "activity_printed_pages": [],
+   "guide_pages": [
+    104,
+    105,
+    106
+   ]
+  },
+  {
+   "code": "5W",
+   "title": "5W Writing Insights",
+   "unit": "Important events",
+   "book_pages": [
+    81,
+    82
+   ],
+   "activity_printed_pages": [
+    68,
+    69
+   ],
+   "guide_pages": [
+    107,
+    108
+   ]
+  },
+  {
+   "code": "6A",
+   "title": "6A The right person for the job",
+   "unit": "Get to work",
+   "book_pages": [
+    83,
+    84,
+    85
+   ],
+   "activity_printed_pages": [
+    72,
+    73
+   ],
+   "guide_pages": [
+    109,
+    110,
+    111
+   ]
+  },
+  {
+   "code": "6B",
+   "title": "6B Animals at work",
+   "unit": "Get to work",
+   "book_pages": [
+    86,
+    87
+   ],
+   "activity_printed_pages": [
+    74,
+    75
+   ],
+   "guide_pages": [
+    112,
+    113
+   ]
+  },
+  {
+   "code": "6C",
+   "title": "6C A traditional occupation",
+   "unit": "Get to work",
+   "book_pages": [
+    88,
+    89
+   ],
+   "activity_printed_pages": [
+    76,
+    77
+   ],
+   "guide_pages": [
+    114,
+    115
+   ]
+  },
+  {
+   "code": "6D",
+   "title": "6D Making conversation",
+   "unit": "Get to work",
+   "book_pages": [
+    90,
+    91
+   ],
+   "activity_printed_pages": [
+    78,
+    79
+   ],
+   "guide_pages": [
+    116,
+    117
+   ]
+  },
+  {
+   "code": "6E",
+   "title": "6E Work culture",
+   "unit": "Get to work",
+   "book_pages": [
+    92,
+    93
+   ],
+   "activity_printed_pages": [],
+   "guide_pages": [
+    118,
+    119
+   ]
+  },
+  {
+   "code": "6W",
+   "title": "6W Writing Insights",
+   "unit": "Get to work",
+   "book_pages": [
+    95,
+    96
+   ],
+   "activity_printed_pages": [
+    80,
+    81
+   ],
+   "guide_pages": [
+    121,
+    122
+   ]
+  },
+  {
+   "code": "7A",
+   "title": "7A Freeconomics",
+   "unit": "The economy",
+   "book_pages": [
+    101,
+    102,
+    103
+   ],
+   "activity_printed_pages": [
+    86,
+    87
+   ],
+   "guide_pages": [
+    127,
+    128,
+    129
+   ]
+  },
+  {
+   "code": "7B",
+   "title": "7B Stone Age economics",
+   "unit": "The economy",
+   "book_pages": [
+    104,
+    105
+   ],
+   "activity_printed_pages": [
+    88,
+    89
+   ],
+   "guide_pages": [
+    130,
+    131
+   ]
+  },
+  {
+   "code": "7C",
+   "title": "7C Social entrepreneurs",
+   "unit": "The economy",
+   "book_pages": [
+    106,
+    107
+   ],
+   "activity_printed_pages": [
+    90,
+    91
+   ],
+   "guide_pages": [
+    132,
+    133
+   ]
+  },
+  {
+   "code": "7D",
+   "title": "7D Negotiating",
+   "unit": "The economy",
+   "book_pages": [
+    108,
+    109
+   ],
+   "activity_printed_pages": [
+    92,
+    93
+   ],
+   "guide_pages": [
+    134,
+    135
+   ]
+  },
+  {
+   "code": "7E",
+   "title": "7E The third sector",
+   "unit": "The economy",
+   "book_pages": [
+    110,
+    111,
+    112
+   ],
+   "activity_printed_pages": [],
+   "guide_pages": [
+    136,
+    137,
+    138
+   ]
+  },
+  {
+   "code": "7W",
+   "title": "7W Writing Insights",
+   "unit": "The economy",
+   "book_pages": [
+    113,
+    114
+   ],
+   "activity_printed_pages": [
+    94,
+    95
+   ],
+   "guide_pages": [
+    139,
+    140
+   ]
+  },
+  {
+   "code": "8A",
+   "title": "8A International cooperation",
+   "unit": "Crossing borders",
+   "book_pages": [
+    115,
+    116,
+    117
+   ],
+   "activity_printed_pages": [
+    98,
+    99
+   ],
+   "guide_pages": [
+    141,
+    142,
+    143
+   ]
+  },
+  {
+   "code": "8B",
+   "title": "8B Global action Earth Hour Earth Hour",
+   "unit": "Crossing borders",
+   "book_pages": [
+    118,
+    119
+   ],
+   "activity_printed_pages": [
+    100,
+    101
+   ],
+   "guide_pages": [
+    144,
+    145
+   ]
+  },
+  {
+   "code": "8C",
+   "title": "8C Going away",
+   "unit": "Crossing borders",
+   "book_pages": [
+    120,
+    121
+   ],
+   "activity_printed_pages": [
+    102,
+    103
+   ],
+   "guide_pages": [
+    146,
+    147
+   ]
+  },
+  {
+   "code": "8D",
+   "title": "8D Travel experiences",
+   "unit": "Crossing borders",
+   "book_pages": [
+    122,
+    123
+   ],
+   "activity_printed_pages": [
+    104,
+    105
+   ],
+   "guide_pages": [
+    148,
+    149
+   ]
+  },
+  {
+   "code": "8E",
+   "title": "8E Between two cultures?",
+   "unit": "Crossing borders",
+   "book_pages": [
+    124,
+    125
+   ],
+   "activity_printed_pages": [],
+   "guide_pages": [
+    150,
+    151
+   ]
+  },
+  {
+   "code": "8W",
+   "title": "8W Writing Insights",
+   "unit": "Crossing borders",
+   "book_pages": [
+    127,
+    128
+   ],
+   "activity_printed_pages": [
+    106,
+    107
+   ],
+   "guide_pages": [
+    153,
+    154
+   ]
+  }
+ ],
+ "verified": "٢٠٢٦-١١-٢٧: الأقسام من رؤوس الصفحات والفروق من أرقام التذييل؛ نظرتُ في صور أول صفحة من 1A و4E و6C و8W في الكتب الثلاثة، وتحقّقت أن صفحة الدليل = صفحة الكتاب + ٢٦ في ١A و٥A و٨A؛ كتاب سنة كاملة؛ التقطيع الكامل بلا تنبيهات."
+}

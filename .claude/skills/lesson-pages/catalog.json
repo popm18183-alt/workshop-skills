@@ -284,6 +284,19 @@
    "index": "indexes/insights2-11.json",
    "lessons": "lessons/insights2-11",
    "tested": "٢٠٢٦-١١-٢٧: ٤٨ درساً (٨ وحدات × ٦ أقسام) بـ Student's Book وWorkbook، للسنة كاملة (لا تقسيم فصلي في الكتاب)؛ لا دليل معلّم؛ تحقّق التقطيع بالنظر بلا تنبيهات."
+  },
+  {
+   "key": "insights3-12",
+   "subject": "اللغة الإنجليزية (English Insights 3)",
+   "grade": 12,
+   "semester": null,
+   "source": "بوابة وزارة التربية والتعليم + أفدني (دليل المعلم)",
+   "student": "https://home.moe.gov.om/files/manaheg/ict-g12-cls12-insights3-sb.pdf",
+   "activity": null,
+   "guide": "https://om.afedne.com/library/file/2763",
+   "index": "indexes/insights3-12.json",
+   "lessons": "lessons/insights3-12",
+   "tested": "٢٠٢٦-١١-٢٧: ٤٨ درساً بـ Student's Book وWorkbook وTeacher's Guide، للسنة كاملة (لا تقسيم فصلي في الكتاب)؛ تحقّق التقطيع بالنظر بلا تنبيهات."
   }
  ]
 }
