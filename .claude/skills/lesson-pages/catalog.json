@@ -388,6 +388,19 @@
    "index": "indexes/hadhara-11.json",
    "lessons": "lessons/hadhara-11",
    "tested": "٢٠٢٦-١١-٢٧: ١٥ درساً (كتاب السنة) بكتاب الطالب ودليل المعلم (صفحات الدليل على مستوى الوحدة)؛ تحقّق التقطيع بالنظر بلا تنبيهات."
+  },
+  {
+   "key": "geo-tech-12",
+   "subject": "الجغرافيا والتقنيات الحديثة",
+   "grade": 12,
+   "semester": null,
+   "source": "بوابة وزارة التربية والتعليم + أفدني (دليل المعلم)",
+   "student": "https://home.moe.gov.om/files/manaheg/ict-g12-cls12-social-it.pdf",
+   "activity": null,
+   "guide": "https://om.afedne.com/library/file/388",
+   "index": "indexes/geo-tech-12.json",
+   "lessons": "lessons/geo-tech-12",
+   "tested": "٢٠٢٦-١١-٢٧: ١٦ درساً (كتاب السنة) بكتاب الطالب ودليل المعلم؛ تحقّق التقطيع بالنظر بلا تنبيهات."
   }
  ]
 }

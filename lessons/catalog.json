@@ -244,6 +244,17 @@
    "guide": false
   },
   {
+   "key": "geo-tech-12",
+   "subject": "الجغرافيا والتقنيات الحديثة",
+   "grade": 12,
+   "semester": null,
+   "title": "الجغرافيا والتقنيات الحديثة، الصف الثاني عشر (كتاب السنة كاملة)",
+   "folder": "lessons/geo-tech-12",
+   "lessons": 16,
+   "activity": false,
+   "guide": true
+  },
+  {
    "key": "insights3-12",
    "subject": "اللغة الإنجليزية (English Insights 3)",
    "grade": 12,
