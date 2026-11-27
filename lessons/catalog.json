@@ -13,6 +13,17 @@
    "guide": false
   },
   {
+   "key": "phys-10-1",
+   "subject": "الفيزياء",
+   "grade": 10,
+   "semester": 1,
+   "title": "الفيزياء، الصف العاشر، الفصل الدراسي الأول (منهج سلطنة عُمان، سلسلة كامبريدج)",
+   "folder": "lessons/phys-10-1",
+   "lessons": 29,
+   "activity": true,
+   "guide": false
+  },
+  {
    "key": "bio-11-1",
    "subject": "الأحياء",
    "grade": 11,
