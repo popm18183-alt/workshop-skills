@@ -35,6 +35,17 @@
    "guide": true
   },
   {
+   "key": "phys-11-1",
+   "subject": "الفيزياء",
+   "grade": 11,
+   "semester": 1,
+   "title": "الفيزياء، الصف الحادي عشر، الفصل الدراسي الأول (منهج سلطنة عُمان، سلسلة كامبريدج)",
+   "folder": "lessons/phys-11-1",
+   "lessons": 37,
+   "activity": true,
+   "guide": true
+  },
+  {
    "key": "math-applied-12-1",
    "subject": "الرياضيات الأساسية (التطبيقية)",
    "grade": 12,
