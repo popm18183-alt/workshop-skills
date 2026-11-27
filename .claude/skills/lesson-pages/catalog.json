@@ -128,6 +128,19 @@
    "index": "indexes/bio-11-1.json",
    "lessons": "lessons/bio-11-1",
    "tested": "٢٠٢٦-١١-٢٧: ٢٤ موضوعاً بكتاب الطالب وكتاب التجارب والأنشطة؛ دليل المعلم (نسخة DRAFT) للوحدتين ١ و٢ فقط؛ تحقّق التقطيع بالنظر بلا تنبيهات."
+  },
+  {
+   "key": "chem-12-1",
+   "subject": "الكيمياء",
+   "grade": 12,
+   "semester": 1,
+   "source": "بوابة وزارة التربية والتعليم + أفدني (دليل المعلم)",
+   "student": "https://home.moe.gov.om/files/manaheg/ict-g12-cls12-chem-p1.pdf",
+   "activity": "https://home.moe.gov.om/files/manaheg/ict-g12-cls12-chemwb-p1.pdf",
+   "guide": "https://om.afedne.com/library/file/382",
+   "index": "indexes/chem-12-1.json",
+   "lessons": "lessons/chem-12-1",
+   "tested": "٢٠٢٦-١١-٢٧: ٢٣ موضوعاً بكتاب الطالب وكتاب التجارب والأنشطة ودليل المعلم؛ تحقّق التقطيع بالنظر بلا تنبيهات."
   }
  ]
 }

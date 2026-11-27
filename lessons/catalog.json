@@ -68,6 +68,17 @@
    "guide": true
   },
   {
+   "key": "chem-12-1",
+   "subject": "الكيمياء",
+   "grade": 12,
+   "semester": 1,
+   "title": "الكيمياء، الصف الثاني عشر، الفصل الدراسي الأول (منهج سلطنة عُمان، سلسلة كامبريدج)",
+   "folder": "lessons/chem-12-1",
+   "lessons": 23,
+   "activity": true,
+   "guide": true
+  },
+  {
    "key": "math-applied-12-1",
    "subject": "الرياضيات الأساسية (التطبيقية)",
    "grade": 12,
