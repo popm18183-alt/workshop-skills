@@ -258,6 +258,19 @@
    "index": "indexes/english-11-1.json",
    "lessons": "lessons/english-11-1",
    "tested": "٢٠٢٦-١١-٢٧: ٢٨ درساً (٤ محاور × ٧) بـ Coursebook وWorkbook وTeacher's Book (طبعة 2017، وحداتها مطابقة)؛ تحقّق التقطيع بالنظر بلا تنبيهات."
+  },
+  {
+   "key": "english-12-1",
+   "subject": "اللغة الإنجليزية",
+   "grade": 12,
+   "semester": 1,
+   "source": "بوابة وزارة التربية والتعليم",
+   "student": "https://home.moe.gov.om/files/manaheg/ict-g12-cls12-cb-12a.pdf",
+   "activity": "https://home.moe.gov.om/files/manaheg/ict-g12-cls12-wb-12a.pdf",
+   "guide": null,
+   "index": "indexes/english-12-1.json",
+   "lessons": "lessons/english-12-1",
+   "tested": "٢٠٢٦-١١-٢٧: ٢٨ درساً (٤ محاور × ٧) بـ Coursebook وWorkbook؛ دليل أفدني المتاح هو 12B (الفصل الثاني) فلم يُربط؛ تحقّق التقطيع بالنظر بلا تنبيهات."
   }
  ]
 }

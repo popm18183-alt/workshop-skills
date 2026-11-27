@@ -156,6 +156,17 @@
    "guide": true
   },
   {
+   "key": "english-12-1",
+   "subject": "اللغة الإنجليزية",
+   "grade": 12,
+   "semester": 1,
+   "title": "اللغة الإنجليزية Engage with English 12A، الصف الثاني عشر، الفصل الدراسي الأول",
+   "folder": "lessons/english-12-1",
+   "lessons": 28,
+   "activity": true,
+   "guide": false
+  },
+  {
    "key": "math-applied-12-1",
    "subject": "الرياضيات الأساسية (التطبيقية)",
    "grade": 12,

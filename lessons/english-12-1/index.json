@@ -1,0 +1,482 @@
+{
+ "subject": "english",
+ "grade": 12,
+ "semester": 1,
+ "title": "اللغة الإنجليزية Engage with English 12A، الصف الثاني عشر، الفصل الدراسي الأول",
+ "edition": "Coursebook وWorkbook 12A طبعة 2026 المنقّحة (بوابة الوزارة)",
+ "page_numbers": "أرقام مطبوعة",
+ "lessons": [
+  {
+   "code": "١-١",
+   "title": "Unit 1 A Fair Exchange (Reading)",
+   "unit": "Retail Therapy",
+   "sessions": null,
+   "file": "١-١ Unit 1 A Fair Exchange (Reading)/صفحات-الدرس.pdf",
+   "pages": 5,
+   "size_mb": 1.88,
+   "book_pages": [
+    1,
+    2,
+    3
+   ],
+   "activity_printed_pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "code": "١-٢",
+   "title": "Unit 2 What's in a Name? (Grammar)",
+   "unit": "Retail Therapy",
+   "sessions": null,
+   "file": "١-٢ Unit 2 What's in a Name (Grammar)/صفحات-الدرس.pdf",
+   "pages": 4,
+   "size_mb": 1.55,
+   "book_pages": [
+    4,
+    5
+   ],
+   "activity_printed_pages": [
+    4,
+    5
+   ]
+  },
+  {
+   "code": "١-٣",
+   "title": "Unit 3 Shop Till You Drop (Vocabulary)",
+   "unit": "Retail Therapy",
+   "sessions": null,
+   "file": "١-٣ Unit 3 Shop Till You Drop (Vocabulary)/صفحات-الدرس.pdf",
+   "pages": 4,
+   "size_mb": 1.27,
+   "book_pages": [
+    6,
+    7
+   ],
+   "activity_printed_pages": [
+    6,
+    7
+   ]
+  },
+  {
+   "code": "١-٤",
+   "title": "Unit 4 Malls and Markets (Listening and Speaking)",
+   "unit": "Retail Therapy",
+   "sessions": null,
+   "file": "١-٤ Unit 4 Malls and Markets (Listening and Speaking)/صفحات-الدرس.pdf",
+   "pages": 4,
+   "size_mb": 1.13,
+   "book_pages": [
+    8,
+    9
+   ],
+   "activity_printed_pages": [
+    8,
+    9
+   ]
+  },
+  {
+   "code": "١-٥",
+   "title": "Unit 5 Adverts – Appealing or Appalling? (Writing)",
+   "unit": "Retail Therapy",
+   "sessions": null,
+   "file": "١-٥ Unit 5 Adverts – Appealing or Appalling (Writing)/صفحات-الدرس.pdf",
+   "pages": 4,
+   "size_mb": 1.23,
+   "book_pages": [
+    10,
+    11
+   ],
+   "activity_printed_pages": [
+    10,
+    11
+   ]
+  },
+  {
+   "code": "١-٦",
+   "title": "Across Cultures",
+   "unit": "Retail Therapy",
+   "sessions": null,
+   "file": "١-٦ Across Cultures/صفحات-الدرس.pdf",
+   "pages": 3,
+   "size_mb": 0.71,
+   "book_pages": [
+    12,
+    13
+   ],
+   "activity_printed_pages": [
+    12
+   ]
+  },
+  {
+   "code": "١-٧",
+   "title": "Reading for Pleasure",
+   "unit": "Retail Therapy",
+   "sessions": null,
+   "file": "١-٧ Reading for Pleasure/صفحات-الدرس.pdf",
+   "pages": 3,
+   "size_mb": 0.91,
+   "book_pages": [
+    14,
+    15
+   ],
+   "activity_printed_pages": [
+    13
+   ]
+  },
+  {
+   "code": "٢-١",
+   "title": "Unit 1 Goodbye, School! (Reading)",
+   "unit": "Starting University",
+   "sessions": null,
+   "file": "٢-١ Unit 1 Goodbye, School! (Reading)/صفحات-الدرس.pdf",
+   "pages": 5,
+   "size_mb": 1.71,
+   "book_pages": [
+    17,
+    18,
+    19
+   ],
+   "activity_printed_pages": [
+    16,
+    17
+   ]
+  },
+  {
+   "code": "٢-٢",
+   "title": "Unit 2 Coping with Change (Grammar)",
+   "unit": "Starting University",
+   "sessions": null,
+   "file": "٢-٢ Unit 2 Coping with Change (Grammar)/صفحات-الدرس.pdf",
+   "pages": 4,
+   "size_mb": 1.97,
+   "book_pages": [
+    20,
+    21
+   ],
+   "activity_printed_pages": [
+    18,
+    19
+   ]
+  },
+  {
+   "code": "٢-٣",
+   "title": "Unit 3 Studying Abroad (Vocabulary)",
+   "unit": "Starting University",
+   "sessions": null,
+   "file": "٢-٣ Unit 3 Studying Abroad (Vocabulary)/صفحات-الدرس.pdf",
+   "pages": 4,
+   "size_mb": 1.65,
+   "book_pages": [
+    22,
+    23
+   ],
+   "activity_printed_pages": [
+    20,
+    21
+   ]
+  },
+  {
+   "code": "٢-٤",
+   "title": "Unit 4 A Helping Hand (Listening and Speaking)",
+   "unit": "Starting University",
+   "sessions": null,
+   "file": "٢-٤ Unit 4 A Helping Hand (Listening and Speaking)/صفحات-الدرس.pdf",
+   "pages": 4,
+   "size_mb": 1.8,
+   "book_pages": [
+    24,
+    25
+   ],
+   "activity_printed_pages": [
+    22,
+    23
+   ]
+  },
+  {
+   "code": "٢-٥",
+   "title": "Unit 5 A Letter to a Teacher (Writing)",
+   "unit": "Starting University",
+   "sessions": null,
+   "file": "٢-٥ Unit 5 A Letter to a Teacher (Writing)/صفحات-الدرس.pdf",
+   "pages": 4,
+   "size_mb": 1.25,
+   "book_pages": [
+    26,
+    27
+   ],
+   "activity_printed_pages": [
+    24,
+    25
+   ]
+  },
+  {
+   "code": "٢-٦",
+   "title": "Across Cultures",
+   "unit": "Starting University",
+   "sessions": null,
+   "file": "٢-٦ Across Cultures/صفحات-الدرس.pdf",
+   "pages": 3,
+   "size_mb": 1.01,
+   "book_pages": [
+    28,
+    29
+   ],
+   "activity_printed_pages": [
+    26
+   ]
+  },
+  {
+   "code": "٢-٧",
+   "title": "Reading for Pleasure",
+   "unit": "Starting University",
+   "sessions": null,
+   "file": "٢-٧ Reading for Pleasure/صفحات-الدرس.pdf",
+   "pages": 3,
+   "size_mb": 1.38,
+   "book_pages": [
+    30,
+    31
+   ],
+   "activity_printed_pages": [
+    27
+   ]
+  },
+  {
+   "code": "٣-١",
+   "title": "Unit 1 A Warm Welcome (Reading)",
+   "unit": "Tourism and Hospitality",
+   "sessions": null,
+   "file": "٣-١ Unit 1 A Warm Welcome (Reading)/صفحات-الدرس.pdf",
+   "pages": 5,
+   "size_mb": 1.82,
+   "book_pages": [
+    33,
+    34,
+    35
+   ],
+   "activity_printed_pages": [
+    30,
+    31
+   ]
+  },
+  {
+   "code": "٣-٢",
+   "title": "Unit 2 Work and Travel (Grammar)",
+   "unit": "Tourism and Hospitality",
+   "sessions": null,
+   "file": "٣-٢ Unit 2 Work and Travel (Grammar)/صفحات-الدرس.pdf",
+   "pages": 4,
+   "size_mb": 1.26,
+   "book_pages": [
+    36,
+    37
+   ],
+   "activity_printed_pages": [
+    32,
+    33
+   ]
+  },
+  {
+   "code": "٣-٣",
+   "title": "Unit 3 Popular Destinations (Vocabulary)",
+   "unit": "Tourism and Hospitality",
+   "sessions": null,
+   "file": "٣-٣ Unit 3 Popular Destinations (Vocabulary)/صفحات-الدرس.pdf",
+   "pages": 4,
+   "size_mb": 1.19,
+   "book_pages": [
+    38,
+    39
+   ],
+   "activity_printed_pages": [
+    34,
+    35
+   ]
+  },
+  {
+   "code": "٣-٤",
+   "title": "Unit 4 Service With a Smile (Listening and Speaking)",
+   "unit": "Tourism and Hospitality",
+   "sessions": null,
+   "file": "٣-٤ Unit 4 Service With a Smile (Listening and Speaking)/صفحات-الدرس.pdf",
+   "pages": 4,
+   "size_mb": 1.05,
+   "book_pages": [
+    40,
+    41
+   ],
+   "activity_printed_pages": [
+    36,
+    37
+   ]
+  },
+  {
+   "code": "٣-٥",
+   "title": "Unit 5 Eating Out (Writing)",
+   "unit": "Tourism and Hospitality",
+   "sessions": null,
+   "file": "٣-٥ Unit 5 Eating Out (Writing)/صفحات-الدرس.pdf",
+   "pages": 4,
+   "size_mb": 1.06,
+   "book_pages": [
+    42,
+    43
+   ],
+   "activity_printed_pages": [
+    38,
+    39
+   ]
+  },
+  {
+   "code": "٣-٦",
+   "title": "Across Cultures",
+   "unit": "Tourism and Hospitality",
+   "sessions": null,
+   "file": "٣-٦ Across Cultures/صفحات-الدرس.pdf",
+   "pages": 3,
+   "size_mb": 0.74,
+   "book_pages": [
+    44,
+    45
+   ],
+   "activity_printed_pages": [
+    40
+   ]
+  },
+  {
+   "code": "٣-٧",
+   "title": "Reading for Pleasure",
+   "unit": "Tourism and Hospitality",
+   "sessions": null,
+   "file": "٣-٧ Reading for Pleasure/صفحات-الدرس.pdf",
+   "pages": 3,
+   "size_mb": 1.08,
+   "book_pages": [
+    46,
+    47
+   ],
+   "activity_printed_pages": [
+    41
+   ]
+  },
+  {
+   "code": "٤-١",
+   "title": "Unit 1 Aviation Then and Now (Reading)",
+   "unit": "Travel and Transport",
+   "sessions": null,
+   "file": "٤-١ Unit 1 Aviation Then and Now (Reading)/صفحات-الدرس.pdf",
+   "pages": 5,
+   "size_mb": 1.65,
+   "book_pages": [
+    49,
+    50,
+    51
+   ],
+   "activity_printed_pages": [
+    44,
+    45
+   ]
+  },
+  {
+   "code": "٤-٢",
+   "title": "Unit 2 Congestion – A Growing Issue (Grammar)",
+   "unit": "Travel and Transport",
+   "sessions": null,
+   "file": "٤-٢ Unit 2 Congestion – A Growing Issue (Grammar)/صفحات-الدرس.pdf",
+   "pages": 4,
+   "size_mb": 1.7,
+   "book_pages": [
+    52,
+    53
+   ],
+   "activity_printed_pages": [
+    46,
+    47
+   ]
+  },
+  {
+   "code": "٤-٣",
+   "title": "Unit 3 Safety on the Roads (Vocabulary)",
+   "unit": "Travel and Transport",
+   "sessions": null,
+   "file": "٤-٣ Unit 3 Safety on the Roads (Vocabulary)/صفحات-الدرس.pdf",
+   "pages": 4,
+   "size_mb": 1.36,
+   "book_pages": [
+    54,
+    55
+   ],
+   "activity_printed_pages": [
+    48,
+    49
+   ]
+  },
+  {
+   "code": "٤-٤",
+   "title": "Unit 4 Jobs in Airports and Aviation (Listening and Speaking)",
+   "unit": "Travel and Transport",
+   "sessions": null,
+   "file": "٤-٤ Unit 4 Jobs in Airports and Aviation (Listening and Speaking)/صفحات-الدرس.pdf",
+   "pages": 4,
+   "size_mb": 1.28,
+   "book_pages": [
+    56,
+    57
+   ],
+   "activity_printed_pages": [
+    50,
+    51
+   ]
+  },
+  {
+   "code": "٤-٥",
+   "title": "Unit 5 The Train Is Approaching (Writing)",
+   "unit": "Travel and Transport",
+   "sessions": null,
+   "file": "٤-٥ Unit 5 The Train Is Approaching (Writing)/صفحات-الدرس.pdf",
+   "pages": 4,
+   "size_mb": 1.24,
+   "book_pages": [
+    58,
+    59
+   ],
+   "activity_printed_pages": [
+    52,
+    53
+   ]
+  },
+  {
+   "code": "٤-٦",
+   "title": "Across Cultures",
+   "unit": "Travel and Transport",
+   "sessions": null,
+   "file": "٤-٦ Across Cultures/صفحات-الدرس.pdf",
+   "pages": 3,
+   "size_mb": 1.12,
+   "book_pages": [
+    60,
+    61
+   ],
+   "activity_printed_pages": [
+    54
+   ]
+  },
+  {
+   "code": "٤-٧",
+   "title": "Reading for Pleasure",
+   "unit": "Travel and Transport",
+   "sessions": null,
+   "file": "٤-٧ Reading for Pleasure/صفحات-الدرس.pdf",
+   "pages": 3,
+   "size_mb": 1.29,
+   "book_pages": [
+    62,
+    63
+   ],
+   "activity_printed_pages": [
+    55
+   ]
+  }
+ ]
+}

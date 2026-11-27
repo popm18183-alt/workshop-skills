@@ -1,0 +1,410 @@
+{
+ "subject": "english",
+ "grade": 12,
+ "semester": 1,
+ "title": "اللغة الإنجليزية Engage with English 12A، الصف الثاني عشر، الفصل الدراسي الأول",
+ "edition": "Coursebook وWorkbook 12A طبعة 2026 المنقّحة (بوابة الوزارة)",
+ "pdf_offsets": {
+  "student": 16,
+  "activity": 13
+ },
+ "note": "أربعة محاور (Themes)، في كل محور خمس وحدات (Reading، Grammar، Vocabulary، Listening and Speaking، Writing) ثم Across Cultures وReading for Pleasure؛ كل منها درس، وصفحة افتتاح المحور مع الوحدة الأولى. مستبعَد: Review and Reference وCommunication Activities وأقسام المراجع. دليل المعلّم المتاح في أفدني (رقم 369) هو Teacher's Book Grade 12B طبعة 2016 للفصل الثاني (محاوره: News and the Media، Work and Careers، Health and Safety، Citizenship) فلم يُربط.",
+ "page_numbers": "أرقام مطبوعة",
+ "units": {
+  "١": "Retail Therapy",
+  "٢": "Starting University",
+  "٣": "Tourism and Hospitality",
+  "٤": "Travel and Transport"
+ },
+ "lessons": [
+  {
+   "code": "١-١",
+   "title": "Unit 1 A Fair Exchange (Reading)",
+   "unit": "Retail Therapy",
+   "book_pages": [
+    1,
+    2,
+    3
+   ],
+   "activity_printed_pages": [
+    2,
+    3
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "١-٢",
+   "title": "Unit 2 What's in a Name? (Grammar)",
+   "unit": "Retail Therapy",
+   "book_pages": [
+    4,
+    5
+   ],
+   "activity_printed_pages": [
+    4,
+    5
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "١-٣",
+   "title": "Unit 3 Shop Till You Drop (Vocabulary)",
+   "unit": "Retail Therapy",
+   "book_pages": [
+    6,
+    7
+   ],
+   "activity_printed_pages": [
+    6,
+    7
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "١-٤",
+   "title": "Unit 4 Malls and Markets (Listening and Speaking)",
+   "unit": "Retail Therapy",
+   "book_pages": [
+    8,
+    9
+   ],
+   "activity_printed_pages": [
+    8,
+    9
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "١-٥",
+   "title": "Unit 5 Adverts – Appealing or Appalling? (Writing)",
+   "unit": "Retail Therapy",
+   "book_pages": [
+    10,
+    11
+   ],
+   "activity_printed_pages": [
+    10,
+    11
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "١-٦",
+   "title": "Across Cultures",
+   "unit": "Retail Therapy",
+   "book_pages": [
+    12,
+    13
+   ],
+   "activity_printed_pages": [
+    12
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "١-٧",
+   "title": "Reading for Pleasure",
+   "unit": "Retail Therapy",
+   "book_pages": [
+    14,
+    15
+   ],
+   "activity_printed_pages": [
+    13
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "٢-١",
+   "title": "Unit 1 Goodbye, School! (Reading)",
+   "unit": "Starting University",
+   "book_pages": [
+    17,
+    18,
+    19
+   ],
+   "activity_printed_pages": [
+    16,
+    17
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "٢-٢",
+   "title": "Unit 2 Coping with Change (Grammar)",
+   "unit": "Starting University",
+   "book_pages": [
+    20,
+    21
+   ],
+   "activity_printed_pages": [
+    18,
+    19
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "٢-٣",
+   "title": "Unit 3 Studying Abroad (Vocabulary)",
+   "unit": "Starting University",
+   "book_pages": [
+    22,
+    23
+   ],
+   "activity_printed_pages": [
+    20,
+    21
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "٢-٤",
+   "title": "Unit 4 A Helping Hand (Listening and Speaking)",
+   "unit": "Starting University",
+   "book_pages": [
+    24,
+    25
+   ],
+   "activity_printed_pages": [
+    22,
+    23
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "٢-٥",
+   "title": "Unit 5 A Letter to a Teacher (Writing)",
+   "unit": "Starting University",
+   "book_pages": [
+    26,
+    27
+   ],
+   "activity_printed_pages": [
+    24,
+    25
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "٢-٦",
+   "title": "Across Cultures",
+   "unit": "Starting University",
+   "book_pages": [
+    28,
+    29
+   ],
+   "activity_printed_pages": [
+    26
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "٢-٧",
+   "title": "Reading for Pleasure",
+   "unit": "Starting University",
+   "book_pages": [
+    30,
+    31
+   ],
+   "activity_printed_pages": [
+    27
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "٣-١",
+   "title": "Unit 1 A Warm Welcome (Reading)",
+   "unit": "Tourism and Hospitality",
+   "book_pages": [
+    33,
+    34,
+    35
+   ],
+   "activity_printed_pages": [
+    30,
+    31
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "٣-٢",
+   "title": "Unit 2 Work and Travel (Grammar)",
+   "unit": "Tourism and Hospitality",
+   "book_pages": [
+    36,
+    37
+   ],
+   "activity_printed_pages": [
+    32,
+    33
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "٣-٣",
+   "title": "Unit 3 Popular Destinations (Vocabulary)",
+   "unit": "Tourism and Hospitality",
+   "book_pages": [
+    38,
+    39
+   ],
+   "activity_printed_pages": [
+    34,
+    35
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "٣-٤",
+   "title": "Unit 4 Service With a Smile (Listening and Speaking)",
+   "unit": "Tourism and Hospitality",
+   "book_pages": [
+    40,
+    41
+   ],
+   "activity_printed_pages": [
+    36,
+    37
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "٣-٥",
+   "title": "Unit 5 Eating Out (Writing)",
+   "unit": "Tourism and Hospitality",
+   "book_pages": [
+    42,
+    43
+   ],
+   "activity_printed_pages": [
+    38,
+    39
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "٣-٦",
+   "title": "Across Cultures",
+   "unit": "Tourism and Hospitality",
+   "book_pages": [
+    44,
+    45
+   ],
+   "activity_printed_pages": [
+    40
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "٣-٧",
+   "title": "Reading for Pleasure",
+   "unit": "Tourism and Hospitality",
+   "book_pages": [
+    46,
+    47
+   ],
+   "activity_printed_pages": [
+    41
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "٤-١",
+   "title": "Unit 1 Aviation Then and Now (Reading)",
+   "unit": "Travel and Transport",
+   "book_pages": [
+    49,
+    50,
+    51
+   ],
+   "activity_printed_pages": [
+    44,
+    45
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "٤-٢",
+   "title": "Unit 2 Congestion – A Growing Issue (Grammar)",
+   "unit": "Travel and Transport",
+   "book_pages": [
+    52,
+    53
+   ],
+   "activity_printed_pages": [
+    46,
+    47
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "٤-٣",
+   "title": "Unit 3 Safety on the Roads (Vocabulary)",
+   "unit": "Travel and Transport",
+   "book_pages": [
+    54,
+    55
+   ],
+   "activity_printed_pages": [
+    48,
+    49
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "٤-٤",
+   "title": "Unit 4 Jobs in Airports and Aviation (Listening and Speaking)",
+   "unit": "Travel and Transport",
+   "book_pages": [
+    56,
+    57
+   ],
+   "activity_printed_pages": [
+    50,
+    51
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "٤-٥",
+   "title": "Unit 5 The Train Is Approaching (Writing)",
+   "unit": "Travel and Transport",
+   "book_pages": [
+    58,
+    59
+   ],
+   "activity_printed_pages": [
+    52,
+    53
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "٤-٦",
+   "title": "Across Cultures",
+   "unit": "Travel and Transport",
+   "book_pages": [
+    60,
+    61
+   ],
+   "activity_printed_pages": [
+    54
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "٤-٧",
+   "title": "Reading for Pleasure",
+   "unit": "Travel and Transport",
+   "book_pages": [
+    62,
+    63
+   ],
+   "activity_printed_pages": [
+    55
+   ],
+   "guide_pages": []
+  }
+ ],
+ "verified": "٢٠٢٦-١١-٢٧: نظرتُ في لوحات الكتابين كاملين، وفي صور أول صفحة من ١-١ و٢-٤ و٣-٧ و٤-٥ في الكتابين، وطابقت عناوين الوحدات من رؤوس الصفحات؛ دليل أفدني للفصل الثاني (12B) فلم يُربط؛ التقطيع الكامل بلا تنبيهات."
+}
