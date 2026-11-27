@@ -44,6 +44,17 @@
    "lessons": 13,
    "activity": true,
    "guide": true
+  },
+  {
+   "key": "math-pure-12-1",
+   "subject": "الرياضيات المتقدمة (البحتة)",
+   "grade": 12,
+   "semester": 1,
+   "title": "الرياضيات المتقدمة (البحتة)، الصف الثاني عشر، الفصل الدراسي الأول (منهج سلطنة عُمان، سلسلة كامبريدج)",
+   "folder": "lessons/math-pure-12-1",
+   "lessons": 21,
+   "activity": true,
+   "guide": true
   }
  ]
 }

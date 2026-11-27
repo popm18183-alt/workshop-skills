@@ -76,6 +76,19 @@
    "index": "indexes/math-basic-11-1.json",
    "lessons": "lessons/math-basic-11-1",
    "tested": "٢٠٢٦-١١-٢٧: ٢٠ درساً بكتاب الطالب وكتاب النشاط ودليل المعلم؛ تحقّق التقطيع بالنظر بلا تنبيهات."
+  },
+  {
+   "key": "math-pure-12-1",
+   "subject": "الرياضيات المتقدمة (البحتة)",
+   "grade": 12,
+   "semester": 1,
+   "source": "بوابة وزارة التربية والتعليم",
+   "student": "https://home.moe.gov.om/files/manaheg/ict-g12-cls12-mathadvancestd-p1.pdf",
+   "activity": null,
+   "guide": null,
+   "index": "indexes/math-pure-12-1.json",
+   "lessons": "lessons/math-pure-12-1",
+   "tested": "٢٠٢٦-١١-٢٧: ٢١ درساً بكتاب الطالب وكتاب النشاط ودليل المعلم؛ تحقّق التقطيع بالنظر بلا تنبيهات. الغلاف: «الرياضيات المتقدمة»."
   }
  ]
 }
