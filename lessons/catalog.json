@@ -35,6 +35,17 @@
    "guide": false
   },
   {
+   "key": "it-10-1",
+   "subject": "تقنية المعلومات",
+   "grade": 10,
+   "semester": 1,
+   "title": "تقنية المعلومات، الصف العاشر، الفصل الدراسي الأول (وحدة تصميم مواقع الويب)",
+   "folder": "lessons/it-10-1",
+   "lessons": 5,
+   "activity": false,
+   "guide": true
+  },
+  {
    "key": "math-10-1",
    "subject": "الرياضيات",
    "grade": 10,

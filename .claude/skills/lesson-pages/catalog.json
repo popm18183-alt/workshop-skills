@@ -297,6 +297,19 @@
    "index": "indexes/insights3-12.json",
    "lessons": "lessons/insights3-12",
    "tested": "٢٠٢٦-١١-٢٧: ٤٨ درساً بـ Student's Book وWorkbook وTeacher's Guide، للسنة كاملة (لا تقسيم فصلي في الكتاب)؛ تحقّق التقطيع بالنظر بلا تنبيهات."
+  },
+  {
+   "key": "it-10-1",
+   "subject": "تقنية المعلومات",
+   "grade": 10,
+   "semester": 1,
+   "source": "أفدني (كتاب الطالب ودليل المعلم؛ ملف البوابة فارغ)",
+   "student": "https://om.afedne.com/library/file/184",
+   "activity": null,
+   "guide": "https://om.afedne.com/library/file/2693",
+   "index": "indexes/it-10-1.json",
+   "lessons": "lessons/it-10-1",
+   "tested": "٢٠٢٦-١١-٢٧: ٥ دروس بكتاب الطالب (من أفدني لأن ملف البوابة فارغ) ودليل المعلم؛ تحقّق التقطيع بالنظر بلا تنبيهات."
   }
  ]
 }
