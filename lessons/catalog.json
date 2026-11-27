@@ -112,6 +112,17 @@
    "guide": true
   },
   {
+   "key": "geo-econ-11",
+   "subject": "الجغرافيا الاقتصادية",
+   "grade": 11,
+   "semester": null,
+   "title": "الجغرافيا الاقتصادية، الصف الحادي عشر (كتاب السنة كاملة)",
+   "folder": "lessons/geo-econ-11",
+   "lessons": 15,
+   "activity": false,
+   "guide": true
+  },
+  {
    "key": "insights2-11",
    "subject": "اللغة الإنجليزية (English Insights 2)",
    "grade": 11,
