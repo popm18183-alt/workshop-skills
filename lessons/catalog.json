@@ -13,6 +13,17 @@
    "guide": false
   },
   {
+   "key": "bio-11-1",
+   "subject": "الأحياء",
+   "grade": 11,
+   "semester": 1,
+   "title": "الأحياء، الصف الحادي عشر، الفصل الدراسي الأول (منهج سلطنة عُمان، سلسلة كامبريدج)",
+   "folder": "lessons/bio-11-1",
+   "lessons": 24,
+   "activity": true,
+   "guide": true
+  },
+  {
    "key": "chem-11-1",
    "subject": "الكيمياء",
    "grade": 11,
