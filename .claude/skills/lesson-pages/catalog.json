@@ -167,6 +167,19 @@
    "index": "indexes/sci12-12-1.json",
    "lessons": "lessons/sci12-12-1",
    "tested": "٢٠٢٦-١١-٢٧: ١٣ موضوعاً بكتاب الطالب وكتاب التجارب والأنشطة ودليل المعلم؛ تحقّق التقطيع بالنظر بلا تنبيهات. البوابة تُدرج هذا الكتاب تحت «الأحياء» خطأً."
+  },
+  {
+   "key": "phys-12-1",
+   "subject": "الفيزياء",
+   "grade": 12,
+   "semester": 1,
+   "source": "بوابة وزارة التربية والتعليم + أفدني (دليل المعلم)",
+   "student": "https://home.moe.gov.om/files/manaheg/ict-g12-cls12-phys-p1.pdf",
+   "activity": null,
+   "guide": "https://om.afedne.com/library/file/384",
+   "index": "indexes/phys-12-1.json",
+   "lessons": "lessons/phys-12-1",
+   "tested": "٢٠٢٦-١١-٢٧: ٢٨ موضوعاً بكتاب الطالب وكتاب التجارب والأنشطة ودليل المعلم؛ تحقّق التقطيع بالنظر بلا تنبيهات."
   }
  ]
 }
