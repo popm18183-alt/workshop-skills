@@ -90,6 +90,17 @@
    "guide": true
   },
   {
+   "key": "insights2-11",
+   "subject": "اللغة الإنجليزية (English Insights 2)",
+   "grade": 11,
+   "semester": null,
+   "title": "اللغة الإنجليزية English Insights 2، الصف الحادي عشر (كتاب السنة كاملة)",
+   "folder": "lessons/insights2-11",
+   "lessons": 48,
+   "activity": true,
+   "guide": false
+  },
+  {
    "key": "math-adv-11-1",
    "subject": "الرياضيات المتقدمة",
    "grade": 11,

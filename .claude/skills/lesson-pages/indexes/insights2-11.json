@@ -1,0 +1,666 @@
+{
+ "subject": "english",
+ "grade": 11,
+ "semester": null,
+ "title": "اللغة الإنجليزية English Insights 2، الصف الحادي عشر (كتاب السنة كاملة)",
+ "edition": "Student's Book وWorkbook طبعة 2019/2020 (بوابة الوزارة)",
+ "pdf_offsets": {
+  "student": 6,
+  "activity": 6
+ },
+ "note": "كتاب سنة كاملة (٨ وحدات) لا يقسّمه الكتاب ولا البوابة إلى فصلين، فلم يمكن تحديد نصيب الفصل الأول بثقة؛ فُهرس الكتاب كله. رمز الدرس = رقم الوحدة وحرف القسم (A–E) كما في الكتاب، وW = Writing Insights. صفحة افتتاح الوحدة مع القسم A. مستبعَد: Starter وReview وGrammar challenge/consolidation وTrue story وWorking with words وGrammar GPS. صفحات Workbook بالقسم المقابل (A وB وC بالعنوان نفسه، وTest your skills في Workbook القسم D يقابل E في الكتاب؛ القسم D (Culture) بلا Workbook). لا يوجد دليل معلّم لـ Insights 2 في أفدني.",
+ "page_numbers": "أرقام مطبوعة",
+ "units": {
+  "١": "Fame",
+  "٢": "The mind",
+  "٣": "In the past",
+  "٤": "Careers",
+  "٥": "Special things",
+  "٦": "Mysteries",
+  "٧": "Moments in history",
+  "٨": "Shopping"
+ },
+ "lessons": [
+  {
+   "code": "1A",
+   "title": "1A Followers",
+   "unit": "Fame",
+   "book_pages": [
+    5,
+    6,
+    7
+   ],
+   "activity_printed_pages": [
+    8,
+    9
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "1B",
+   "title": "1B Influencers",
+   "unit": "Fame",
+   "book_pages": [
+    8,
+    9
+   ],
+   "activity_printed_pages": [
+    10,
+    11
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "1C",
+   "title": "1C Exchanging opinions",
+   "unit": "Fame",
+   "book_pages": [
+    10,
+    11
+   ],
+   "activity_printed_pages": [
+    12,
+    13
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "1D",
+   "title": "1D New Zealand on film",
+   "unit": "Fame",
+   "book_pages": [
+    12,
+    13
+   ],
+   "activity_printed_pages": [],
+   "guide_pages": []
+  },
+  {
+   "code": "1E",
+   "title": "1E Test your skills",
+   "unit": "Fame",
+   "book_pages": [
+    14
+   ],
+   "activity_printed_pages": [
+    14
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "1W",
+   "title": "1W Writing Insights",
+   "unit": "Fame",
+   "book_pages": [
+    15,
+    16
+   ],
+   "activity_printed_pages": [
+    15,
+    16
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "2A",
+   "title": "2A Animal minds",
+   "unit": "The mind",
+   "book_pages": [
+    17,
+    18,
+    19
+   ],
+   "activity_printed_pages": [
+    18,
+    19
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "2B",
+   "title": "2B Fears and phobias",
+   "unit": "The mind",
+   "book_pages": [
+    20,
+    21
+   ],
+   "activity_printed_pages": [
+    20,
+    21
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "2C",
+   "title": "2C Checking information",
+   "unit": "The mind",
+   "book_pages": [
+    22,
+    23
+   ],
+   "activity_printed_pages": [
+    22,
+    23
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "2D",
+   "title": "2D How’s your memory?",
+   "unit": "The mind",
+   "book_pages": [
+    24,
+    25
+   ],
+   "activity_printed_pages": [],
+   "guide_pages": []
+  },
+  {
+   "code": "2E",
+   "title": "2E Test your skills",
+   "unit": "The mind",
+   "book_pages": [
+    26
+   ],
+   "activity_printed_pages": [
+    24
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "2W",
+   "title": "2W Writing Insights",
+   "unit": "The mind",
+   "book_pages": [
+    27,
+    28
+   ],
+   "activity_printed_pages": [
+    25,
+    26
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "3A",
+   "title": "3A Digging up the past",
+   "unit": "In the past",
+   "book_pages": [
+    33,
+    34,
+    35
+   ],
+   "activity_printed_pages": [
+    30,
+    31
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "3B",
+   "title": "3B Remembering the past",
+   "unit": "In the past",
+   "book_pages": [
+    36,
+    37
+   ],
+   "activity_printed_pages": [
+    32,
+    33
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "3C",
+   "title": "3C Talking about quantity",
+   "unit": "In the past",
+   "book_pages": [
+    38,
+    39
+   ],
+   "activity_printed_pages": [
+    34,
+    35
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "3D",
+   "title": "3D American food",
+   "unit": "In the past",
+   "book_pages": [
+    40,
+    41
+   ],
+   "activity_printed_pages": [],
+   "guide_pages": []
+  },
+  {
+   "code": "3E",
+   "title": "3E Test your skills",
+   "unit": "In the past",
+   "book_pages": [
+    42
+   ],
+   "activity_printed_pages": [
+    36
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "3W",
+   "title": "3W Writing Insights",
+   "unit": "In the past",
+   "book_pages": [
+    43,
+    44
+   ],
+   "activity_printed_pages": [
+    37,
+    38
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "4A",
+   "title": "4A Sporting success",
+   "unit": "Careers",
+   "book_pages": [
+    45,
+    46,
+    47
+   ],
+   "activity_printed_pages": [
+    40,
+    41
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "4B",
+   "title": "4B Design today",
+   "unit": "Careers",
+   "book_pages": [
+    48,
+    49
+   ],
+   "activity_printed_pages": [
+    42,
+    43
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "4C",
+   "title": "4C Talking about preferences",
+   "unit": "Careers",
+   "book_pages": [
+    50,
+    51
+   ],
+   "activity_printed_pages": [
+    44,
+    45
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "4D",
+   "title": "4D Sport in Australia",
+   "unit": "Careers",
+   "book_pages": [
+    52,
+    53
+   ],
+   "activity_printed_pages": [],
+   "guide_pages": []
+  },
+  {
+   "code": "4E",
+   "title": "4E Test your skills",
+   "unit": "Careers",
+   "book_pages": [
+    54
+   ],
+   "activity_printed_pages": [
+    46
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "4W",
+   "title": "4W Writing Insights",
+   "unit": "Careers",
+   "book_pages": [
+    55,
+    56
+   ],
+   "activity_printed_pages": [
+    47,
+    48
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "5A",
+   "title": "5A Wonderful places",
+   "unit": "Special things",
+   "book_pages": [
+    61,
+    62,
+    63
+   ],
+   "activity_printed_pages": [
+    52,
+    53
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "5B",
+   "title": "5B Gold fever",
+   "unit": "Special things",
+   "book_pages": [
+    64,
+    65
+   ],
+   "activity_printed_pages": [
+    54,
+    55
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "5C",
+   "title": "5C Expressing purpose and giving reasons",
+   "unit": "Special things",
+   "book_pages": [
+    66,
+    67
+   ],
+   "activity_printed_pages": [
+    56,
+    57
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "5D",
+   "title": "5D Boom-town Canada",
+   "unit": "Special things",
+   "book_pages": [
+    68,
+    69
+   ],
+   "activity_printed_pages": [],
+   "guide_pages": []
+  },
+  {
+   "code": "5E",
+   "title": "5E Test your skills",
+   "unit": "Special things",
+   "book_pages": [
+    70
+   ],
+   "activity_printed_pages": [
+    58
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "5W",
+   "title": "5W Writing Insights",
+   "unit": "Special things",
+   "book_pages": [
+    71,
+    72
+   ],
+   "activity_printed_pages": [
+    59,
+    60
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "6A",
+   "title": "6A A historical mystery",
+   "unit": "Mysteries",
+   "book_pages": [
+    73,
+    74,
+    75
+   ],
+   "activity_printed_pages": [
+    62,
+    63
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "6B",
+   "title": "6B Art mysteries",
+   "unit": "Mysteries",
+   "book_pages": [
+    76,
+    77
+   ],
+   "activity_printed_pages": [
+    64,
+    65
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "6C",
+   "title": "6C Making requests",
+   "unit": "Mysteries",
+   "book_pages": [
+    78,
+    79
+   ],
+   "activity_printed_pages": [
+    66,
+    67
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "6D",
+   "title": "6D British authors",
+   "unit": "Mysteries",
+   "book_pages": [
+    80,
+    81
+   ],
+   "activity_printed_pages": [],
+   "guide_pages": []
+  },
+  {
+   "code": "6E",
+   "title": "6E Test your skills",
+   "unit": "Mysteries",
+   "book_pages": [
+    82
+   ],
+   "activity_printed_pages": [
+    68
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "6W",
+   "title": "6W Writing Insights",
+   "unit": "Mysteries",
+   "book_pages": [
+    83,
+    84
+   ],
+   "activity_printed_pages": [
+    69,
+    70
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "7A",
+   "title": "7A Cracking the codes",
+   "unit": "Moments in history",
+   "book_pages": [
+    89,
+    90,
+    91
+   ],
+   "activity_printed_pages": [
+    74,
+    75
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "7B",
+   "title": "7B Inventors and discoverers",
+   "unit": "Moments in history",
+   "book_pages": [
+    92,
+    93
+   ],
+   "activity_printed_pages": [
+    76,
+    77
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "7C",
+   "title": "7C Regrets and criticisms",
+   "unit": "Moments in history",
+   "book_pages": [
+    94,
+    95
+   ],
+   "activity_printed_pages": [
+    78,
+    79
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "7D",
+   "title": "7D South African life",
+   "unit": "Moments in history",
+   "book_pages": [
+    96,
+    97
+   ],
+   "activity_printed_pages": [],
+   "guide_pages": []
+  },
+  {
+   "code": "7E",
+   "title": "7E Test your skills",
+   "unit": "Moments in history",
+   "book_pages": [
+    98
+   ],
+   "activity_printed_pages": [
+    80
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "7W",
+   "title": "7W Writing Insights",
+   "unit": "Moments in history",
+   "book_pages": [
+    99,
+    100
+   ],
+   "activity_printed_pages": [
+    81,
+    82
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "8A",
+   "title": "8A Advertising",
+   "unit": "Shopping",
+   "book_pages": [
+    101,
+    102,
+    103
+   ],
+   "activity_printed_pages": [
+    84,
+    85
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "8B",
+   "title": "8B Spending money",
+   "unit": "Shopping",
+   "book_pages": [
+    104,
+    105
+   ],
+   "activity_printed_pages": [
+    86,
+    87
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "8C",
+   "title": "8C Returning things to shops",
+   "unit": "Shopping",
+   "book_pages": [
+    106,
+    107
+   ],
+   "activity_printed_pages": [
+    88,
+    89
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "8D",
+   "title": "8D Shopping online",
+   "unit": "Shopping",
+   "book_pages": [
+    108,
+    109
+   ],
+   "activity_printed_pages": [],
+   "guide_pages": []
+  },
+  {
+   "code": "8E",
+   "title": "8E Test your skills",
+   "unit": "Shopping",
+   "book_pages": [
+    110
+   ],
+   "activity_printed_pages": [
+    90
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "8W",
+   "title": "8W Writing Insights",
+   "unit": "Shopping",
+   "book_pages": [
+    111,
+    112
+   ],
+   "activity_printed_pages": [
+    91,
+    92
+   ],
+   "guide_pages": []
+  }
+ ],
+ "verified": "٢٠٢٦-١١-٢٧: الأقسام مأخوذة من رؤوس الصفحات (رمز القسم وعنوانه) والفروق من أرقام التذييل؛ نظرتُ في لوحة الكتاب كاملاً وفي صور أول صفحة من 1A و4E و6C و8W في الكتابين؛ كتاب سنة كاملة بلا تقسيم فصلي؛ التقطيع الكامل بلا تنبيهات."
+}

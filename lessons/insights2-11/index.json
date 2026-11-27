@@ -1,0 +1,785 @@
+{
+ "subject": "english",
+ "grade": 11,
+ "title": "اللغة الإنجليزية English Insights 2، الصف الحادي عشر (كتاب السنة كاملة)",
+ "edition": "Student's Book وWorkbook طبعة 2019/2020 (بوابة الوزارة)",
+ "page_numbers": "أرقام مطبوعة",
+ "lessons": [
+  {
+   "code": "1A",
+   "title": "1A Followers",
+   "unit": "Fame",
+   "sessions": null,
+   "file": "1A 1A Followers/صفحات-الدرس.pdf",
+   "pages": 5,
+   "size_mb": 0.95,
+   "book_pages": [
+    5,
+    6,
+    7
+   ],
+   "activity_printed_pages": [
+    8,
+    9
+   ]
+  },
+  {
+   "code": "1B",
+   "title": "1B Influencers",
+   "unit": "Fame",
+   "sessions": null,
+   "file": "1B 1B Influencers/صفحات-الدرس.pdf",
+   "pages": 4,
+   "size_mb": 0.76,
+   "book_pages": [
+    8,
+    9
+   ],
+   "activity_printed_pages": [
+    10,
+    11
+   ]
+  },
+  {
+   "code": "1C",
+   "title": "1C Exchanging opinions",
+   "unit": "Fame",
+   "sessions": null,
+   "file": "1C 1C Exchanging opinions/صفحات-الدرس.pdf",
+   "pages": 4,
+   "size_mb": 0.65,
+   "book_pages": [
+    10,
+    11
+   ],
+   "activity_printed_pages": [
+    12,
+    13
+   ]
+  },
+  {
+   "code": "1D",
+   "title": "1D New Zealand on film",
+   "unit": "Fame",
+   "sessions": null,
+   "file": "1D 1D New Zealand on film/صفحات-الدرس.pdf",
+   "pages": 2,
+   "size_mb": 0.49,
+   "book_pages": [
+    12,
+    13
+   ]
+  },
+  {
+   "code": "1E",
+   "title": "1E Test your skills",
+   "unit": "Fame",
+   "sessions": null,
+   "file": "1E 1E Test your skills/صفحات-الدرس.pdf",
+   "pages": 2,
+   "size_mb": 0.36,
+   "book_pages": [
+    14
+   ],
+   "activity_printed_pages": [
+    14
+   ]
+  },
+  {
+   "code": "1W",
+   "title": "1W Writing Insights",
+   "unit": "Fame",
+   "sessions": null,
+   "file": "1W 1W Writing Insights/صفحات-الدرس.pdf",
+   "pages": 4,
+   "size_mb": 0.53,
+   "book_pages": [
+    15,
+    16
+   ],
+   "activity_printed_pages": [
+    15,
+    16
+   ]
+  },
+  {
+   "code": "2A",
+   "title": "2A Animal minds",
+   "unit": "The mind",
+   "sessions": null,
+   "file": "2A 2A Animal minds/صفحات-الدرس.pdf",
+   "pages": 5,
+   "size_mb": 1.7,
+   "book_pages": [
+    17,
+    18,
+    19
+   ],
+   "activity_printed_pages": [
+    18,
+    19
+   ]
+  },
+  {
+   "code": "2B",
+   "title": "2B Fears and phobias",
+   "unit": "The mind",
+   "sessions": null,
+   "file": "2B 2B Fears and phobias/صفحات-الدرس.pdf",
+   "pages": 4,
+   "size_mb": 0.63,
+   "book_pages": [
+    20,
+    21
+   ],
+   "activity_printed_pages": [
+    20,
+    21
+   ]
+  },
+  {
+   "code": "2C",
+   "title": "2C Checking information",
+   "unit": "The mind",
+   "sessions": null,
+   "file": "2C 2C Checking information/صفحات-الدرس.pdf",
+   "pages": 4,
+   "size_mb": 0.54,
+   "book_pages": [
+    22,
+    23
+   ],
+   "activity_printed_pages": [
+    22,
+    23
+   ]
+  },
+  {
+   "code": "2D",
+   "title": "2D How’s your memory?",
+   "unit": "The mind",
+   "sessions": null,
+   "file": "2D 2D How’s your memory/صفحات-الدرس.pdf",
+   "pages": 2,
+   "size_mb": 0.35,
+   "book_pages": [
+    24,
+    25
+   ]
+  },
+  {
+   "code": "2E",
+   "title": "2E Test your skills",
+   "unit": "The mind",
+   "sessions": null,
+   "file": "2E 2E Test your skills/صفحات-الدرس.pdf",
+   "pages": 2,
+   "size_mb": 0.52,
+   "book_pages": [
+    26
+   ],
+   "activity_printed_pages": [
+    24
+   ]
+  },
+  {
+   "code": "2W",
+   "title": "2W Writing Insights",
+   "unit": "The mind",
+   "sessions": null,
+   "file": "2W 2W Writing Insights/صفحات-الدرس.pdf",
+   "pages": 4,
+   "size_mb": 0.73,
+   "book_pages": [
+    27,
+    28
+   ],
+   "activity_printed_pages": [
+    25,
+    26
+   ]
+  },
+  {
+   "code": "3A",
+   "title": "3A Digging up the past",
+   "unit": "In the past",
+   "sessions": null,
+   "file": "3A 3A Digging up the past/صفحات-الدرس.pdf",
+   "pages": 5,
+   "size_mb": 1.19,
+   "book_pages": [
+    33,
+    34,
+    35
+   ],
+   "activity_printed_pages": [
+    30,
+    31
+   ]
+  },
+  {
+   "code": "3B",
+   "title": "3B Remembering the past",
+   "unit": "In the past",
+   "sessions": null,
+   "file": "3B 3B Remembering the past/صفحات-الدرس.pdf",
+   "pages": 4,
+   "size_mb": 0.99,
+   "book_pages": [
+    36,
+    37
+   ],
+   "activity_printed_pages": [
+    32,
+    33
+   ]
+  },
+  {
+   "code": "3C",
+   "title": "3C Talking about quantity",
+   "unit": "In the past",
+   "sessions": null,
+   "file": "3C 3C Talking about quantity/صفحات-الدرس.pdf",
+   "pages": 4,
+   "size_mb": 0.54,
+   "book_pages": [
+    38,
+    39
+   ],
+   "activity_printed_pages": [
+    34,
+    35
+   ]
+  },
+  {
+   "code": "3D",
+   "title": "3D American food",
+   "unit": "In the past",
+   "sessions": null,
+   "file": "3D 3D American food/صفحات-الدرس.pdf",
+   "pages": 2,
+   "size_mb": 0.52,
+   "book_pages": [
+    40,
+    41
+   ]
+  },
+  {
+   "code": "3E",
+   "title": "3E Test your skills",
+   "unit": "In the past",
+   "sessions": null,
+   "file": "3E 3E Test your skills/صفحات-الدرس.pdf",
+   "pages": 2,
+   "size_mb": 0.44,
+   "book_pages": [
+    42
+   ],
+   "activity_printed_pages": [
+    36
+   ]
+  },
+  {
+   "code": "3W",
+   "title": "3W Writing Insights",
+   "unit": "In the past",
+   "sessions": null,
+   "file": "3W 3W Writing Insights/صفحات-الدرس.pdf",
+   "pages": 4,
+   "size_mb": 0.58,
+   "book_pages": [
+    43,
+    44
+   ],
+   "activity_printed_pages": [
+    37,
+    38
+   ]
+  },
+  {
+   "code": "4A",
+   "title": "4A Sporting success",
+   "unit": "Careers",
+   "sessions": null,
+   "file": "4A 4A Sporting success/صفحات-الدرس.pdf",
+   "pages": 5,
+   "size_mb": 1.79,
+   "book_pages": [
+    45,
+    46,
+    47
+   ],
+   "activity_printed_pages": [
+    40,
+    41
+   ]
+  },
+  {
+   "code": "4B",
+   "title": "4B Design today",
+   "unit": "Careers",
+   "sessions": null,
+   "file": "4B 4B Design today/صفحات-الدرس.pdf",
+   "pages": 4,
+   "size_mb": 0.84,
+   "book_pages": [
+    48,
+    49
+   ],
+   "activity_printed_pages": [
+    42,
+    43
+   ]
+  },
+  {
+   "code": "4C",
+   "title": "4C Talking about preferences",
+   "unit": "Careers",
+   "sessions": null,
+   "file": "4C 4C Talking about preferences/صفحات-الدرس.pdf",
+   "pages": 4,
+   "size_mb": 0.7,
+   "book_pages": [
+    50,
+    51
+   ],
+   "activity_printed_pages": [
+    44,
+    45
+   ]
+  },
+  {
+   "code": "4D",
+   "title": "4D Sport in Australia",
+   "unit": "Careers",
+   "sessions": null,
+   "file": "4D 4D Sport in Australia/صفحات-الدرس.pdf",
+   "pages": 2,
+   "size_mb": 0.49,
+   "book_pages": [
+    52,
+    53
+   ]
+  },
+  {
+   "code": "4E",
+   "title": "4E Test your skills",
+   "unit": "Careers",
+   "sessions": null,
+   "file": "4E 4E Test your skills/صفحات-الدرس.pdf",
+   "pages": 2,
+   "size_mb": 0.32,
+   "book_pages": [
+    54
+   ],
+   "activity_printed_pages": [
+    46
+   ]
+  },
+  {
+   "code": "4W",
+   "title": "4W Writing Insights",
+   "unit": "Careers",
+   "sessions": null,
+   "file": "4W 4W Writing Insights/صفحات-الدرس.pdf",
+   "pages": 4,
+   "size_mb": 0.6,
+   "book_pages": [
+    55,
+    56
+   ],
+   "activity_printed_pages": [
+    47,
+    48
+   ]
+  },
+  {
+   "code": "5A",
+   "title": "5A Wonderful places",
+   "unit": "Special things",
+   "sessions": null,
+   "file": "5A 5A Wonderful places/صفحات-الدرس.pdf",
+   "pages": 5,
+   "size_mb": 1.57,
+   "book_pages": [
+    61,
+    62,
+    63
+   ],
+   "activity_printed_pages": [
+    52,
+    53
+   ]
+  },
+  {
+   "code": "5B",
+   "title": "5B Gold fever",
+   "unit": "Special things",
+   "sessions": null,
+   "file": "5B 5B Gold fever/صفحات-الدرس.pdf",
+   "pages": 4,
+   "size_mb": 1.04,
+   "book_pages": [
+    64,
+    65
+   ],
+   "activity_printed_pages": [
+    54,
+    55
+   ]
+  },
+  {
+   "code": "5C",
+   "title": "5C Expressing purpose and giving reasons",
+   "unit": "Special things",
+   "sessions": null,
+   "file": "5C 5C Expressing purpose and giving reasons/صفحات-الدرس.pdf",
+   "pages": 4,
+   "size_mb": 0.58,
+   "book_pages": [
+    66,
+    67
+   ],
+   "activity_printed_pages": [
+    56,
+    57
+   ]
+  },
+  {
+   "code": "5D",
+   "title": "5D Boom-town Canada",
+   "unit": "Special things",
+   "sessions": null,
+   "file": "5D 5D Boom-town Canada/صفحات-الدرس.pdf",
+   "pages": 2,
+   "size_mb": 0.58,
+   "book_pages": [
+    68,
+    69
+   ]
+  },
+  {
+   "code": "5E",
+   "title": "5E Test your skills",
+   "unit": "Special things",
+   "sessions": null,
+   "file": "5E 5E Test your skills/صفحات-الدرس.pdf",
+   "pages": 2,
+   "size_mb": 0.38,
+   "book_pages": [
+    70
+   ],
+   "activity_printed_pages": [
+    58
+   ]
+  },
+  {
+   "code": "5W",
+   "title": "5W Writing Insights",
+   "unit": "Special things",
+   "sessions": null,
+   "file": "5W 5W Writing Insights/صفحات-الدرس.pdf",
+   "pages": 4,
+   "size_mb": 0.74,
+   "book_pages": [
+    71,
+    72
+   ],
+   "activity_printed_pages": [
+    59,
+    60
+   ]
+  },
+  {
+   "code": "6A",
+   "title": "6A A historical mystery",
+   "unit": "Mysteries",
+   "sessions": null,
+   "file": "6A 6A A historical mystery/صفحات-الدرس.pdf",
+   "pages": 5,
+   "size_mb": 2.49,
+   "book_pages": [
+    73,
+    74,
+    75
+   ],
+   "activity_printed_pages": [
+    62,
+    63
+   ]
+  },
+  {
+   "code": "6B",
+   "title": "6B Art mysteries",
+   "unit": "Mysteries",
+   "sessions": null,
+   "file": "6B 6B Art mysteries/صفحات-الدرس.pdf",
+   "pages": 4,
+   "size_mb": 1.04,
+   "book_pages": [
+    76,
+    77
+   ],
+   "activity_printed_pages": [
+    64,
+    65
+   ]
+  },
+  {
+   "code": "6C",
+   "title": "6C Making requests",
+   "unit": "Mysteries",
+   "sessions": null,
+   "file": "6C 6C Making requests/صفحات-الدرس.pdf",
+   "pages": 4,
+   "size_mb": 0.75,
+   "book_pages": [
+    78,
+    79
+   ],
+   "activity_printed_pages": [
+    66,
+    67
+   ]
+  },
+  {
+   "code": "6D",
+   "title": "6D British authors",
+   "unit": "Mysteries",
+   "sessions": null,
+   "file": "6D 6D British authors/صفحات-الدرس.pdf",
+   "pages": 2,
+   "size_mb": 0.59,
+   "book_pages": [
+    80,
+    81
+   ]
+  },
+  {
+   "code": "6E",
+   "title": "6E Test your skills",
+   "unit": "Mysteries",
+   "sessions": null,
+   "file": "6E 6E Test your skills/صفحات-الدرس.pdf",
+   "pages": 2,
+   "size_mb": 0.37,
+   "book_pages": [
+    82
+   ],
+   "activity_printed_pages": [
+    68
+   ]
+  },
+  {
+   "code": "6W",
+   "title": "6W Writing Insights",
+   "unit": "Mysteries",
+   "sessions": null,
+   "file": "6W 6W Writing Insights/صفحات-الدرس.pdf",
+   "pages": 4,
+   "size_mb": 0.51,
+   "book_pages": [
+    83,
+    84
+   ],
+   "activity_printed_pages": [
+    69,
+    70
+   ]
+  },
+  {
+   "code": "7A",
+   "title": "7A Cracking the codes",
+   "unit": "Moments in history",
+   "sessions": null,
+   "file": "7A 7A Cracking the codes/صفحات-الدرس.pdf",
+   "pages": 5,
+   "size_mb": 1.1,
+   "book_pages": [
+    89,
+    90,
+    91
+   ],
+   "activity_printed_pages": [
+    74,
+    75
+   ]
+  },
+  {
+   "code": "7B",
+   "title": "7B Inventors and discoverers",
+   "unit": "Moments in history",
+   "sessions": null,
+   "file": "7B 7B Inventors and discoverers/صفحات-الدرس.pdf",
+   "pages": 4,
+   "size_mb": 0.66,
+   "book_pages": [
+    92,
+    93
+   ],
+   "activity_printed_pages": [
+    76,
+    77
+   ]
+  },
+  {
+   "code": "7C",
+   "title": "7C Regrets and criticisms",
+   "unit": "Moments in history",
+   "sessions": null,
+   "file": "7C 7C Regrets and criticisms/صفحات-الدرس.pdf",
+   "pages": 4,
+   "size_mb": 0.95,
+   "book_pages": [
+    94,
+    95
+   ],
+   "activity_printed_pages": [
+    78,
+    79
+   ]
+  },
+  {
+   "code": "7D",
+   "title": "7D South African life",
+   "unit": "Moments in history",
+   "sessions": null,
+   "file": "7D 7D South African life/صفحات-الدرس.pdf",
+   "pages": 2,
+   "size_mb": 0.66,
+   "book_pages": [
+    96,
+    97
+   ]
+  },
+  {
+   "code": "7E",
+   "title": "7E Test your skills",
+   "unit": "Moments in history",
+   "sessions": null,
+   "file": "7E 7E Test your skills/صفحات-الدرس.pdf",
+   "pages": 2,
+   "size_mb": 0.31,
+   "book_pages": [
+    98
+   ],
+   "activity_printed_pages": [
+    80
+   ]
+  },
+  {
+   "code": "7W",
+   "title": "7W Writing Insights",
+   "unit": "Moments in history",
+   "sessions": null,
+   "file": "7W 7W Writing Insights/صفحات-الدرس.pdf",
+   "pages": 4,
+   "size_mb": 0.52,
+   "book_pages": [
+    99,
+    100
+   ],
+   "activity_printed_pages": [
+    81,
+    82
+   ]
+  },
+  {
+   "code": "8A",
+   "title": "8A Advertising",
+   "unit": "Shopping",
+   "sessions": null,
+   "file": "8A 8A Advertising/صفحات-الدرس.pdf",
+   "pages": 5,
+   "size_mb": 1.32,
+   "book_pages": [
+    101,
+    102,
+    103
+   ],
+   "activity_printed_pages": [
+    84,
+    85
+   ]
+  },
+  {
+   "code": "8B",
+   "title": "8B Spending money",
+   "unit": "Shopping",
+   "sessions": null,
+   "file": "8B 8B Spending money/صفحات-الدرس.pdf",
+   "pages": 4,
+   "size_mb": 0.52,
+   "book_pages": [
+    104,
+    105
+   ],
+   "activity_printed_pages": [
+    86,
+    87
+   ]
+  },
+  {
+   "code": "8C",
+   "title": "8C Returning things to shops",
+   "unit": "Shopping",
+   "sessions": null,
+   "file": "8C 8C Returning things to shops/صفحات-الدرس.pdf",
+   "pages": 4,
+   "size_mb": 1.01,
+   "book_pages": [
+    106,
+    107
+   ],
+   "activity_printed_pages": [
+    88,
+    89
+   ]
+  },
+  {
+   "code": "8D",
+   "title": "8D Shopping online",
+   "unit": "Shopping",
+   "sessions": null,
+   "file": "8D 8D Shopping online/صفحات-الدرس.pdf",
+   "pages": 2,
+   "size_mb": 0.55,
+   "book_pages": [
+    108,
+    109
+   ]
+  },
+  {
+   "code": "8E",
+   "title": "8E Test your skills",
+   "unit": "Shopping",
+   "sessions": null,
+   "file": "8E 8E Test your skills/صفحات-الدرس.pdf",
+   "pages": 2,
+   "size_mb": 0.24,
+   "book_pages": [
+    110
+   ],
+   "activity_printed_pages": [
+    90
+   ]
+  },
+  {
+   "code": "8W",
+   "title": "8W Writing Insights",
+   "unit": "Shopping",
+   "sessions": null,
+   "file": "8W 8W Writing Insights/صفحات-الدرس.pdf",
+   "pages": 4,
+   "size_mb": 0.89,
+   "book_pages": [
+    111,
+    112
+   ],
+   "activity_printed_pages": [
+    91,
+    92
+   ]
+  }
+ ]
+}
