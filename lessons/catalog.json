@@ -11,6 +11,17 @@
    "lessons": 19,
    "activity": true,
    "guide": false
+  },
+  {
+   "key": "math-adv-11-1",
+   "subject": "الرياضيات المتقدمة",
+   "grade": 11,
+   "semester": 1,
+   "title": "الرياضيات المتقدمة، الصف الحادي عشر، الفصل الدراسي الأول (منهج سلطنة عُمان، سلسلة كامبريدج)",
+   "folder": "lessons/math-adv-11-1",
+   "lessons": 29,
+   "activity": true,
+   "guide": true
   }
  ]
 }

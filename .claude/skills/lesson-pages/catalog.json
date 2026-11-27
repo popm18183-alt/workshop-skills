@@ -37,6 +37,19 @@
    "index": "indexes/math-10-1.json",
    "lessons": "lessons/math-10-1",
    "tested": "٢٠٢٦-١١-٢٧: ١٩ درساً؛ فُهرس كتابا الطالب والنشاط من المحتويات وتحقّق التقطيع بالنظر (أول درس وأوسطه وآخره) بلا تنبيهات. لا يوجد دليل معلّم للفصل الأول في أفدني."
+  },
+  {
+   "key": "math-adv-11-1",
+   "subject": "الرياضيات المتقدمة",
+   "grade": 11,
+   "semester": 1,
+   "source": "بوابة وزارة التربية والتعليم + أفدني (دليل المعلم)",
+   "student": "https://home.moe.gov.om/files/manaheg/ict-g11-cls11-mathadvancestd-p1.pdf",
+   "activity": null,
+   "guide": "https://om.afedne.com/library/file/345",
+   "index": "indexes/math-adv-11-1.json",
+   "lessons": "lessons/math-adv-11-1",
+   "tested": "٢٠٢٦-١١-٢٧: ٢٩ درساً بكتاب الطالب وكتاب النشاط ودليل المعلم (ملاحظات المعلّم لكل درس)؛ تحقّق التقطيع بالنظر بلا تنبيهات."
   }
  ]
 }
