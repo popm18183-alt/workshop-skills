@@ -1,0 +1,53 @@
+/* ورقة الملخّص: A4 عمودية للطباعة. النسخة الأولى بسيطة (أبيض وأسود)، ولمسات المعلّم تضيف الألوان والأعمدة والمربعات. */
+:root{--ink:#14213D;--ink2:#4A5568;--line:#C9D2DF;--acc:#333C4A;--acc-soft:#F1F3F6;--fh:'Readex Pro','KDigits',Tahoma,sans-serif;--fb:'KDigits','Readex Pro',Tahoma,sans-serif;--fs:1}
+[lang=en]{--fb:'Readex Pro',Tahoma,sans-serif}
+@page{size:A4;margin:12mm 13mm}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{font-family:var(--fb);color:var(--ink);background:#E9ECF1;font-size:calc(11.5pt * var(--fs));line-height:1.6}
+.sheet{width:210mm;min-height:297mm;margin:10mm auto;background:#fff;padding:12mm 13mm;box-shadow:0 2px 18px rgba(0,0,0,.12)}
+@media print{body{background:#fff}.sheet{margin:0;padding:0;box-shadow:none;width:auto;min-height:0}}
+header.hd{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;border-bottom:2.5px solid var(--acc);padding-bottom:6px;margin-bottom:10px}
+header.hd h1{font-family:var(--fh);font-size:calc(19pt * var(--fs));font-weight:700;line-height:1.3}
+header.hd .meta{font-size:9.5pt;color:var(--ink2);text-align:end;white-space:nowrap}
+header.hd img{height:16mm;width:auto}
+.who{display:flex;gap:18px;font-size:10pt;color:var(--ink2);margin-bottom:8px}
+.who span{flex:1;border-bottom:1px dotted var(--ink2);padding-bottom:2px}
+.body{display:block}
+.cols2 .body{column-count:2;column-gap:7mm;column-rule:1px solid var(--line)}
+.blk{break-inside:avoid;margin-bottom:9px}
+.blk h2{font-family:var(--fh);font-size:calc(12.5pt * var(--fs));font-weight:700;color:var(--acc);margin-bottom:3px}
+.blk ul{padding-inline-start:18px}.blk li{margin:1px 0}
+.boxed .blk{border:1.5px solid var(--line);border-radius:8px;padding:6px 10px}
+.rule{border-inline-start:4px solid var(--acc);padding-inline-start:10px}
+.rule .t{font-family:var(--fh);font-weight:700}
+.ex .q{font-weight:600}.ex ol{padding-inline-start:20px}.ex .ans{font-weight:700;margin-top:2px}
+table{border-collapse:collapse;width:100%;font-size:calc(10.5pt * var(--fs))}
+th,td{border:1px solid var(--line);padding:3px 7px;text-align:start;vertical-align:top}
+th{background:var(--acc-soft);font-family:var(--fh);font-weight:600}
+.voc{display:grid;grid-template-columns:auto 1fr;gap:2px 12px}.voc b{font-family:var(--fh)}
+.voc i{font-style:normal;color:var(--ink2);direction:ltr;unicode-bidi:isolate}
+.rem{background:var(--acc-soft);border-radius:8px;padding:6px 10px}
+.rem h2::before{content:'💡 '}
+.mist{display:grid;grid-template-columns:1fr 1fr;gap:6px}.mist div{border:1.5px solid var(--line);border-radius:6px;padding:4px 8px}
+.mist .w b{color:#B3261E}.mist .r b{color:#1B7A43}
+.map{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;align-items:center;text-align:center}
+.map div{border:1.5px solid var(--line);border-radius:8px;padding:4px 6px;font-size:calc(10.5pt * var(--fs))}
+.map .c{grid-column:2;grid-row:2;font-family:var(--fh);font-weight:700;border-color:var(--acc);border-width:2.5px}
+.fig{text-align:center}.fig img{max-width:100%;max-height:70mm}.fig .cap{font-size:9.5pt;color:var(--ink2)}
+.prac ol{padding-inline-start:20px}.prac li{margin-bottom:10px}
+.prac .space{display:block;border-bottom:1px dotted var(--ink2);height:16px}
+.answers{break-inside:avoid;margin-top:8px;border-top:1.5px dashed var(--ink2);padding-top:5px;font-size:9.5pt;color:var(--ink2)}
+.answers b{font-family:var(--fh)}
+footer.ft{margin-top:8px;border-top:1px solid var(--line);padding-top:4px;font-size:9pt;color:var(--ink2);display:flex;justify-content:space-between}
+b{font-weight:700}.hl{background:#FFF1CC;padding:0 3px;border-radius:3px}
+sup{font-size:.65em;line-height:0}sub{font-size:.65em;line-height:0}
+.ltr{direction:ltr;unicode-bidi:isolate;display:inline-block}
+.fr{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;font-size:.85em;line-height:1.05;margin:0 .1em}
+.fr>span:first-child{border-bottom:.08em solid currentColor;padding:0 .12em}
+[data-theme=color] header.hd{border-bottom-color:var(--acc)}
+[data-theme=color] .blk h2{color:var(--acc)}
+[data-theme=color] th{background:var(--acc-soft)}
+[data-bw="1"]{--acc:#222!important;--acc-soft:#EEE!important}
+[data-bw="1"] .hl{background:#E5E5E5}
+[lang=ar] ol{list-style-type:arabic-indic}

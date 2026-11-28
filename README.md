@@ -23,7 +23,7 @@ lessons/              الدروس الجاهزة: lessons/<المفتاح>/<ا�
   tools/              fetch.py (الجلب: البوابة وأفدني وDrive)، crawl_moe.py (مسح البوابة)، import_files.py (الاستيراد)،
                       auto_index.py (فهرسة آلية لكتب الوزارة)، split_lessons.py (التقطيع)، lessons_catalog.py (جدول الدروس الجاهزة)،
                       fill_plan.py (يولّد التحضير على نموذج المعهد من JSON)
-  deck/               build_deck.py (العرض التفاعلي المعتمد من JSON)، check_deck.js (فحص الشرائح)، assets/ (التصميم والخط المضمَّن)
+  deck/               build_deck.py (العرض التفاعلي)، build_summary.py (الملخّص A4)، build_game.py (اللعبة)، check_deck.js و to_pdf.js (الفحص والطباعة)، assets/ (التصميم والخط المضمَّن)
   templates/          نموذج-التحضير.docx: نسخة فارغة من تصميم تحضير المعهد للاطلاع (يولّدها fill_plan.py --blank)
 ```
 الأدوات مأخوذة من مهارة «خطة»، وأُضيفت إليها أداة التقطيع. تحتاج: `pip install pymupdf pillow`، و`pdftoppm` (poppler) للصور.
