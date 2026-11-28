@@ -21,6 +21,8 @@ lessons/              الدروس الجاهزة: lessons/<المفتاح>/<ا�
   indexes/            فهارس جاهزة (صفحات كل درس)
   guides/INDEXING.md  طريقة بناء فهرس لكتاب جديد
   tools/              fetch.py (الجلب: البوابة وأفدني وDrive)، crawl_moe.py (مسح البوابة)، import_files.py (الاستيراد)،
-                      auto_index.py (فهرسة آلية لكتب الوزارة)، split_lessons.py (التقطيع)، lessons_catalog.py (جدول الدروس الجاهزة)
+                      auto_index.py (فهرسة آلية لكتب الوزارة)، split_lessons.py (التقطيع)، lessons_catalog.py (جدول الدروس الجاهزة)،
+                      fill_plan.py (تعبئة نموذج التحضير)
+  templates/          نموذج-التحضير.docx: نموذج التحضير المعتمد في المعهد، فارغ بحقول {{…}} وبلا أسماء
 ```
 الأدوات مأخوذة من مهارة «خطة»، وأُضيفت إليها أداة التقطيع. تحتاج: `pip install pymupdf pillow`، و`pdftoppm` (poppler) للصور.
