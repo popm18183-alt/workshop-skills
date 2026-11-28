@@ -427,6 +427,19 @@
    "index": "indexes/watani-12.json",
    "lessons": "lessons/watani-12",
    "tested": "٢٠٢٦-١١-٢٧: ٦ دروس (الفصل الأول من كتاب السنة) بكتاب الطالب ودليل المعلم؛ تحقّق التقطيع بالنظر بلا تنبيهات."
+  },
+  {
+   "key": "life-10",
+   "subject": "المهارات الحياتية (ريادة الأعمال)",
+   "grade": 10,
+   "semester": null,
+   "source": "بوابة وزارة التربية والتعليم + أفدني (دليل المعلم)",
+   "student": "https://home.moe.gov.om/files/manaheg/ict-g10-cls10-skills-sb.pdf",
+   "activity": null,
+   "guide": "https://om.afedne.com/library/file/319",
+   "index": "indexes/life-10.json",
+   "lessons": "lessons/life-10",
+   "tested": "٢٠٢٦-١١-٢٨: ٨ دروس (كتاب السنة) بكتاب الطالب وكتاب النشاط ودليل المعلم؛ تحقّق التقطيع بالنظر بلا تنبيهات."
   }
  ]
 }

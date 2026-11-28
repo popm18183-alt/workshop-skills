@@ -46,6 +46,17 @@
    "guide": true
   },
   {
+   "key": "life-10",
+   "subject": "المهارات الحياتية (ريادة الأعمال)",
+   "grade": 10,
+   "semester": null,
+   "title": "المهارات الحياتية (ريادة الأعمال)، الصف العاشر (كتاب السنة كاملة)",
+   "folder": "lessons/life-10",
+   "lessons": 8,
+   "activity": true,
+   "guide": true
+  },
+  {
    "key": "math-10-1",
    "subject": "الرياضيات",
    "grade": 10,
