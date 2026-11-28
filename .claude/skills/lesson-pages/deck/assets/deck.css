@@ -141,3 +141,35 @@ table.t tr:nth-child(even) td{background:#FAFBFD}
 .tnote{display:none;position:absolute;inset:auto 40px 22px 40px;background:#FFF8E1;border:2px solid var(--gold);border-radius:16px;padding:12px 20px;font-size:24px;line-height:1.5;color:#5B4100;z-index:3}
 body.notes .tnote{display:block}
 #fx{position:fixed;inset:0;pointer-events:none;z-index:8}
+
+/* ── لمسات المعلّم: النسخة الأولى بسيطة (plain)، والمعلّم يضيف ما يختاره ── */
+[data-theme=plain]{--paper:#FFFFFF;--acc-soft:#F1F3F6}
+[data-theme=plain] .top{background:#FFFFFF;color:var(--ink2);border-bottom:2px solid var(--line)}
+[data-theme=plain] .top .code{background:#F1F3F6}
+[data-theme=plain] .slide.cover{background:#FFFFFF;color:var(--ink)}
+[data-theme=plain] .slide.cover h1{color:var(--ink)}
+[data-theme=plain] .slide.cover .meta span{background:#F1F3F6;color:var(--ink2)}
+[data-theme=plain] .slide.cover .stripe{display:none}
+[data-theme=plain] .slide.sec{background:#FFFFFF}
+[data-theme=plain] .pts li{border-radius:10px}
+[data-theme=plain] .pts li .n,[data-theme=plain] table.t th{background:#4A5568}
+[data-theme=plain] b,[data-theme=plain] strong,[data-theme=plain] .def .term,[data-theme=plain] .vocab .v .w,[data-theme=plain] .kicker{color:var(--ink)}
+[data-theme=plain] .def{border-inline-start-color:#4A5568}
+[data-theme=dark]{--paper:#111827;--card:#1B2436;--ink:#EEF2F8;--ink2:#B6C2D6;--line:#2C3850;--acc-soft:#1E2A40;--good-soft:#16321F;--bad-soft:#3A1E1A}
+[data-theme=dark] .ans{color:#C9F2D8}[data-theme=dark] .flip.open{color:#C9F2D8}
+[data-theme=dark] .hl{background:#5A4A12}
+.slide .body,.slide h2{zoom:var(--fs,1)}
+.bar{display:none}
+body.progress .bar{display:block}
+.school{font-family:var(--fh);font-size:30px;font-weight:600;margin-top:30px;opacity:.9}
+.logo{position:absolute;top:84px;max-height:110px;max-width:260px;object-fit:contain}
+[dir=rtl] .logo{left:104px}[dir=ltr] .logo{right:104px}
+.top .tlogo{height:44px;width:auto;margin-inline-end:14px;vertical-align:middle;border-radius:6px;background:#fff}
+/* المؤقّت واختيار طالب عشوائي */
+.tool{position:fixed;bottom:18px;z-index:5;display:flex;gap:10px}
+[dir=rtl] .tool{right:18px}[dir=ltr] .tool{left:18px}
+.tool button{height:58px;min-width:58px;border-radius:29px;border:0;background:rgba(20,33,61,.82);color:#fff;font-family:var(--fh);font-size:24px;padding:0 18px;cursor:pointer}
+.tool button.run{background:#C2412D}
+.pick{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:rgba(10,16,30,.72);z-index:7}
+.pick.on{display:flex}
+.pick b{font-family:var(--fh);font-size:220px;color:#fff;background:var(--acc);border-radius:48px;padding:10px 90px}

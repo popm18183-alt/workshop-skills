@@ -4,9 +4,12 @@
 #   python3 build_deck.py --data عرض.json --pdf "<مجلد الدرس>/صفحات-الدرس.pdf" --out "<مجلد الدرس>/العرض التفاعلي.html"
 #   python3 build_deck.py --grid "<مجلد الدرس>/صفحات-الدرس.pdf" --page 3 --out شبكة.png   ← شبكة نسب مئوية لاختيار حدود صورة
 #   python3 build_deck.py --types                                                            ← أنواع الشرائح وحقولها
+#   python3 build_deck.py --suggest                                                          ← تحسينات جاهزة يختار منها المعلّم
+#   ... --style "<مهارة المعلّم>/لمسات-العرض.json"                                          ← لمسات المعلّم المحفوظة
 #
-# التصميم لا يُغيَّر (المعهد يعتمده): لوحة ١٦٠٠×٩٠٠ تملأ الشاشة، شريط علوي بلون المادة، خط Readex Pro مضمَّن،
-# اتجاه عربي أو إنجليزي بحسب "lang". المحتوى وحده يتغيّر من درس لآخر.
+# النسخة الأولى بسيطة عمداً (خلفية بيضاء، بلا أصوات ولا أدوات)، ليضيف المعلّم لمساته: اللون، والخط، واسمه
+# واسم مدرسته وشعارها، والمؤقّت، واختيار طالب عشوائي، والأصوات والاحتفال… تُحفظ لمساته في ملف واحد وتُطبَّق
+# على كل دروسه. لوحة ١٦٠٠×٩٠٠ تملأ الشاشة، وخط Readex Pro مضمَّن، واتجاه عربي أو إنجليزي بحسب "lang".
 #
 # JSON:
 # {
@@ -14,6 +17,9 @@
 #  "subject_name": "الرياضيات الأساسية", "grade": "الحادي عشر", "code": "١-١", "title": "…", "pages": "كتاب الطالب ص ١٩–٢٤",
 #  "slides": [ {"type": "…", …, "note": "ملاحظة للمعلّم (تظهر بالزر N فقط)"} ]
 # }
+# "style" (أو ملف --style، وهو الأولى): لمسات المعلّم، كلها اختيارية:
+#   {"theme": "plain|color|dark", "accent": "#1F5FAD", "font_scale": 1.0–1.3, "school": "…", "teacher": "أ. …",
+#    "logo": "<مسار صورة>", "sounds": true, "celebrate": true, "timer": 5, "picker": 30, "progress": true}
 # الغلاف يُبنى تلقائياً من الرأس. تنسيق داخل النصوص: **غامق** · ==تظليل== · x^{2} · H_{2}O · [[بسط/مقام]] كسر · <<نص من اليسار لليمين>>
 # لا تكتب الكسر بشرطة مائلة «٩/٢» ولا «٩⁄٢»: تنعكس في النص العربي. اكتبه [[٩/٢]].
 import argparse, base64, html, io, json, os, re, shutil, subprocess, sys
@@ -53,6 +59,29 @@ homework   {"items":[...≤3]}                                  الواجب (ب
 summary    {"items":[...≤5]}                                  الخلاصة
 كل شريحة تقبل "note" (ملاحظة للمعلّم) و"title" (عدا section/quiz).'''
 
+SUGGEST = """تحسينات جاهزة للعرض التفاعلي (يختار المعلّم منها، وتُحفظ لمساته لكل دروسه):
+الشكل
+  ١. ألوان المادة: شريط وعناوين بلون مادتك ................. "theme": "color"
+  ٢. لون تختاره أنت (اذكر اللون) ........................... "accent": "#…"
+  ٣. خلفية داكنة مريحة للعرض في قاعة مضيئة .............. "theme": "dark"
+  ٤. تكبير الخط ليُقرأ من آخر الصف ......................... "font_scale": 1.15
+  ٥. اسمك واسم مدرستك في الغلاف .......................... "teacher", "school"
+  ٦. شعار المدرسة في الغلاف والشريط العلوي (أرفق الصورة) .. "logo"
+أدوات الحصة
+  ٧. مؤقّت للتمارين (اذكر الدقائق) ......................... "timer": 5
+  ٨. زرّ لاختيار طالب عشوائي (اذكر عدد الطلاب) ............. "picker": 30
+  ٩. أصوات للتنقّل والإجابة ................................ "sounds": true
+ ١٠. احتفال عند الإجابة الصحيحة ........................... "celebrate": true
+ ١١. شريط تقدّم أسفل الشرائح .............................. "progress": true
+المحتوى (يُطلب لهذا الدرس أو كقاعدة لكل الدروس)
+ ١٢. سؤال اختيار تفاعلي في نهاية كل قسم
+ ١٣. شريحة «انتبه: خطأ شائع» لكل خطأ في دليل المعلّم
+ ١٤. مثال إضافي محلول من تمارين الكتاب
+ ١٥. صور الكتاب بجانب الأمثلة والأسئلة
+ ١٦. المفردات بالإنجليزية بجانب العربية (إن كانت في الكتاب)
+ ١٧. ملاحظات للمعلّم على الشرائح (تظهر بالزر N)
+ ١٨. بطاقة خروج أطول (٣ أسئلة) أو خلاصة بنقاط أقل"""
+
 
 def warn(msg):
     print('تنبيه:', msg)
@@ -76,6 +105,15 @@ class Deck:
         self.lang = 'en' if d.get('lang') == 'en' else 'ar'
         self.u = UI[self.lang]
         self.slides, self.menu = [], []
+        self.style = dict(d.get('style') or {})
+
+    def image(self, path):
+        try:
+            from PIL import Image
+            im = Image.open(path); im.thumbnail((600, 600))
+            buf = io.BytesIO(); im.save(buf, 'PNG'); return 'data:image/png;base64,' + base64.b64encode(buf.getvalue()).decode()
+        except Exception as e:
+            warn(f'تعذّرت قراءة الشعار {path}: {e}'); return ''
 
     def note(self, s):
         return f'<aside class="tnote">{fmt(s["note"])}</aside>' if s.get('note') else ''
@@ -85,7 +123,8 @@ class Deck:
         return f'<div class="kicker">{label}{ref}</div>' if (label or ref) else ''
 
     def add(self, inner, cls='', s=None):
-        top = (f'<div class="top"><span>{fmt(self.d.get("subject_name", ""))} · {fmt(self.d.get("grade", ""))}</span>'
+        lg = f'<img class="tlogo" alt="" src="{self.logo}">' if getattr(self, 'logo', '') else ''
+        top = (f'<div class="top"><span>{lg}{fmt(self.d.get("subject_name", ""))} · {fmt(self.d.get("grade", ""))}</span>'
                f'<span class="code">{fmt(self.d.get("code", ""))} {fmt(self.d.get("title", ""))}</span></div>') if cls != 'cover' else ''
         self.slides.append(f'<section class="slide {cls}">{top}{inner}{self.note(s or {})}<div class="bar"><i></i></div></section>')
 
@@ -121,8 +160,13 @@ class Deck:
         self.out = out
         d, u = self.d, self.u
         meta = ''.join(f'<span>{fmt(x)}</span>' for x in (d.get('subject_name'), d.get('grade'), d.get('pages')) if x)
-        self.add(f'<div class="stripe"></div><div class="meta">{meta}</div>'
-                 f'<h1>{fmt((d.get("code", "") + " " if d.get("code") else "") + d.get("title", ""))}</h1>', 'cover')
+        st = self.style
+        who = ' · '.join(x for x in (st.get('teacher'), st.get('school')) if x)
+        self.logo = self.image(st['logo']) if st.get('logo') else ''
+        self.add(f'<div class="stripe"></div>' + (f'<img class="logo" alt="" src="{self.logo}">' if self.logo else '')
+                 + f'<div class="meta">{meta}</div>'
+                 f'<h1>{fmt((d.get("code", "") + " " if d.get("code") else "") + d.get("title", ""))}</h1>'
+                 + (f'<p class="school">{fmt(who)}</p>' if who else ''), 'cover')
         self.menu.append((0, u['cover']))
         secn = 0
         for s in d.get('slides', []):
@@ -202,19 +246,32 @@ class Deck:
                 self.add(f'<div class="kicker">⭐</div><h2>{fmt(s.get("title") or u["summary"])}</h2><div class="body">{self.pts(s["items"])}</div>', '', s)
             else:
                 warn(f'نوع غير معروف: {t} (انظر --types)')
+        st = self.style
         acc, soft = ACCENT.get(d.get('subject', 'other'), ACCENT['other'])
+        if st.get('accent'):
+            acc = st['accent']
+        theme = st.get('theme', 'plain')
         css = open(os.path.join(ASSETS, 'fonts.css'), encoding='utf-8').read() + open(os.path.join(ASSETS, 'deck.css'), encoding='utf-8').read()
         js = open(os.path.join(ASSETS, 'deck.js'), encoding='utf-8').read()
         menu = ''.join(f'<a href="#" data-i="{i}">{fmt(t)}</a>' for i, t in self.menu)
         dirn = 'ltr' if self.lang == 'en' else 'rtl'
-        doc = f'''<!DOCTYPE html><html lang="{self.lang}" dir="{dirn}"><head><meta charset="utf-8">
+        body_attrs = (' data-sounds="1"' if st.get('sounds') else '') + (' data-celebrate="1"' if st.get('celebrate') else '') + \
+                     (' class="progress"' if st.get('progress') else '')
+        tools = ''
+        if st.get('timer'):
+            tools += f'<button id="timerBtn" data-s="{int(float(st["timer"]) * 60)}"></button>'
+        if st.get('picker'):
+            tools += f'<button id="pickBtn" data-n="{int(st["picker"])}">🎲</button>'
+        tools = f'<div class="tool">{tools}</div><div class="pick" id="pick"><b></b></div>' if tools else ''
+        fs = min(max(float(st.get('font_scale', 1)), 1.0), 1.3)
+        doc = f'''<!DOCTYPE html><html lang="{self.lang}" dir="{dirn}" data-theme="{theme}"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>{html.escape(d.get("title", ""))}</title>
-<style>{css}:root{{--acc:{acc};--acc-soft:{soft}}}</style></head><body>
+<style>{css}:root{{--acc:{acc};--acc-soft:{soft};--fs:{fs}}}</style></head><body{body_attrs}>
 <div id="stage">{''.join(self.slides)}</div>
 <nav class="ctl"><button id="mbtn" aria-label="{u['menu']}">☰</button><button id="fsbtn" aria-label="{u['full']}">⛶</button>
 <button id="prev" aria-label="{u['prev']}">{'›' if dirn == 'rtl' else '‹'}</button><button id="next" aria-label="{u['next']}">{'‹' if dirn == 'rtl' else '›'}</button></nav>
 <div class="menu" id="menu"><h3>{u['menu']}</h3>{menu}<h3> </h3><label class="sw"><input type="checkbox" id="notesT"> {u['notes']}</label></div>
-<canvas id="fx"></canvas><script>{js}</script></body></html>'''
+{tools}<canvas id="fx"></canvas><script>{js}</script></body></html>'''
         os.makedirs(os.path.dirname(os.path.abspath(out)), exist_ok=True)
         open(out, 'w', encoding='utf-8').write(doc)
         print(f'{len(self.slides)} شريحة · {len(self.menu) - 1} قسم ← {out}')
@@ -241,14 +298,20 @@ def main():
     ap = argparse.ArgumentParser(description='العرض التفاعلي المعتمد')
     ap.add_argument('--data'); ap.add_argument('--pdf'); ap.add_argument('--out')
     ap.add_argument('--grid'); ap.add_argument('--page', type=int, default=1); ap.add_argument('--types', action='store_true')
+    ap.add_argument('--style'); ap.add_argument('--suggest', action='store_true')
     a = ap.parse_args()
     if a.types:
         print(TYPES); return
+    if a.suggest:
+        print(SUGGEST); return
     if a.grid:
         grid(a.grid, a.page, a.out or 'grid.png'); return
     if not (a.data and a.out):
         ap.error('أعطِ --data و --out')
-    Deck(json.load(open(a.data, encoding='utf-8')), a.pdf).build(a.out)
+    data = json.load(open(a.data, encoding='utf-8'))
+    if a.style and os.path.exists(a.style):
+        data['style'] = {**(data.get('style') or {}), **json.load(open(a.style, encoding='utf-8'))}
+    Deck(data, a.pdf).build(a.out)
 
 
 if __name__ == '__main__':
