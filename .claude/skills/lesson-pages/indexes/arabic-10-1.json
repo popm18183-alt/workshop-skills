@@ -1,0 +1,423 @@
+{
+ "subject": "arabic",
+ "grade": 10,
+ "semester": 1,
+ "title": "اللغة العربية (٢: النحو والصرف والبلاغة والعروض)، الصف العاشر، الفصل الدراسي الأول، معهد العلوم الإسلامية",
+ "edition": "كتاب الطالب، معهد العلوم الإسلامية (نسخة من إدارة المعهد)",
+ "pdf_offsets": {
+  "student": 1
+ },
+ "page_numbers": "أرقام مطبوعة (صفحة الملف = المطبوع + ١)",
+ "units": {
+  "١": "النحو",
+  "٢": "الصرف",
+  "٣": "البلاغة",
+  "٤": "العروض"
+ },
+ "note": "كتاب الطالب وحده: لا دليل معلّم ولا كتاب نشاط. الرمز = رقم الفرع (١ النحو، ٢ الصرف، ٣ البلاغة، ٤ العروض) ثم رقم الدرس في الفرع كما في الفهرس. مستبعَد: أغلفة الفروع (المطبوعة ١١، ٦٨، ١١٦، ١٤٣)، والمراجع (١٦٥–١٦٧)، والخاتمة.",
+ "verified": "٢٠٢٦-١١-٢٩: الفهرس من صفحتي المحتويات، وتحقّقت بالنظر من الإزاحة (+١) وأغلفة الفروع ونهاية الكتاب.",
+ "lessons": [
+  {
+   "code": "١-١",
+   "title": "مراجعة على الإعراب والبناء",
+   "unit": "النحو",
+   "book_pages": [
+    12,
+    13,
+    14
+   ],
+   "activity_printed_pages": [],
+   "guide_pages": []
+  },
+  {
+   "code": "١-٢",
+   "title": "النكرة والمعرفة",
+   "unit": "النحو",
+   "book_pages": [
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "activity_printed_pages": [],
+   "guide_pages": []
+  },
+  {
+   "code": "١-٣",
+   "title": "الجملة الفعلية والجملة الاسمية (المسند والمسند إليه)",
+   "unit": "النحو",
+   "book_pages": [
+    21,
+    22,
+    23,
+    24
+   ],
+   "activity_printed_pages": [],
+   "guide_pages": []
+  },
+  {
+   "code": "١-٤",
+   "title": "الابتداء بالنكرة",
+   "unit": "النحو",
+   "book_pages": [
+    25,
+    26,
+    27,
+    28
+   ],
+   "activity_printed_pages": [],
+   "guide_pages": []
+  },
+  {
+   "code": "١-٥",
+   "title": "أنواع الخبر",
+   "unit": "النحو",
+   "book_pages": [
+    29,
+    30,
+    31,
+    32,
+    33
+   ],
+   "activity_printed_pages": [],
+   "guide_pages": []
+  },
+  {
+   "code": "١-٦",
+   "title": "تقديم المبتدأ وجوباً",
+   "unit": "النحو",
+   "book_pages": [
+    34,
+    35,
+    36,
+    37,
+    38
+   ],
+   "activity_printed_pages": [],
+   "guide_pages": []
+  },
+  {
+   "code": "١-٧",
+   "title": "تقديم الخبر على المبتدأ جوازاً ووجوباً",
+   "unit": "النحو",
+   "book_pages": [
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46
+   ],
+   "activity_printed_pages": [],
+   "guide_pages": []
+  },
+  {
+   "code": "١-٨",
+   "title": "حذف المبتدأ وجوباً",
+   "unit": "النحو",
+   "book_pages": [
+    47,
+    48,
+    49,
+    50,
+    51
+   ],
+   "activity_printed_pages": [],
+   "guide_pages": []
+  },
+  {
+   "code": "١-٩",
+   "title": "حذف الخبر وجوباً",
+   "unit": "النحو",
+   "book_pages": [
+    52,
+    53,
+    54,
+    55,
+    56
+   ],
+   "activity_printed_pages": [],
+   "guide_pages": []
+  },
+  {
+   "code": "١-١٠",
+   "title": "حذف المبتدأ وحذف الخبر جوازاً",
+   "unit": "النحو",
+   "book_pages": [
+    57,
+    58,
+    59,
+    60,
+    61,
+    62
+   ],
+   "activity_printed_pages": [],
+   "guide_pages": []
+  },
+  {
+   "code": "١-١١",
+   "title": "ضمير الشأن وضمير الفصل",
+   "unit": "النحو",
+   "book_pages": [
+    63,
+    64,
+    65,
+    66,
+    67
+   ],
+   "activity_printed_pages": [],
+   "guide_pages": []
+  },
+  {
+   "code": "٢-١",
+   "title": "الميزان الصرفي",
+   "unit": "الصرف",
+   "book_pages": [
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75
+   ],
+   "activity_printed_pages": [],
+   "guide_pages": []
+  },
+  {
+   "code": "٢-٢",
+   "title": "الفعل الصحيح والمعتل",
+   "unit": "الصرف",
+   "book_pages": [
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83
+   ],
+   "activity_printed_pages": [],
+   "guide_pages": []
+  },
+  {
+   "code": "٢-٣",
+   "title": "الفعل المجرّد والمزيد",
+   "unit": "الصرف",
+   "book_pages": [
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90
+   ],
+   "activity_printed_pages": [],
+   "guide_pages": []
+  },
+  {
+   "code": "٢-٤",
+   "title": "معاني الزيادة في الأفعال",
+   "unit": "الصرف",
+   "book_pages": [
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100
+   ],
+   "activity_printed_pages": [],
+   "guide_pages": []
+  },
+  {
+   "code": "٢-٥",
+   "title": "المصدر",
+   "unit": "الصرف",
+   "book_pages": [
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108
+   ],
+   "activity_printed_pages": [],
+   "guide_pages": []
+  },
+  {
+   "code": "٢-٦",
+   "title": "المصدر المؤوّل",
+   "unit": "الصرف",
+   "book_pages": [
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115
+   ],
+   "activity_printed_pages": [],
+   "guide_pages": []
+  },
+  {
+   "code": "٣-١",
+   "title": "تعريف البلاغة والفصاحة",
+   "unit": "البلاغة",
+   "book_pages": [
+    117,
+    118,
+    119
+   ],
+   "activity_printed_pages": [],
+   "guide_pages": []
+  },
+  {
+   "code": "٣-٢",
+   "title": "نشأة علم البلاغة وتطوره",
+   "unit": "البلاغة",
+   "book_pages": [
+    120,
+    121,
+    122
+   ],
+   "activity_printed_pages": [],
+   "guide_pages": []
+  },
+  {
+   "code": "٣-٣",
+   "title": "أشهر علماء البلاغة ومؤلفاتهم",
+   "unit": "البلاغة",
+   "book_pages": [
+    123,
+    124,
+    125,
+    126
+   ],
+   "activity_printed_pages": [],
+   "guide_pages": []
+  },
+  {
+   "code": "٣-٤",
+   "title": "الجناس",
+   "unit": "البلاغة",
+   "book_pages": [
+    127,
+    128,
+    129,
+    130,
+    131
+   ],
+   "activity_printed_pages": [],
+   "guide_pages": []
+  },
+  {
+   "code": "٣-٥",
+   "title": "السجع",
+   "unit": "البلاغة",
+   "book_pages": [
+    132,
+    133,
+    134,
+    135,
+    136
+   ],
+   "activity_printed_pages": [],
+   "guide_pages": []
+  },
+  {
+   "code": "٣-٦",
+   "title": "الاقتباس والتضمين",
+   "unit": "البلاغة",
+   "book_pages": [
+    137,
+    138,
+    139,
+    140,
+    141,
+    142
+   ],
+   "activity_printed_pages": [],
+   "guide_pages": []
+  },
+  {
+   "code": "٤-١",
+   "title": "مقدمة في علم العروض",
+   "unit": "العروض",
+   "book_pages": [
+    144,
+    145,
+    146
+   ],
+   "activity_printed_pages": [],
+   "guide_pages": []
+  },
+  {
+   "code": "٤-٢",
+   "title": "المقاطع الصوتية",
+   "unit": "العروض",
+   "book_pages": [
+    147,
+    148,
+    149,
+    150
+   ],
+   "activity_printed_pages": [],
+   "guide_pages": []
+  },
+  {
+   "code": "٤-٣",
+   "title": "الكتابة العروضية",
+   "unit": "العروض",
+   "book_pages": [
+    151,
+    152,
+    153,
+    154
+   ],
+   "activity_printed_pages": [],
+   "guide_pages": []
+  },
+  {
+   "code": "٤-٤",
+   "title": "التفعيلة الشعرية وبحور الشعر العربي",
+   "unit": "العروض",
+   "book_pages": [
+    155,
+    156,
+    157,
+    158,
+    159,
+    160
+   ],
+   "activity_printed_pages": [],
+   "guide_pages": []
+  },
+  {
+   "code": "٤-٥",
+   "title": "نص تطبيقي للمراجعة",
+   "unit": "العروض",
+   "book_pages": [
+    161,
+    162,
+    163,
+    164
+   ],
+   "activity_printed_pages": [],
+   "guide_pages": []
+  }
+ ]
+}
