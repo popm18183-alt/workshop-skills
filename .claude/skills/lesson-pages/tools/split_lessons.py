@@ -74,6 +74,22 @@ def folder_name(lesson):
     return name[:70]
 
 
+def rasterize(doc, dpi, quality, tmp):
+    """يحوّل كل صفحة إلى صورة JPEG (بـ poppler، لأن MuPDF قد يعكس بعض الخطوط العربية). للكتب التي تثقلها الزخارف
+    المتّجهية: الحجم ينزل نحو ٨٥٪، والنص المستخرج منها مشوّه أصلاً، والوكيل يقرأ الصفحات صوراً."""
+    import subprocess, glob, pymupdf
+    src = os.path.join(tmp, 'src.pdf'); doc.save(src)
+    for f in glob.glob(os.path.join(tmp, 'pg-*.jpg')):
+        os.remove(f)
+    subprocess.run(['pdftoppm', '-r', str(dpi), '-jpeg', '-jpegopt', f'quality={quality},optimize=y', src,
+                    os.path.join(tmp, 'pg')], check=True)
+    out = pymupdf.open()
+    for page, f in zip(doc, sorted(glob.glob(os.path.join(tmp, 'pg-*.jpg')))):
+        p = out.new_page(width=page.rect.width, height=page.rect.height)
+        p.insert_image(p.rect, filename=f)
+    return out
+
+
 def shrink(doc, dpi, quality):
     """يصغّر الصور داخل الملف ليبقى المستودع خفيفاً (إن دعمته نسخة PyMuPDF)."""
     try:
@@ -87,6 +103,7 @@ def main():
     ap.add_argument('--index', required=True); ap.add_argument('--books', required=True); ap.add_argument('--out', required=True)
     ap.add_argument('--only', help='رمز درس واحد'); ap.add_argument('--check', help='رمز درس: صور أول صفحة من كل جزء')
     ap.add_argument('--dpi', type=int, default=110); ap.add_argument('--quality', type=int, default=60)
+    ap.add_argument('--raster', type=int, metavar='DPI', help='حوّل الصفحات إلى صور بهذه الدقة (مثل 130) لكتب ثقيلة الزخارف')
     a = ap.parse_args()
 
     idx = json.load(open(a.index, encoding='utf-8'))
@@ -141,6 +158,10 @@ def main():
             parts[field] = pages
         if not out.page_count:
             problems.append(f"{l['code']}: لا صفحات"); continue
+        if a.raster:
+            import tempfile
+            with tempfile.TemporaryDirectory() as tmp:
+                out = rasterize(out, a.raster, 50, tmp)
         out.set_toc(toc)
         shrink(out, a.dpi, a.quality)
         folder = os.path.join(a.out, folder_name(l)); os.makedirs(folder, exist_ok=True)

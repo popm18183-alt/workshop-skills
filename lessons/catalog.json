@@ -277,6 +277,17 @@
    "guide": true
   },
   {
+   "key": "islamic-12-1",
+   "subject": "التربية الإسلامية",
+   "grade": 12,
+   "semester": 1,
+   "title": "التربية الإسلامية (العلوم الإسلامية ٢: العقيدة والفقه)، الصف الثاني عشر، الفصل الدراسي الأول، معهد العلوم الإسلامية",
+   "folder": "lessons/islamic-12-1",
+   "lessons": 31,
+   "activity": false,
+   "guide": false
+  },
+  {
    "key": "it-12-1",
    "subject": "تقنية المعلومات",
    "grade": 12,
