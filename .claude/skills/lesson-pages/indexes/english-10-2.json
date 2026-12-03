@@ -1,0 +1,485 @@
+{
+ "subject": "english",
+ "grade": 10,
+ "semester": 2,
+ "title": "اللغة الإنجليزية English for Me 10B، الصف العاشر، الفصل الدراسي الثاني",
+ "edition": "English for Me 10B، Classbook وSkills Book (بوابة الوزارة)؛ Teacher's Book 10B نسخة ممسوحة من أفدني",
+ "pdf_offsets": {
+  "student": 11,
+  "activity": 11,
+  "guide": 0
+ },
+ "note": "كتب اللغة الإنجليزية بلا دروس مرقّمة؛ كل وحدة (١٢ صفحة في Classbook) مقسومة إلى خمسة أقسام ثابتة بعناوين صفحاتها، فاعتُبر كل قسم درساً: Reading and Understanding (مع صفحة افتتاح الوحدة)، Grammar and Vocabulary، Listening and Speaking، Writing، Project. صفحات Skills Book المقابلة بالعنوان نفسه؛ ومع Writing صفحة Writing Plan وصفحتا Writing Reference للوحدة، ومع Project صفحتا Review. مستبعَد: Word Lists وGrammar Reference العامة. دليل المعلّم: Teacher's Book 10B (نسخة ممسوحة ضوئياً من أفدني بلا طبقة نص، وأرقام صفحاتها المطبوعة غير متّسقة بين الوحدات)، فأرقام صفحات الدليل في هذا الفهرس هي أرقام صفحات ملف PDF نفسه. لكل وحدة ١٥ حصة (Lesson 1–15) مرتّبة بالأقسام نفسها؛ صفحات الدليل لكل درس = حصص قسمه (وصفحة نظرة الوحدة وحصة Overview مع Reading and Understanding)، والصفحة المشتركة بين قسمين تُدرج في الاثنين. حصة Review (الحصة ١٥) غير موزّعة.",
+ "page_numbers": "أرقام مطبوعة",
+ "units": {
+  "١": "Stories",
+  "٢": "Healthy Lifestyle",
+  "٣": "The Future of Transport",
+  "٤": "Entrepreneurship"
+ },
+ "verified": "٢٠٢٦-١٢-٠٣: الفرق بين رقم PDF والمطبوع في Classbook وSkills Book تحقّق بالنظر، وبدايات حصص الدليل (Lesson 1–15) قُرئت من صور صفحاته؛ صور أول صفحة من دروس عيّنة.",
+ "lessons": [
+  {
+   "code": "١-١",
+   "title": "Stories: Reading and Understanding",
+   "unit": "Stories",
+   "book_pages": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "activity_printed_pages": [
+    2,
+    3
+   ],
+   "guide_pages": [
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36
+   ]
+  },
+  {
+   "code": "١-٢",
+   "title": "Stories: Grammar and Vocabulary",
+   "unit": "Stories",
+   "book_pages": [
+    6,
+    7
+   ],
+   "activity_printed_pages": [
+    4,
+    5
+   ],
+   "guide_pages": [
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42
+   ]
+  },
+  {
+   "code": "١-٣",
+   "title": "Stories: Listening and Speaking",
+   "unit": "Stories",
+   "book_pages": [
+    8,
+    9
+   ],
+   "activity_printed_pages": [
+    6,
+    7
+   ],
+   "guide_pages": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48
+   ]
+  },
+  {
+   "code": "١-٤",
+   "title": "Stories: Writing",
+   "unit": "Stories",
+   "book_pages": [
+    10,
+    11
+   ],
+   "activity_printed_pages": [
+    8,
+    9,
+    44,
+    54,
+    55
+   ],
+   "guide_pages": [
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55
+   ]
+  },
+  {
+   "code": "١-٥",
+   "title": "Stories: Project",
+   "unit": "Stories",
+   "book_pages": [
+    12,
+    13
+   ],
+   "activity_printed_pages": [
+    10,
+    11
+   ],
+   "guide_pages": [
+    55,
+    56,
+    57,
+    58,
+    59
+   ]
+  },
+  {
+   "code": "٢-١",
+   "title": "Healthy Lifestyle: Reading and Understanding",
+   "unit": "Healthy Lifestyle",
+   "book_pages": [
+    14,
+    15,
+    16,
+    17
+   ],
+   "activity_printed_pages": [
+    12,
+    13
+   ],
+   "guide_pages": [
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69
+   ]
+  },
+  {
+   "code": "٢-٢",
+   "title": "Healthy Lifestyle: Grammar and Vocabulary",
+   "unit": "Healthy Lifestyle",
+   "book_pages": [
+    18,
+    19
+   ],
+   "activity_printed_pages": [
+    14,
+    15
+   ],
+   "guide_pages": [
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75
+   ]
+  },
+  {
+   "code": "٢-٣",
+   "title": "Healthy Lifestyle: Listening and Speaking",
+   "unit": "Healthy Lifestyle",
+   "book_pages": [
+    20,
+    21
+   ],
+   "activity_printed_pages": [
+    16,
+    17
+   ],
+   "guide_pages": [
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82
+   ]
+  },
+  {
+   "code": "٢-٤",
+   "title": "Healthy Lifestyle: Writing",
+   "unit": "Healthy Lifestyle",
+   "book_pages": [
+    22,
+    23
+   ],
+   "activity_printed_pages": [
+    18,
+    19,
+    45,
+    56,
+    57
+   ],
+   "guide_pages": [
+    82,
+    83,
+    84,
+    85,
+    86,
+    87
+   ]
+  },
+  {
+   "code": "٢-٥",
+   "title": "Healthy Lifestyle: Project",
+   "unit": "Healthy Lifestyle",
+   "book_pages": [
+    24,
+    25
+   ],
+   "activity_printed_pages": [
+    20,
+    21
+   ],
+   "guide_pages": [
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93
+   ]
+  },
+  {
+   "code": "٣-١",
+   "title": "The Future of Transport: Reading and Understanding",
+   "unit": "The Future of Transport",
+   "book_pages": [
+    26,
+    27,
+    28,
+    29
+   ],
+   "activity_printed_pages": [
+    22,
+    23
+   ],
+   "guide_pages": [
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103
+   ]
+  },
+  {
+   "code": "٣-٢",
+   "title": "The Future of Transport: Grammar and Vocabulary",
+   "unit": "The Future of Transport",
+   "book_pages": [
+    30,
+    31
+   ],
+   "activity_printed_pages": [
+    24,
+    25
+   ],
+   "guide_pages": [
+    103,
+    104,
+    105,
+    106,
+    107,
+    108
+   ]
+  },
+  {
+   "code": "٣-٣",
+   "title": "The Future of Transport: Listening and Speaking",
+   "unit": "The Future of Transport",
+   "book_pages": [
+    32,
+    33
+   ],
+   "activity_printed_pages": [
+    26,
+    27
+   ],
+   "guide_pages": [
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115
+   ]
+  },
+  {
+   "code": "٣-٤",
+   "title": "The Future of Transport: Writing",
+   "unit": "The Future of Transport",
+   "book_pages": [
+    34,
+    35
+   ],
+   "activity_printed_pages": [
+    28,
+    29,
+    46,
+    58,
+    59
+   ],
+   "guide_pages": [
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122
+   ]
+  },
+  {
+   "code": "٣-٥",
+   "title": "The Future of Transport: Project",
+   "unit": "The Future of Transport",
+   "book_pages": [
+    36,
+    37
+   ],
+   "activity_printed_pages": [
+    30,
+    31
+   ],
+   "guide_pages": [
+    122,
+    123,
+    124,
+    125,
+    126
+   ]
+  },
+  {
+   "code": "٤-١",
+   "title": "Entrepreneurship: Reading and Understanding",
+   "unit": "Entrepreneurship",
+   "book_pages": [
+    38,
+    39,
+    40,
+    41
+   ],
+   "activity_printed_pages": [
+    32,
+    33
+   ],
+   "guide_pages": [
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136
+   ]
+  },
+  {
+   "code": "٤-٢",
+   "title": "Entrepreneurship: Grammar and Vocabulary",
+   "unit": "Entrepreneurship",
+   "book_pages": [
+    42,
+    43
+   ],
+   "activity_printed_pages": [
+    34,
+    35
+   ],
+   "guide_pages": [
+    136,
+    137,
+    138,
+    139,
+    140
+   ]
+  },
+  {
+   "code": "٤-٣",
+   "title": "Entrepreneurship: Listening and Speaking",
+   "unit": "Entrepreneurship",
+   "book_pages": [
+    44,
+    45
+   ],
+   "activity_printed_pages": [
+    36,
+    37
+   ],
+   "guide_pages": [
+    140,
+    141,
+    142,
+    143,
+    144,
+    145
+   ]
+  },
+  {
+   "code": "٤-٤",
+   "title": "Entrepreneurship: Writing",
+   "unit": "Entrepreneurship",
+   "book_pages": [
+    46,
+    47
+   ],
+   "activity_printed_pages": [
+    38,
+    39,
+    47,
+    60,
+    61
+   ],
+   "guide_pages": [
+    145,
+    146,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152
+   ]
+  },
+  {
+   "code": "٤-٥",
+   "title": "Entrepreneurship: Project",
+   "unit": "Entrepreneurship",
+   "book_pages": [
+    48,
+    49
+   ],
+   "activity_printed_pages": [
+    40,
+    41
+   ],
+   "guide_pages": [
+    152,
+    153,
+    154,
+    155,
+    156,
+    157
+   ]
+  }
+ ]
+}

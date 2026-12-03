@@ -68,6 +68,17 @@
    "guide": true
   },
   {
+   "key": "english-10-2",
+   "subject": "اللغة الإنجليزية",
+   "grade": 10,
+   "semester": 2,
+   "title": "اللغة الإنجليزية English for Me 10B، الصف العاشر، الفصل الدراسي الثاني",
+   "folder": "lessons/english-10-2",
+   "lessons": 20,
+   "activity": true,
+   "guide": true
+  },
+  {
    "key": "it-10-1",
    "subject": "تقنية المعلومات",
    "grade": 10,

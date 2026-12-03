@@ -390,6 +390,19 @@
    "tested": "٢٠٢٦-١٢-٠٣: أُضيف دليل المعلّم (أفدني) وأُعيد تقطيع الدروس الـ٢٠؛ تحقّق التقطيع بالنظر"
   },
   {
+   "key": "english-10-2",
+   "subject": "اللغة الإنجليزية",
+   "grade": 10,
+   "semester": 2,
+   "source": "بوابة وزارة التربية والتعليم + أفدني",
+   "student": "https://home.moe.gov.om/files/manaheg/ict-g10-classbook-cls10b.pdf",
+   "activity": "https://home.moe.gov.om/files/manaheg/ict-g10-english-sb-g10p2-classical.pdf",
+   "guide": "https://om.afedne.com/library/file/335",
+   "index": "indexes/english-10-2.json",
+   "lessons": "lessons/english-10-2",
+   "tested": "٢٠٢٦-١٢-٠٣: ٢٠ درساً (٥ أقسام × ٤ وحدات)، صفحات الكتب الثلاثة تحقّقت بالنظر؛ أرقام صفحات الدليل = أرقام PDF (نسخة ممسوحة)."
+  },
+  {
    "key": "english-11-1",
    "subject": "اللغة الإنجليزية",
    "grade": 11,
