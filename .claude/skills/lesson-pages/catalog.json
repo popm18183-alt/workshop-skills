@@ -801,6 +801,19 @@
    "guide": null,
    "index": "indexes/arabic-lit-10-1.json",
    "tested": "٢٠٢٦-١١-٢٩: كتاب الطالب وحده (اللغة العربية ١)، ٢٨ موضوعاً في خمس وحدات، صفحات مضغوطة (--raster 130)"
+  },
+  {
+   "key": "arabic-lit-11-1",
+   "subject": "اللغة العربية: الأدب والنصوص والقراءة والنقد والتعبير",
+   "grade": 11,
+   "semester": 1,
+   "source": "وزارة التربية والتعليم، الطبعة الثانية ٢٠١٩ (نسخة أرفقها المعلّم)",
+   "student": null,
+   "activity": null,
+   "guide": null,
+   "index": "indexes/arabic-lit-11-1.json",
+   "lessons": "lessons/arabic-lit-11-1",
+   "tested": "٢٠٢٦-١٢-٠٣: كتاب الطالب وحده (اللغة العربية ١)، ٢٦ موضوعاً في خمس وحدات، صفحات مضغوطة (--raster 130)"
   }
  ]
 }
