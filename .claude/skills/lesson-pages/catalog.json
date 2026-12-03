@@ -30,13 +30,13 @@
    "subject": "الرياضيات",
    "grade": 10,
    "semester": 1,
-   "source": "بوابة وزارة التربية والتعليم",
+   "source": "بوابة وزارة التربية والتعليم + أفدني (الدليل)",
    "student": "https://home.moe.gov.om/files/manaheg/ict-g10-cls10-math-s1-book.pdf",
    "activity": "https://home.moe.gov.om/files/manaheg/ict-g10-cls10-math-ab-p1.pdf",
-   "guide": null,
+   "guide": "https://om.afedne.com/library/file/243",
    "index": "indexes/math-10-1.json",
    "lessons": "lessons/math-10-1",
-   "tested": "٢٠٢٦-١١-٢٧: ١٩ درساً؛ فُهرس كتابا الطالب والنشاط من المحتويات وتحقّق التقطيع بالنظر (أول درس وأوسطه وآخره) بلا تنبيهات. لا يوجد دليل معلّم للفصل الأول في أفدني."
+   "tested": "٢٠٢٦-١٢-٠٣: أُضيف دليل المعلّم (أفدني) وأُعيد تقطيع الدروس الـ١٩؛ تحقّق التقطيع بالنظر"
   },
   {
    "key": "math-adv-11-1",
@@ -316,26 +316,26 @@
    "subject": "الفيزياء",
    "grade": 10,
    "semester": 1,
-   "source": "بوابة وزارة التربية والتعليم",
+   "source": "بوابة وزارة التربية والتعليم + أفدني (الدليل)",
    "student": "https://home.moe.gov.om/files/manaheg/ict-g10-cls10-phys-sb-p1.pdf",
    "activity": "https://home.moe.gov.om/files/manaheg/ict-g10-cls10-phys-ab-p1.pdf",
-   "guide": null,
+   "guide": "https://om.afedne.com/library/file/241",
    "index": "indexes/phys-10-1.json",
    "lessons": "lessons/phys-10-1",
-   "tested": "٢٠٢٦-١١-٢٧: ٢٩ موضوعاً بكتاب الطالب وكتاب النشاط؛ لا يوجد دليل معلّم للفصل الأول في أفدني؛ تحقّق التقطيع بالنظر بلا تنبيهات."
+   "tested": "٢٠٢٦-١٢-٠٣: أُضيف دليل المعلّم (أفدني) وأُعيد تقطيع الدروس الـ٢٩؛ تحقّق التقطيع بالنظر"
   },
   {
    "key": "chem-10-1",
    "subject": "الكيمياء",
    "grade": 10,
    "semester": 1,
-   "source": "بوابة وزارة التربية والتعليم",
+   "source": "بوابة وزارة التربية والتعليم + أفدني (الدليل)",
    "student": "https://home.moe.gov.om/files/manaheg/ict-g10-cls10-chem-sb-p1.pdf",
    "activity": "https://home.moe.gov.om/files/manaheg/ict-g10-cls10-chem-ab-p1.pdf",
-   "guide": null,
+   "guide": "https://om.afedne.com/library/file/244",
    "index": "indexes/chem-10-1.json",
    "lessons": "lessons/chem-10-1",
-   "tested": "٢٠٢٦-١١-٢٧: ١٦ موضوعاً بكتاب الطالب وكتاب النشاط؛ لا يوجد دليل معلّم للفصل الأول في أفدني؛ تحقّق التقطيع بالنظر بلا تنبيهات."
+   "tested": "٢٠٢٦-١٢-٠٣: أُضيف دليل المعلّم (أفدني) وأُعيد تقطيع الدروس الـ١٦؛ تحقّق التقطيع بالنظر"
   },
   {
    "key": "chem-10-2",
@@ -355,13 +355,13 @@
    "subject": "الأحياء",
    "grade": 10,
    "semester": 1,
-   "source": "بوابة وزارة التربية والتعليم",
+   "source": "بوابة وزارة التربية والتعليم + أفدني (الدليل)",
    "student": "https://home.moe.gov.om/files/manaheg/ict-g10-cls10-bio-sb-p1.pdf",
    "activity": "https://home.moe.gov.om/files/manaheg/ict-g10-cls10-bio-ab-p1.pdf",
-   "guide": null,
+   "guide": "https://om.afedne.com/library/file/246",
    "index": "indexes/bio-10-1.json",
    "lessons": "lessons/bio-10-1",
-   "tested": "٢٠٢٦-١١-٢٧: ١٣ موضوعاً بكتاب الطالب وكتاب النشاط؛ لا يوجد دليل معلّم للفصل الأول في أفدني؛ تحقّق التقطيع بالنظر بلا تنبيهات."
+   "tested": "٢٠٢٦-١٢-٠٣: أُضيف دليل المعلّم (أفدني) وأُعيد تقطيع الدروس الـ١٣؛ تحقّق التقطيع بالنظر"
   },
   {
    "key": "sci-env-11-1",
@@ -381,13 +381,13 @@
    "subject": "اللغة الإنجليزية",
    "grade": 10,
    "semester": 1,
-   "source": "بوابة وزارة التربية والتعليم",
-   "student": null,
+   "source": "بوابة وزارة التربية والتعليم + أفدني (الدليل)",
+   "student": "https://home.moe.gov.om/files/manaheg/ict-g10-cls10-cb-10a.pdf",
    "activity": "https://home.moe.gov.om/files/manaheg/ict-g10-cls10-sb-10a.pdf",
-   "guide": null,
+   "guide": "https://om.afedne.com/library/file/247",
    "index": "indexes/english-10-1.json",
    "lessons": "lessons/english-10-1",
-   "tested": "٢٠٢٦-١١-٢٧: ٢٠ درساً (٤ وحدات × ٥ أقسام) بـ Classbook وSkills Book؛ لا يوجد دليل معلّم للفصل الأول في أفدني؛ تحقّق التقطيع بالنظر بلا تنبيهات."
+   "tested": "٢٠٢٦-١٢-٠٣: أُضيف دليل المعلّم (أفدني) وأُعيد تقطيع الدروس الـ٢٠؛ تحقّق التقطيع بالنظر"
   },
   {
    "key": "english-11-1",
@@ -485,13 +485,26 @@
    "subject": "الدراسات الاجتماعية",
    "grade": 10,
    "semester": 1,
-   "source": "بوابة وزارة التربية والتعليم",
+   "source": "بوابة وزارة التربية والتعليم + أفدني (الدليل)",
    "student": "https://home.moe.gov.om/files/manaheg/ict-g10-cls10-social-p1.pdf",
    "activity": null,
-   "guide": null,
+   "guide": "https://om.afedne.com/library/file/317",
    "index": "indexes/social-10-1.json",
    "lessons": "lessons/social-10-1",
-   "tested": "٢٠٢٦-١١-٢٧: ١٠ دروس بكتاب الطالب؛ لا كتاب نشاط ولا دليل معلّم متاح؛ تحقّق التقطيع بالنظر بلا تنبيهات."
+   "tested": "٢٠٢٦-١٢-٠٣: أُضيف دليل المعلّم (أفدني) وأُعيد تقطيع الدروس الـ١٠؛ تحقّق التقطيع بالنظر"
+  },
+  {
+   "key": "social-10-2",
+   "subject": "الدراسات الاجتماعية",
+   "grade": 10,
+   "semester": 2,
+   "source": "بوابة وزارة التربية والتعليم + أفدني",
+   "student": "https://home.moe.gov.om/files/manaheg/ict-g10-cls10-social-p2.pdf",
+   "activity": null,
+   "guide": "https://om.afedne.com/library/file/317",
+   "index": "indexes/social-10-2.json",
+   "lessons": "lessons/social-10-2",
+   "tested": "٢٠٢٦-١٢-٠٣: نُزِّل كتاب الطالب ودليل المعلّم (للسنة كاملة) وقُطِّعت الدروس الـ١١؛ لا كتاب نشاط؛ الدليل بلا درس ٤-٣؛ تحقّق التقطيع بالنظر"
   },
   {
    "key": "watani-11",

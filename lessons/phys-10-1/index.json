@@ -3,7 +3,7 @@
  "grade": 10,
  "semester": 1,
  "title": "الفيزياء، الصف العاشر، الفصل الدراسي الأول (منهج سلطنة عُمان، سلسلة كامبريدج)",
- "edition": "الطبعة التجريبية (كتاب الطالب وكتاب النشاط من بوابة الوزارة؛ الغلافان: الفيزياء ١٠ – الفصل الدراسي الأول)",
+ "edition": "الطبعة التجريبية (كتاب الطالب وكتاب النشاط من بوابة الوزارة؛ الغلافان: الفيزياء ١٠ – الفصل الدراسي الأول)؛ دليل المعلّم من أفدني",
  "page_numbers": "أرقام مطبوعة",
  "lessons": [
   {
@@ -12,8 +12,8 @@
    "unit": "الشحنة الكهربائية",
    "sessions": null,
    "file": "١-١ الكهرباء الساكنة/صفحات-الدرس.pdf",
-   "pages": 8,
-   "size_mb": 0.69,
+   "pages": 10,
+   "size_mb": 0.81,
    "book_pages": [
     15,
     16,
@@ -25,6 +25,10 @@
     16,
     17,
     18
+   ],
+   "guide_pages": [
+    21,
+    22
    ]
   },
   {
@@ -33,14 +37,18 @@
    "unit": "الشحنة الكهربائية",
    "sessions": null,
    "file": "١-٢ الاحتكاك والشحن الكهربائي/صفحات-الدرس.pdf",
-   "pages": 3,
-   "size_mb": 0.47,
+   "pages": 5,
+   "size_mb": 0.55,
    "book_pages": [
     18,
     19
    ],
    "activity_printed_pages": [
     20
+   ],
+   "guide_pages": [
+    22,
+    23
    ]
   },
   {
@@ -49,14 +57,18 @@
    "unit": "الشحنة الكهربائية",
    "sessions": null,
    "file": "١-٣ المجالات الكهربائية والشحنة الكهربائية/صفحات-الدرس.pdf",
-   "pages": 3,
-   "size_mb": 0.37,
+   "pages": 5,
+   "size_mb": 0.46,
    "book_pages": [
     19,
     20
    ],
    "activity_printed_pages": [
     21
+   ],
+   "guide_pages": [
+    22,
+    23
    ]
   },
   {
@@ -65,13 +77,16 @@
    "unit": "الشحنة الكهربائية",
    "sessions": null,
    "file": "١-٤ الموصّلات والعوازل الكهربائية/صفحات-الدرس.pdf",
-   "pages": 2,
-   "size_mb": 0.36,
+   "pages": 3,
+   "size_mb": 0.43,
    "book_pages": [
     20
    ],
    "activity_printed_pages": [
     19
+   ],
+   "guide_pages": [
+    23
    ]
   },
   {
@@ -80,8 +95,8 @@
    "unit": "مخطّطات الدوائر الكهربائية",
    "sessions": null,
    "file": "٢-١ مكوّنات الدائرة الكهربائية/صفحات-الدرس.pdf",
-   "pages": 10,
-   "size_mb": 1.14,
+   "pages": 12,
+   "size_mb": 1.28,
    "book_pages": [
     23,
     24,
@@ -95,6 +110,10 @@
     22,
     23,
     24
+   ],
+   "guide_pages": [
+    29,
+    30
    ]
   },
   {
@@ -103,8 +122,8 @@
    "unit": "مخطّطات الدوائر الكهربائية",
    "sessions": null,
    "file": "٢-٢ توصيل المقاومات/صفحات-الدرس.pdf",
-   "pages": 9,
-   "size_mb": 0.87,
+   "pages": 11,
+   "size_mb": 1.01,
    "book_pages": [
     29,
     30,
@@ -117,6 +136,10 @@
     25,
     26,
     27
+   ],
+   "guide_pages": [
+    30,
+    31
    ]
   },
   {
@@ -125,14 +148,17 @@
    "unit": "مخاطر الكهرباء",
    "sessions": null,
    "file": "٣-١ المخاطر الكهربائية/صفحات-الدرس.pdf",
-   "pages": 3,
-   "size_mb": 0.39,
+   "pages": 4,
+   "size_mb": 0.51,
    "book_pages": [
     38,
     39
    ],
    "activity_printed_pages": [
     28
+   ],
+   "guide_pages": [
+    41
    ]
   },
   {
@@ -141,14 +167,17 @@
    "unit": "مخاطر الكهرباء",
    "sessions": null,
    "file": "٣-٢ المنصهرات/صفحات-الدرس.pdf",
-   "pages": 3,
-   "size_mb": 0.48,
+   "pages": 4,
+   "size_mb": 0.6,
    "book_pages": [
     39,
     40
    ],
    "activity_printed_pages": [
     29
+   ],
+   "guide_pages": [
+    41
    ]
   },
   {
@@ -157,8 +186,8 @@
    "unit": "تأثيرات القوى",
    "sessions": null,
    "file": "٤-١ القوى المؤثرة على قطار الملاهي/صفحات-الدرس.pdf",
-   "pages": 4,
-   "size_mb": 0.76,
+   "pages": 6,
+   "size_mb": 0.9,
    "book_pages": [
     43,
     44
@@ -166,6 +195,10 @@
    "activity_printed_pages": [
     30,
     31
+   ],
+   "guide_pages": [
+    45,
+    46
    ]
   },
   {
@@ -174,8 +207,8 @@
    "unit": "تأثيرات القوى",
    "sessions": null,
    "file": "٤-٢ القوى المؤثرة على المركبة الفضائية/صفحات-الدرس.pdf",
-   "pages": 11,
-   "size_mb": 1.53,
+   "pages": 13,
+   "size_mb": 1.67,
    "book_pages": [
     44,
     45,
@@ -190,6 +223,10 @@
     34,
     41,
     42
+   ],
+   "guide_pages": [
+    45,
+    46
    ]
   },
   {
@@ -198,8 +235,8 @@
    "unit": "تأثيرات القوى",
    "sessions": null,
    "file": "٤-٣ القوة والكتلة والتسارع/صفحات-الدرس.pdf",
-   "pages": 5,
-   "size_mb": 0.55,
+   "pages": 7,
+   "size_mb": 0.69,
    "book_pages": [
     49,
     50,
@@ -208,6 +245,10 @@
    "activity_printed_pages": [
     35,
     36
+   ],
+   "guide_pages": [
+    46,
+    47
    ]
   },
   {
@@ -216,8 +257,8 @@
    "unit": "تأثيرات القوى",
    "sessions": null,
    "file": "٤-٤ استطالة الزنبرك/صفحات-الدرس.pdf",
-   "pages": 8,
-   "size_mb": 0.68,
+   "pages": 10,
+   "size_mb": 0.82,
    "book_pages": [
     51,
     52,
@@ -229,6 +270,10 @@
     38,
     39,
     40
+   ],
+   "guide_pages": [
+    47,
+    48
    ]
   },
   {
@@ -237,8 +282,8 @@
    "unit": "تأثيرات القوى",
    "sessions": null,
    "file": "٤-٥ قانون هوك/صفحات-الدرس.pdf",
-   "pages": 7,
-   "size_mb": 0.55,
+   "pages": 8,
+   "size_mb": 0.68,
    "book_pages": [
     54,
     55,
@@ -249,6 +294,9 @@
     38,
     39,
     40
+   ],
+   "guide_pages": [
+    48
    ]
   },
   {
@@ -257,8 +305,8 @@
    "unit": "عزم القوة ومركز الكتلة",
    "sessions": null,
    "file": "٥-١ عزم القوة/صفحات-الدرس.pdf",
-   "pages": 5,
-   "size_mb": 0.79,
+   "pages": 7,
+   "size_mb": 0.91,
    "book_pages": [
     58,
     59,
@@ -267,6 +315,10 @@
    ],
    "activity_printed_pages": [
     43
+   ],
+   "guide_pages": [
+    62,
+    63
    ]
   },
   {
@@ -275,8 +327,8 @@
    "unit": "عزم القوة ومركز الكتلة",
    "sessions": null,
    "file": "٥-٢ حساب عزم القوة/صفحات-الدرس.pdf",
-   "pages": 5,
-   "size_mb": 0.84,
+   "pages": 7,
+   "size_mb": 0.98,
    "book_pages": [
     61,
     62,
@@ -285,6 +337,10 @@
    ],
    "activity_printed_pages": [
     44
+   ],
+   "guide_pages": [
+    63,
+    64
    ]
   },
   {
@@ -293,8 +349,8 @@
    "unit": "عزم القوة ومركز الكتلة",
    "sessions": null,
    "file": "٥-٣ الاستقرار ومركز الكتلة/صفحات-الدرس.pdf",
-   "pages": 11,
-   "size_mb": 1.06,
+   "pages": 12,
+   "size_mb": 1.19,
    "book_pages": [
     64,
     65,
@@ -309,6 +365,9 @@
     49,
     50,
     51
+   ],
+   "guide_pages": [
+    64
    ]
   },
   {
@@ -317,8 +376,8 @@
    "unit": "الشغل والقدرة",
    "sessions": null,
    "file": "٦-١ الشغل المبذول/صفحات-الدرس.pdf",
-   "pages": 5,
-   "size_mb": 0.7,
+   "pages": 7,
+   "size_mb": 0.86,
    "book_pages": [
     71,
     72,
@@ -327,6 +386,10 @@
    "activity_printed_pages": [
     52,
     53
+   ],
+   "guide_pages": [
+    76,
+    77
    ]
   },
   {
@@ -335,8 +398,8 @@
    "unit": "الشغل والقدرة",
    "sessions": null,
    "file": "٦-٢ حساب الشغل المبذول/صفحات-الدرس.pdf",
-   "pages": 7,
-   "size_mb": 0.79,
+   "pages": 9,
+   "size_mb": 0.95,
    "book_pages": [
     73,
     74,
@@ -347,6 +410,10 @@
     54,
     55,
     56
+   ],
+   "guide_pages": [
+    77,
+    78
    ]
   },
   {
@@ -355,8 +422,8 @@
    "unit": "الشغل والقدرة",
    "sessions": null,
    "file": "٦-٣ القدرة/صفحات-الدرس.pdf",
-   "pages": 6,
-   "size_mb": 0.51,
+   "pages": 7,
+   "size_mb": 0.66,
    "book_pages": [
     76,
     77
@@ -366,6 +433,9 @@
     58,
     59,
     60
+   ],
+   "guide_pages": [
+    78
    ]
   },
   {
@@ -374,8 +444,8 @@
    "unit": "الضغط",
    "sessions": null,
    "file": "٧-١ الضغط على سطح/صفحات-الدرس.pdf",
-   "pages": 4,
-   "size_mb": 0.5,
+   "pages": 5,
+   "size_mb": 0.65,
    "book_pages": [
     79,
     80
@@ -383,6 +453,9 @@
    "activity_printed_pages": [
     61,
     62
+   ],
+   "guide_pages": [
+    88
    ]
   },
   {
@@ -391,8 +464,8 @@
    "unit": "الضغط",
    "sessions": null,
    "file": "٧-٢ حساب الضغط/صفحات-الدرس.pdf",
-   "pages": 4,
-   "size_mb": 0.45,
+   "pages": 5,
+   "size_mb": 0.6,
    "book_pages": [
     80,
     81
@@ -400,6 +473,9 @@
    "activity_printed_pages": [
     61,
     62
+   ],
+   "guide_pages": [
+    88
    ]
   },
   {
@@ -408,8 +484,8 @@
    "unit": "فيزياء النواة",
    "sessions": null,
    "file": "٨-١ بنية النواة/صفحات-الدرس.pdf",
-   "pages": 10,
-   "size_mb": 0.75,
+   "pages": 11,
+   "size_mb": 0.88,
    "book_pages": [
     83,
     84,
@@ -423,6 +499,9 @@
     66,
     67,
     68
+   ],
+   "guide_pages": [
+    92
    ]
   },
   {
@@ -431,8 +510,8 @@
    "unit": "النشاط الإشعاعي",
    "sessions": null,
    "file": "٩-١ النشاط الإشعاعي في كلّ مكان/صفحات-الدرس.pdf",
-   "pages": 8,
-   "size_mb": 0.68,
+   "pages": 10,
+   "size_mb": 0.81,
    "book_pages": [
     88,
     89,
@@ -444,6 +523,10 @@
    "activity_printed_pages": [
     69,
     70
+   ],
+   "guide_pages": [
+    97,
+    98
    ]
   },
   {
@@ -452,8 +535,8 @@
    "unit": "النشاط الإشعاعي",
    "sessions": null,
    "file": "٩-٢ فهم النشاط الإشعاعي/صفحات-الدرس.pdf",
-   "pages": 7,
-   "size_mb": 0.65,
+   "pages": 9,
+   "size_mb": 0.77,
    "book_pages": [
     93,
     94,
@@ -464,6 +547,10 @@
    "activity_printed_pages": [
     69,
     70
+   ],
+   "guide_pages": [
+    98,
+    99
    ]
   },
   {
@@ -472,8 +559,8 @@
    "unit": "النشاط الإشعاعي",
    "sessions": null,
    "file": "٩-٣ استخدام النظائر المشعّة/صفحات-الدرس.pdf",
-   "pages": 4,
-   "size_mb": 0.43,
+   "pages": 5,
+   "size_mb": 0.54,
    "book_pages": [
     97,
     98,
@@ -481,6 +568,9 @@
    ],
    "activity_printed_pages": [
     71
+   ],
+   "guide_pages": [
+    99
    ]
   },
   {
@@ -489,8 +579,8 @@
    "unit": "الاضمحلال الإشعاعي وعمر النصف",
    "sessions": null,
    "file": "١٠-١ تناقص النشاط الإشعاعي مع مرور الزمن/صفحات-الدرس.pdf",
-   "pages": 8,
-   "size_mb": 0.46,
+   "pages": 10,
+   "size_mb": 0.6,
    "book_pages": [
     102,
     103
@@ -502,6 +592,10 @@
     77,
     78,
     79
+   ],
+   "guide_pages": [
+    104,
+    105
    ]
   },
   {
@@ -510,14 +604,18 @@
    "unit": "الاضمحلال الإشعاعي وعمر النصف",
    "sessions": null,
    "file": "١٠-٢ معادلات الاضمحلال الإشعاعي/صفحات-الدرس.pdf",
-   "pages": 3,
-   "size_mb": 0.34,
+   "pages": 5,
+   "size_mb": 0.49,
    "book_pages": [
     103
    ],
    "activity_printed_pages": [
     72,
     73
+   ],
+   "guide_pages": [
+    104,
+    105
    ]
   },
   {
@@ -526,8 +624,8 @@
    "unit": "الاضمحلال الإشعاعي وعمر النصف",
    "sessions": null,
    "file": "١٠-٣ عمر النصف للمادة المشعّة/صفحات-الدرس.pdf",
-   "pages": 10,
-   "size_mb": 0.73,
+   "pages": 11,
+   "size_mb": 0.87,
    "book_pages": [
     103,
     104,
@@ -541,6 +639,9 @@
     77,
     78,
     79
+   ],
+   "guide_pages": [
+    105
    ]
   },
   {
@@ -549,8 +650,8 @@
    "unit": "احتياطات السلامة",
    "sessions": null,
    "file": "١١-١ التعامل الآمن/صفحات-الدرس.pdf",
-   "pages": 4,
-   "size_mb": 0.39,
+   "pages": 5,
+   "size_mb": 0.46,
    "book_pages": [
     109,
     110,
@@ -558,6 +659,9 @@
    ],
    "activity_printed_pages": [
     80
+   ],
+   "guide_pages": [
+    115
    ]
   }
  ]

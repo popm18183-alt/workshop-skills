@@ -32,7 +32,18 @@
    "folder": "lessons/bio-10-1",
    "lessons": 13,
    "activity": true,
-   "guide": false
+   "guide": true
+  },
+  {
+   "key": "chem-10-1",
+   "subject": "الكيمياء",
+   "grade": 10,
+   "semester": 1,
+   "title": "الكيمياء، الصف العاشر، الفصل الدراسي الأول (منهج سلطنة عُمان، سلسلة كامبريدج)",
+   "folder": "lessons/chem-10-1",
+   "lessons": 16,
+   "activity": true,
+   "guide": true
   },
   {
    "key": "chem-10-2",
@@ -54,7 +65,7 @@
    "folder": "lessons/english-10-1",
    "lessons": 20,
    "activity": true,
-   "guide": false
+   "guide": true
   },
   {
    "key": "it-10-1",
@@ -87,7 +98,18 @@
    "folder": "lessons/math-10-1",
    "lessons": 19,
    "activity": true,
-   "guide": false
+   "guide": true
+  },
+  {
+   "key": "math-10-2",
+   "subject": "math",
+   "grade": 10,
+   "semester": 2,
+   "title": "الرياضيات، الصف العاشر، الفصل الدراسي الثاني (منهج سلطنة عُمان، سلسلة كامبريدج)",
+   "folder": "lessons/math-10-2",
+   "lessons": 27,
+   "activity": true,
+   "guide": true
   },
   {
    "key": "phys-10-1",
@@ -98,7 +120,7 @@
    "folder": "lessons/phys-10-1",
    "lessons": 29,
    "activity": true,
-   "guide": false
+   "guide": true
   },
   {
    "key": "social-10-1",
@@ -109,7 +131,18 @@
    "folder": "lessons/social-10-1",
    "lessons": 10,
    "activity": false,
-   "guide": false
+   "guide": true
+  },
+  {
+   "key": "social-10-2",
+   "subject": "الدراسات الاجتماعية",
+   "grade": 10,
+   "semester": 2,
+   "title": "الدراسات الاجتماعية، الصف العاشر، الفصل الدراسي الثاني",
+   "folder": "lessons/social-10-2",
+   "lessons": 11,
+   "activity": false,
+   "guide": true
   },
   {
    "key": "bio-11-1",

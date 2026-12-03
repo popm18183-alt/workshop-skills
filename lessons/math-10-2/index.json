@@ -1,0 +1,1186 @@
+{
+ "subject": "math",
+ "grade": 10,
+ "semester": 2,
+ "title": "الرياضيات، الصف العاشر، الفصل الدراسي الثاني (منهج سلطنة عُمان، سلسلة كامبريدج)",
+ "edition": "الطبعة التجريبية (كتاب الطالب وكتاب النشاط من بوابة الوزارة، ودليل المعلّم من أفدني)",
+ "page_numbers": "أرقام مطبوعة",
+ "lessons": [
+  {
+   "code": "٩-١",
+   "title": "الإكمال إلى مربّع",
+   "unit": "المزيد من المعادلات",
+   "sessions": null,
+   "file": "٩-١ الإكمال إلى مربّع/صفحات-الدرس.pdf",
+   "pages": 23,
+   "size_mb": 1.68,
+   "book_pages": [
+    16,
+    17,
+    18
+   ],
+   "activity_printed_pages": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "guide_pages": [
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "book_answers_guide_pages": [
+    27,
+    28,
+    29,
+    30,
+    31
+   ],
+   "activity_answers_guide_pages": [
+    32,
+    33,
+    34
+   ]
+  },
+  {
+   "code": "٩-٢",
+   "title": "الصيغة التربيعية",
+   "unit": "المزيد من المعادلات",
+   "sessions": null,
+   "file": "٩-٢ الصيغة التربيعية/صفحات-الدرس.pdf",
+   "pages": 26,
+   "size_mb": 1.83,
+   "book_pages": [
+    18,
+    19,
+    20,
+    21,
+    22
+   ],
+   "activity_printed_pages": [
+    18,
+    19,
+    20,
+    21,
+    22
+   ],
+   "guide_pages": [
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "book_answers_guide_pages": [
+    27,
+    28,
+    29,
+    30,
+    31
+   ],
+   "activity_answers_guide_pages": [
+    32,
+    33,
+    34
+   ]
+  },
+  {
+   "code": "٩-٣",
+   "title": "حل المعادلات الآنية",
+   "unit": "المزيد من المعادلات",
+   "sessions": null,
+   "file": "٩-٣ حل المعادلات الآنية/صفحات-الدرس.pdf",
+   "pages": 24,
+   "size_mb": 1.66,
+   "book_pages": [
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "activity_printed_pages": [
+    22,
+    23,
+    24
+   ],
+   "guide_pages": [
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "book_answers_guide_pages": [
+    27,
+    28,
+    29,
+    30,
+    31
+   ],
+   "activity_answers_guide_pages": [
+    32,
+    33,
+    34
+   ]
+  },
+  {
+   "code": "٩-٤",
+   "title": "رسم الدوال التربيعية",
+   "unit": "المزيد من المعادلات",
+   "sessions": null,
+   "file": "٩-٤ رسم الدوال التربيعية/صفحات-الدرس.pdf",
+   "pages": 26,
+   "size_mb": 1.75,
+   "book_pages": [
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+   ],
+   "activity_printed_pages": [
+    24,
+    25,
+    26,
+    27
+   ],
+   "guide_pages": [
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "book_answers_guide_pages": [
+    27,
+    28,
+    29,
+    30,
+    31
+   ],
+   "activity_answers_guide_pages": [
+    32,
+    33,
+    34
+   ]
+  },
+  {
+   "code": "٩-٥",
+   "title": "التمثيلات البيانية لدوال أخرى",
+   "unit": "المزيد من المعادلات",
+   "sessions": null,
+   "file": "٩-٥ التمثيلات البيانية لدوال أخرى/صفحات-الدرس.pdf",
+   "pages": 26,
+   "size_mb": 1.66,
+   "book_pages": [
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38
+   ],
+   "activity_printed_pages": [
+    27,
+    28
+   ],
+   "guide_pages": [
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "book_answers_guide_pages": [
+    27,
+    28,
+    29,
+    30,
+    31
+   ],
+   "activity_answers_guide_pages": [
+    32,
+    33,
+    34
+   ]
+  },
+  {
+   "code": "١٠-١",
+   "title": "مقدّمة في الاحتمال",
+   "unit": "الاحتمال البسيط",
+   "sessions": null,
+   "file": "١٠-١ مقدّمة في الاحتمال/صفحات-الدرس.pdf",
+   "pages": 34,
+   "size_mb": 3.78,
+   "book_pages": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47
+   ],
+   "activity_printed_pages": [
+    30,
+    31,
+    32,
+    33,
+    34,
+    35
+   ],
+   "guide_pages": [
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56
+   ],
+   "book_answers_guide_pages": [
+    57,
+    58
+   ],
+   "activity_answers_guide_pages": [
+    59,
+    60
+   ]
+  },
+  {
+   "code": "١٠-٢",
+   "title": "مخطّطات الفضاء الاحتمالي",
+   "unit": "الاحتمال البسيط",
+   "sessions": null,
+   "file": "١٠-٢ مخطّطات الفضاء الاحتمالي/صفحات-الدرس.pdf",
+   "pages": 30,
+   "size_mb": 1.8,
+   "book_pages": [
+    47,
+    48,
+    49,
+    50,
+    51
+   ],
+   "activity_printed_pages": [
+    35,
+    36,
+    37
+   ],
+   "guide_pages": [
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56
+   ],
+   "book_answers_guide_pages": [
+    57,
+    58
+   ],
+   "activity_answers_guide_pages": [
+    59,
+    60
+   ]
+  },
+  {
+   "code": "١٠-٣",
+   "title": "تجميع الأحداث المستقلّة والأحداث المتنافية",
+   "unit": "الاحتمال البسيط",
+   "sessions": null,
+   "file": "١٠-٣ تجميع الأحداث المستقلّة والأحداث المتنافية/صفحات-الدرس.pdf",
+   "pages": 27,
+   "size_mb": 1.51,
+   "book_pages": [
+    51,
+    52,
+    53
+   ],
+   "activity_printed_pages": [
+    37,
+    38
+   ],
+   "guide_pages": [
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56
+   ],
+   "book_answers_guide_pages": [
+    57,
+    58
+   ],
+   "activity_answers_guide_pages": [
+    59,
+    60
+   ]
+  },
+  {
+   "code": "١١-١",
+   "title": "نظرية فيثاغورث",
+   "unit": "المثلّث القائم الزاوية",
+   "sessions": null,
+   "file": "١١-١ نظرية فيثاغورث/صفحات-الدرس.pdf",
+   "pages": 23,
+   "size_mb": 1.56,
+   "book_pages": [
+    58,
+    59,
+    60,
+    61
+   ],
+   "activity_printed_pages": [
+    41,
+    42,
+    43
+   ],
+   "guide_pages": [
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74
+   ],
+   "book_answers_guide_pages": [
+    75,
+    76,
+    77,
+    78
+   ],
+   "activity_answers_guide_pages": [
+    79,
+    80
+   ]
+  },
+  {
+   "code": "١١-٢",
+   "title": "تطبيقات على نظرية فيثاغورث",
+   "unit": "المثلّث القائم الزاوية",
+   "sessions": null,
+   "file": "١١-٢ تطبيقات على نظرية فيثاغورث/صفحات-الدرس.pdf",
+   "pages": 24,
+   "size_mb": 1.64,
+   "book_pages": [
+    61,
+    62,
+    63
+   ],
+   "activity_printed_pages": [
+    43,
+    44,
+    45,
+    46,
+    47
+   ],
+   "guide_pages": [
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74
+   ],
+   "book_answers_guide_pages": [
+    75,
+    76,
+    77,
+    78
+   ],
+   "activity_answers_guide_pages": [
+    79,
+    80
+   ]
+  },
+  {
+   "code": "١١-٣",
+   "title": "النسب المثلّثية",
+   "unit": "المثلّث القائم الزاوية",
+   "sessions": null,
+   "file": "١١-٣ النسب المثلّثية/صفحات-الدرس.pdf",
+   "pages": 43,
+   "size_mb": 3.11,
+   "book_pages": [
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82
+   ],
+   "activity_printed_pages": [
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53
+   ],
+   "guide_pages": [
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74
+   ],
+   "book_answers_guide_pages": [
+    75,
+    76,
+    77,
+    78
+   ],
+   "activity_answers_guide_pages": [
+    79,
+    80
+   ]
+  },
+  {
+   "code": "١١-٤",
+   "title": "حل مسائل باستخدام حساب المثلّثات",
+   "unit": "المثلّث القائم الزاوية",
+   "sessions": null,
+   "file": "١١-٤ حل مسائل باستخدام حساب المثلّثات/صفحات-الدرس.pdf",
+   "pages": 26,
+   "size_mb": 2.51,
+   "book_pages": [
+    82,
+    83,
+    84,
+    85,
+    86,
+    87
+   ],
+   "activity_printed_pages": [
+    53,
+    54,
+    55,
+    56
+   ],
+   "guide_pages": [
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74
+   ],
+   "book_answers_guide_pages": [
+    75,
+    76,
+    77,
+    78
+   ],
+   "activity_answers_guide_pages": [
+    79,
+    80
+   ]
+  },
+  {
+   "code": "١١-٥",
+   "title": "زاوية الاتّجاه من الشمال",
+   "unit": "المثلّث القائم الزاوية",
+   "sessions": null,
+   "file": "١١-٥ زاوية الاتّجاه من الشمال/صفحات-الدرس.pdf",
+   "pages": 24,
+   "size_mb": 3.78,
+   "book_pages": [
+    87,
+    88,
+    89,
+    90,
+    91
+   ],
+   "activity_printed_pages": [
+    56,
+    57,
+    58
+   ],
+   "guide_pages": [
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74
+   ],
+   "book_answers_guide_pages": [
+    75,
+    76,
+    77,
+    78
+   ],
+   "activity_answers_guide_pages": [
+    79,
+    80
+   ]
+  },
+  {
+   "code": "١١-٦",
+   "title": "زاوية الارتفاع وزاوية الانخفاض",
+   "unit": "المثلّث القائم الزاوية",
+   "sessions": null,
+   "file": "١١-٦ زاوية الارتفاع وزاوية الانخفاض/صفحات-الدرس.pdf",
+   "pages": 19,
+   "size_mb": 2.06,
+   "book_pages": [
+    91,
+    92
+   ],
+   "activity_printed_pages": [
+    58
+   ],
+   "guide_pages": [
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74
+   ],
+   "book_answers_guide_pages": [
+    75,
+    76,
+    77,
+    78
+   ],
+   "activity_answers_guide_pages": [
+    79,
+    80
+   ]
+  },
+  {
+   "code": "١٢-١",
+   "title": "استخدام مخطّط الشجرة لتمثيل النواتج الممكنة للحدث",
+   "unit": "الاحتمالات ومخطّط الشجرة ومخطّط فِن",
+   "sessions": null,
+   "file": "١٢-١ استخدام مخطّط الشجرة لتمثيل النواتج الممكنة للحدث/صفحات-الدرس.pdf",
+   "pages": 19,
+   "size_mb": 1.36,
+   "book_pages": [
+    98,
+    99,
+    100
+   ],
+   "activity_printed_pages": [
+    62,
+    63,
+    64
+   ],
+   "guide_pages": [
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94
+   ],
+   "book_answers_guide_pages": [
+    95,
+    96,
+    97
+   ],
+   "activity_answers_guide_pages": [
+    98,
+    99
+   ]
+  },
+  {
+   "code": "١٢-٢",
+   "title": "حساب الاحتمال في مخطّط الشجرة",
+   "unit": "الاحتمالات ومخطّط الشجرة ومخطّط فِن",
+   "sessions": null,
+   "file": "١٢-٢ حساب الاحتمال في مخطّط الشجرة/صفحات-الدرس.pdf",
+   "pages": 21,
+   "size_mb": 1.59,
+   "book_pages": [
+    100,
+    101,
+    102,
+    103,
+    104
+   ],
+   "activity_printed_pages": [
+    64,
+    65,
+    66
+   ],
+   "guide_pages": [
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94
+   ],
+   "book_answers_guide_pages": [
+    95,
+    96,
+    97
+   ],
+   "activity_answers_guide_pages": [
+    98,
+    99
+   ]
+  },
+  {
+   "code": "١٢-٣",
+   "title": "حساب الاحتمال من مخطّط فِن",
+   "unit": "الاحتمالات ومخطّط الشجرة ومخطّط فِن",
+   "sessions": null,
+   "file": "١٢-٣ حساب الاحتمال من مخطّط فِن/صفحات-الدرس.pdf",
+   "pages": 23,
+   "size_mb": 1.86,
+   "book_pages": [
+    104,
+    105,
+    106,
+    107,
+    108,
+    109
+   ],
+   "activity_printed_pages": [
+    66,
+    67,
+    68,
+    69
+   ],
+   "guide_pages": [
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94
+   ],
+   "book_answers_guide_pages": [
+    95,
+    96,
+    97
+   ],
+   "activity_answers_guide_pages": [
+    98,
+    99
+   ]
+  },
+  {
+   "code": "١٢-٤",
+   "title": "الاحتمال الشرطي",
+   "unit": "الاحتمالات ومخطّط الشجرة ومخطّط فِن",
+   "sessions": null,
+   "file": "١٢-٤ الاحتمال الشرطي/صفحات-الدرس.pdf",
+   "pages": 23,
+   "size_mb": 1.93,
+   "book_pages": [
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115
+   ],
+   "activity_printed_pages": [
+    69,
+    70,
+    71
+   ],
+   "guide_pages": [
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94
+   ],
+   "book_answers_guide_pages": [
+    95,
+    96,
+    97
+   ],
+   "activity_answers_guide_pages": [
+    98,
+    99
+   ]
+  },
+  {
+   "code": "١٣-١",
+   "title": "الجيب وجيب التمام والظل لزوايا قياسها أكبر من ٩٠°",
+   "unit": "النسب المثلّثية لزوايا قياسها أكبر من ٩٠°",
+   "sessions": null,
+   "file": "١٣-١ الجيب وجيب التمام والظل لزوايا قياسها أكبر من ٩٠°/صفحات-الدرس.pdf",
+   "pages": 26,
+   "size_mb": 1.52,
+   "book_pages": [
+    120,
+    121,
+    122,
+    123,
+    124,
+    125
+   ],
+   "activity_printed_pages": [
+    75,
+    76,
+    77,
+    78
+   ],
+   "guide_pages": [
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116
+   ],
+   "book_answers_guide_pages": [
+    117,
+    118
+   ],
+   "activity_answers_guide_pages": [
+    119,
+    120
+   ]
+  },
+  {
+   "code": "١٣-٢",
+   "title": "قانون الجيب",
+   "unit": "النسب المثلّثية لزوايا قياسها أكبر من ٩٠°",
+   "sessions": null,
+   "file": "١٣-٢ قانون الجيب/صفحات-الدرس.pdf",
+   "pages": 27,
+   "size_mb": 1.78,
+   "book_pages": [
+    125,
+    126,
+    127,
+    128,
+    129,
+    130
+   ],
+   "activity_printed_pages": [
+    78,
+    79,
+    80,
+    81,
+    82
+   ],
+   "guide_pages": [
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116
+   ],
+   "book_answers_guide_pages": [
+    117,
+    118
+   ],
+   "activity_answers_guide_pages": [
+    119,
+    120
+   ]
+  },
+  {
+   "code": "١٣-٣",
+   "title": "قانون جيب التمام",
+   "unit": "النسب المثلّثية لزوايا قياسها أكبر من ٩٠°",
+   "sessions": null,
+   "file": "١٣-٣ قانون جيب التمام/صفحات-الدرس.pdf",
+   "pages": 26,
+   "size_mb": 1.71,
+   "book_pages": [
+    130,
+    131,
+    132,
+    133,
+    134,
+    135
+   ],
+   "activity_printed_pages": [
+    82,
+    83,
+    84,
+    85
+   ],
+   "guide_pages": [
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116
+   ],
+   "book_answers_guide_pages": [
+    117,
+    118
+   ],
+   "activity_answers_guide_pages": [
+    119,
+    120
+   ]
+  },
+  {
+   "code": "١٣-٤",
+   "title": "مساحة المثلّث",
+   "unit": "النسب المثلّثية لزوايا قياسها أكبر من ٩٠°",
+   "sessions": null,
+   "file": "١٣-٤ مساحة المثلّث/صفحات-الدرس.pdf",
+   "pages": 24,
+   "size_mb": 1.52,
+   "book_pages": [
+    135,
+    136,
+    137,
+    138,
+    139
+   ],
+   "activity_printed_pages": [
+    85,
+    86,
+    87
+   ],
+   "guide_pages": [
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116
+   ],
+   "book_answers_guide_pages": [
+    117,
+    118
+   ],
+   "activity_answers_guide_pages": [
+    119,
+    120
+   ]
+  },
+  {
+   "code": "١٣-٥",
+   "title": "النسب المثلّثية في المجسّمات",
+   "unit": "النسب المثلّثية لزوايا قياسها أكبر من ٩٠°",
+   "sessions": null,
+   "file": "١٣-٥ النسب المثلّثية في المجسّمات/صفحات-الدرس.pdf",
+   "pages": 23,
+   "size_mb": 1.38,
+   "book_pages": [
+    139,
+    140,
+    141,
+    142
+   ],
+   "activity_printed_pages": [
+    87,
+    88,
+    89
+   ],
+   "guide_pages": [
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116
+   ],
+   "book_answers_guide_pages": [
+    117,
+    118
+   ],
+   "activity_answers_guide_pages": [
+    119,
+    120
+   ]
+  },
+  {
+   "code": "١٤-١",
+   "title": "المتّجهات",
+   "unit": "هندسة المتّجهات",
+   "sessions": null,
+   "file": "١٤-١ المتّجهات/صفحات-الدرس.pdf",
+   "pages": 19,
+   "size_mb": 1.68,
+   "book_pages": [
+    147,
+    148,
+    149,
+    150
+   ],
+   "activity_printed_pages": [
+    93,
+    94,
+    95
+   ],
+   "guide_pages": [
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132
+   ],
+   "book_answers_guide_pages": [
+    133,
+    134
+   ],
+   "activity_answers_guide_pages": [
+    135,
+    136
+   ]
+  },
+  {
+   "code": "١٤-٢",
+   "title": "المتّجهات المتوازية",
+   "unit": "هندسة المتّجهات",
+   "sessions": null,
+   "file": "١٤-٢ المتّجهات المتوازية/صفحات-الدرس.pdf",
+   "pages": 17,
+   "size_mb": 1.78,
+   "book_pages": [
+    150,
+    151,
+    152
+   ],
+   "activity_printed_pages": [
+    95,
+    96
+   ],
+   "guide_pages": [
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132
+   ],
+   "book_answers_guide_pages": [
+    133,
+    134
+   ],
+   "activity_answers_guide_pages": [
+    135,
+    136
+   ]
+  },
+  {
+   "code": "١٤-٣",
+   "title": "حساب المتّجهات",
+   "unit": "هندسة المتّجهات",
+   "sessions": null,
+   "file": "١٤-٣ حساب المتّجهات/صفحات-الدرس.pdf",
+   "pages": 20,
+   "size_mb": 1.74,
+   "book_pages": [
+    152,
+    153,
+    154,
+    155,
+    156
+   ],
+   "activity_printed_pages": [
+    96,
+    97,
+    98
+   ],
+   "guide_pages": [
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132
+   ],
+   "book_answers_guide_pages": [
+    133,
+    134
+   ],
+   "activity_answers_guide_pages": [
+    135,
+    136
+   ]
+  },
+  {
+   "code": "١٤-٤",
+   "title": "حسابات أكثر تعقيداً في المتّجهات",
+   "unit": "هندسة المتّجهات",
+   "sessions": null,
+   "file": "١٤-٤ حسابات أكثر تعقيداً في المتّجهات/صفحات-الدرس.pdf",
+   "pages": 20,
+   "size_mb": 1.69,
+   "book_pages": [
+    156,
+    157,
+    158,
+    159
+   ],
+   "activity_printed_pages": [
+    98,
+    99,
+    100,
+    101
+   ],
+   "guide_pages": [
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132
+   ],
+   "book_answers_guide_pages": [
+    133,
+    134
+   ],
+   "activity_answers_guide_pages": [
+    135,
+    136
+   ]
+  }
+ ]
+}
