@@ -35,15 +35,15 @@
    "guide": false
   },
   {
-   "key": "chem-10-1",
+   "key": "chem-10-2",
    "subject": "الكيمياء",
    "grade": 10,
-   "semester": 1,
-   "title": "الكيمياء، الصف العاشر، الفصل الدراسي الأول (منهج سلطنة عُمان، سلسلة كامبريدج)",
-   "folder": "lessons/chem-10-1",
-   "lessons": 16,
+   "semester": 2,
+   "title": "الكيمياء، الصف العاشر، الفصل الدراسي الثاني (منهج سلطنة عُمان، سلسلة كامبريدج)",
+   "folder": "lessons/chem-10-2",
+   "lessons": 10,
    "activity": true,
-   "guide": false
+   "guide": true
   },
   {
    "key": "english-10-1",
@@ -123,6 +123,17 @@
    "guide": true
   },
   {
+   "key": "bio-11-2",
+   "subject": "الأحياء",
+   "grade": 11,
+   "semester": 2,
+   "title": "الأحياء، الصف الحادي عشر، الفصل الدراسي الثاني (منهج سلطنة عُمان، سلسلة كامبريدج)",
+   "folder": "lessons/bio-11-2",
+   "lessons": 14,
+   "activity": true,
+   "guide": true
+  },
+  {
    "key": "chem-11-1",
    "subject": "الكيمياء",
    "grade": 11,
@@ -130,6 +141,17 @@
    "title": "الكيمياء، الصف الحادي عشر، الفصل الدراسي الأول (منهج سلطنة عُمان، سلسلة كامبريدج)",
    "folder": "lessons/chem-11-1",
    "lessons": 25,
+   "activity": true,
+   "guide": true
+  },
+  {
+   "key": "chem-11-2",
+   "subject": "الكيمياء",
+   "grade": 11,
+   "semester": 2,
+   "title": "الكيمياء، الصف الحادي عشر، الفصل الدراسي الثاني (منهج سلطنة عُمان، سلسلة كامبريدج)",
+   "folder": "lessons/chem-11-2",
+   "lessons": 18,
    "activity": true,
    "guide": true
   },
@@ -222,6 +244,17 @@
    "guide": true
   },
   {
+   "key": "phys-11-2",
+   "subject": "الفيزياء",
+   "grade": 11,
+   "semester": 2,
+   "title": "الفيزياء، الصف الحادي عشر، الفصل الدراسي الثاني (منهج سلطنة عُمان، سلسلة كامبريدج)",
+   "folder": "lessons/phys-11-2",
+   "lessons": 34,
+   "activity": true,
+   "guide": true
+  },
+  {
    "key": "sci-env-11-1",
    "subject": "العلوم البيئية",
    "grade": 11,
@@ -255,6 +288,17 @@
    "guide": true
   },
   {
+   "key": "bio-12-2",
+   "subject": "الأحياء",
+   "grade": 12,
+   "semester": 2,
+   "title": "الأحياء، الصف الثاني عشر، الفصل الدراسي الثاني (منهج سلطنة عُمان، سلسلة كامبريدج)",
+   "folder": "lessons/bio-12-2",
+   "lessons": 18,
+   "activity": true,
+   "guide": true
+  },
+  {
    "key": "chem-12-1",
    "subject": "الكيمياء",
    "grade": 12,
@@ -262,6 +306,17 @@
    "title": "الكيمياء، الصف الثاني عشر، الفصل الدراسي الأول (منهج سلطنة عُمان، سلسلة كامبريدج)",
    "folder": "lessons/chem-12-1",
    "lessons": 23,
+   "activity": true,
+   "guide": true
+  },
+  {
+   "key": "chem-12-2",
+   "subject": "الكيمياء",
+   "grade": 12,
+   "semester": 2,
+   "title": "الكيمياء، الصف الثاني عشر، الفصل الدراسي الثاني (منهج سلطنة عُمان، سلسلة كامبريدج)",
+   "folder": "lessons/chem-12-2",
+   "lessons": 16,
    "activity": true,
    "guide": true
   },
@@ -350,6 +405,17 @@
    "title": "الفيزياء، الصف الثاني عشر، الفصل الدراسي الأول (منهج سلطنة عُمان، سلسلة كامبريدج)",
    "folder": "lessons/phys-12-1",
    "lessons": 28,
+   "activity": true,
+   "guide": true
+  },
+  {
+   "key": "phys-12-2",
+   "subject": "الفيزياء",
+   "grade": 12,
+   "semester": 2,
+   "title": "الفيزياء، الصف الثاني عشر، الفصل الدراسي الثاني (منهج سلطنة عُمان، سلسلة كامبريدج)",
+   "folder": "lessons/phys-12-2",
+   "lessons": 24,
    "activity": true,
    "guide": true
   },
