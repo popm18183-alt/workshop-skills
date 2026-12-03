@@ -299,6 +299,17 @@
    "guide": false
   },
   {
+   "key": "it-11-2",
+   "subject": "تقنية المعلومات",
+   "grade": 11,
+   "semester": 2,
+   "title": "تقنية المعلومات، الصف الحادي عشر، الفصل الدراسي الثاني",
+   "folder": "lessons/it-11-2",
+   "lessons": 17,
+   "activity": false,
+   "guide": true
+  },
+  {
    "key": "math-adv-11-1",
    "subject": "الرياضيات المتقدمة",
    "grade": 11,
