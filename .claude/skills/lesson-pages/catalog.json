@@ -52,6 +52,19 @@
    "tested": "٢٠٢٦-١١-٢٧: ٢٩ درساً بكتاب الطالب وكتاب النشاط ودليل المعلم (ملاحظات المعلّم لكل درس)؛ تحقّق التقطيع بالنظر بلا تنبيهات."
   },
   {
+   "key": "math-adv-11-2",
+   "subject": "الرياضيات المتقدمة",
+   "grade": 11,
+   "semester": 2,
+   "source": "بوابة وزارة التربية والتعليم + أفدني",
+   "student": "https://home.moe.gov.om/files/manaheg/ict-g11-cls11-mathadvancestd-p2.pdf",
+   "activity": "https://home.moe.gov.om/files/manaheg/ict-g11-cls11-mathadvancewb-p2.pdf",
+   "guide": "https://om.afedne.com/library/file/2351",
+   "index": "indexes/math-adv-11-2.json",
+   "lessons": "lessons/math-adv-11-2",
+   "tested": "٢٠٢٦-١٢-٠٣: نُزِّلت الكتب الثلاثة وقُطِّعت الدروس الـ٢٠ وتحقّق التقطيع بالنظر"
+  },
+  {
    "key": "math-applied-12-1",
    "subject": "الرياضيات الأساسية (التطبيقية)",
    "grade": 12,
@@ -63,6 +76,19 @@
    "index": "indexes/math-applied-12-1.json",
    "lessons": "lessons/math-applied-12-1",
    "tested": "٢٠٢٦-١١-٢٧: ١٣ درساً بكتاب الطالب وكتاب النشاط ودليل المعلم؛ تحقّق التقطيع بالنظر بلا تنبيهات. الغلاف: «الرياضيات الأساسية»."
+  },
+  {
+   "key": "math-applied-12-2",
+   "subject": "الرياضيات الأساسية (التطبيقية)",
+   "grade": 12,
+   "semester": 2,
+   "source": "بوابة وزارة التربية والتعليم + أفدني",
+   "student": "https://home.moe.gov.om/files/manaheg/ict-g12-cls12-mathbasicstd-p2.pdf",
+   "activity": "https://home.moe.gov.om/files/manaheg/ict-g12-cls12-mathbasicwb-p2.pdf",
+   "guide": "https://om.afedne.com/library/file/4483",
+   "index": "indexes/math-applied-12-2.json",
+   "lessons": "lessons/math-applied-12-2",
+   "tested": "٢٠٢٦-١٢-٠٣: نُزِّلت الكتب الثلاثة وقُطِّعت الدروس الـ١٢ وتحقّق التقطيع بالنظر"
   },
   {
    "key": "math-basic-11-1",
@@ -78,6 +104,19 @@
    "tested": "٢٠٢٦-١١-٢٧: ٢٠ درساً بكتاب الطالب وكتاب النشاط ودليل المعلم؛ تحقّق التقطيع بالنظر بلا تنبيهات."
   },
   {
+   "key": "math-basic-11-2",
+   "subject": "الرياضيات الأساسية",
+   "grade": 11,
+   "semester": 2,
+   "source": "بوابة وزارة التربية والتعليم + أفدني",
+   "student": "https://home.moe.gov.om/files/manaheg/ict-g11-cls11-mathbasicstd-p2.pdf",
+   "activity": "https://home.moe.gov.om/files/manaheg/ict-g11-cls11-mathbasicwb-p2.pdf",
+   "guide": "https://om.afedne.com/library/file/2367",
+   "index": "indexes/math-basic-11-2.json",
+   "lessons": "lessons/math-basic-11-2",
+   "tested": "٢٠٢٦-١٢-٠٣: نُزِّلت الكتب الثلاثة وقُطِّعت الدروس الـ١٥ وتحقّق التقطيع بالنظر"
+  },
+  {
    "key": "math-pure-12-1",
    "subject": "الرياضيات المتقدمة (البحتة)",
    "grade": 12,
@@ -89,6 +128,19 @@
    "index": "indexes/math-pure-12-1.json",
    "lessons": "lessons/math-pure-12-1",
    "tested": "٢٠٢٦-١١-٢٧: ٢١ درساً بكتاب الطالب وكتاب النشاط ودليل المعلم؛ تحقّق التقطيع بالنظر بلا تنبيهات. الغلاف: «الرياضيات المتقدمة»."
+  },
+  {
+   "key": "math-pure-12-2",
+   "subject": "الرياضيات المتقدمة (البحتة)",
+   "grade": 12,
+   "semester": 2,
+   "source": "بوابة وزارة التربية والتعليم + أفدني",
+   "student": "https://home.moe.gov.om/files/manaheg/ict-g12-cls12-mathadvancecb-p2.pdf",
+   "activity": "https://om.afedne.com/library/file/4468 (الملف الثاني في الصفحة؛ الأول نسخة من كتاب الطالب)",
+   "guide": "https://om.afedne.com/library/file/4482",
+   "index": "indexes/math-pure-12-2.json",
+   "lessons": "lessons/math-pure-12-2",
+   "tested": "٢٠٢٦-١٢-٠٣: نُزِّلت الكتب الثلاثة وقُطِّعت الدروس الـ٢١ وتحقّق التقطيع بالنظر"
   },
   {
    "key": "phys-11-1",
