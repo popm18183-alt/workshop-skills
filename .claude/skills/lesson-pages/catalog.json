@@ -598,6 +598,19 @@
    "tested": "٢٠٢٦-١١-٢٧: ١٣ درساً ومشروعاً بكتاب الطالب (من أفدني لأن ملف البوابة فارغ) ودليل المعلم (نسخة Draft)؛ تحقّق التقطيع بالنظر بلا تنبيهات."
   },
   {
+   "key": "it-12-2",
+   "subject": "تقنية المعلومات",
+   "grade": 12,
+   "semester": 2,
+   "source": "بوابة وزارة التربية والتعليم + أفدني",
+   "student": "https://home.moe.gov.om/files/manaheg/ict-g12-cls12-it-p2.pdf",
+   "activity": null,
+   "guide": "https://om.afedne.com/library/file/6472",
+   "index": "indexes/it-12-2.json",
+   "lessons": "lessons/it-12-2",
+   "tested": "مختبر: الفرق ٢ مؤكد من التذييل وصور الدروس ١-١ و٢-٥ و٣-٤"
+  },
+  {
    "key": "social-10-1",
    "subject": "الدراسات الاجتماعية",
    "grade": 10,
