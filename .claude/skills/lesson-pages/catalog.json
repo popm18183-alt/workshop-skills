@@ -650,6 +650,19 @@
    "tested": "٢٠٢٦-١١-٢٧: ٧ دروس (الفصل الأول من كتاب السنة) بكتاب الطالب ودليل المعلم؛ تحقّق التقطيع بالنظر بلا تنبيهات."
   },
   {
+   "key": "watani-11-2",
+   "subject": "هذا وطني (الدراسات الاجتماعية)",
+   "grade": 11,
+   "semester": 2,
+   "source": "بوابة وزارة التربية والتعليم + أفدني",
+   "student": "https://home.moe.gov.om/files/manaheg/ict-g11-cls11-watani.pdf",
+   "activity": null,
+   "guide": "https://om.afedne.com/library/file/2060",
+   "index": "indexes/watani-11-2.json",
+   "lessons": "lessons/watani-11-2",
+   "tested": "مختبر: صور أول صفحة من كل درس في الكتاب والدليل"
+  },
+  {
    "key": "geo-econ-11",
    "subject": "الجغرافيا الاقتصادية",
    "grade": 11,
