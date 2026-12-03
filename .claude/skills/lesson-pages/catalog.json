@@ -325,6 +325,19 @@
    "tested": "٢٠٢٦-١٢-٠٣: أُضيف دليل المعلّم (أفدني) وأُعيد تقطيع الدروس الـ٢٩؛ تحقّق التقطيع بالنظر"
   },
   {
+   "key": "phys-10-2",
+   "subject": "الفيزياء",
+   "grade": 10,
+   "semester": 2,
+   "source": "بوابة وزارة التربية والتعليم + أفدني",
+   "student": "https://home.moe.gov.om/files/manaheg/ict-g10-cls10-physics-talib-p2.pdf",
+   "activity": "https://home.moe.gov.om/files/manaheg/ict-g10-cls10-physics-nshat-p2.pdf",
+   "guide": "https://om.afedne.com/library/file/329",
+   "index": "indexes/phys-10-2.json",
+   "lessons": "lessons/phys-10-2",
+   "tested": "٢٠٢٦-١٢-٠٣: ١٧ درساً، صفحات الكتب الثلاثة تحقّقت بالنظر؛ تمارين كتاب النشاط وُزّعت بحسب موضوعها."
+  },
+  {
    "key": "chem-10-1",
    "subject": "الكيمياء",
    "grade": 10,

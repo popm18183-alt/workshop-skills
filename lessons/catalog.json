@@ -145,6 +145,17 @@
    "guide": true
   },
   {
+   "key": "phys-10-2",
+   "subject": "الفيزياء",
+   "grade": 10,
+   "semester": 2,
+   "title": "الفيزياء، الصف العاشر، الفصل الدراسي الثاني",
+   "folder": "lessons/phys-10-2",
+   "lessons": 17,
+   "activity": true,
+   "guide": true
+  },
+  {
    "key": "social-10-1",
    "subject": "الدراسات الاجتماعية",
    "grade": 10,
