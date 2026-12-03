@@ -464,6 +464,17 @@
    "guide": false
   },
   {
+   "key": "english-12-2",
+   "subject": "اللغة الإنجليزية",
+   "grade": 12,
+   "semester": 2,
+   "title": "اللغة الإنجليزية Engage with English 12B، الصف الثاني عشر، الفصل الدراسي الثاني",
+   "folder": "lessons/english-12-2",
+   "lessons": 28,
+   "activity": true,
+   "guide": true
+  },
+  {
    "key": "geo-tech-12",
    "subject": "الجغرافيا والتقنيات الحديثة",
    "grade": 12,

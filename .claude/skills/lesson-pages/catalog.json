@@ -494,6 +494,19 @@
    "tested": "٢٠٢٦-١١-٢٧: ٢٨ درساً (٤ محاور × ٧) بـ Coursebook وWorkbook؛ دليل أفدني المتاح هو 12B (الفصل الثاني) فلم يُربط؛ تحقّق التقطيع بالنظر بلا تنبيهات."
   },
   {
+   "key": "english-12-2",
+   "subject": "اللغة الإنجليزية",
+   "grade": 12,
+   "semester": 2,
+   "source": "بوابة وزارة التربية والتعليم + أفدني",
+   "student": "https://home.moe.gov.om/files/manaheg/ict-g12-english-courseb-g12p2-classical.pdf",
+   "activity": "https://home.moe.gov.om/files/manaheg/ict-g12-english-workb-g12p2-classical.pdf",
+   "guide": "https://om.afedne.com/library/file/369",
+   "index": "indexes/english-12-2.json",
+   "lessons": "lessons/english-12-2",
+   "tested": "٢٠٢٦-١٢-٠٣: ٢٨ درساً، صفحات الكتب الثلاثة تحقّقت بالنظر؛ الدليل Teacher's Book 12B."
+  },
+  {
    "key": "insights2-11",
    "subject": "اللغة الإنجليزية (English Insights 2)",
    "grade": 11,
