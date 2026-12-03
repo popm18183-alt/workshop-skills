@@ -364,6 +364,19 @@
    "tested": "٢٠٢٦-١٢-٠٣: أُضيف دليل المعلّم (أفدني) وأُعيد تقطيع الدروس الـ١٣؛ تحقّق التقطيع بالنظر"
   },
   {
+   "key": "bio-10-2",
+   "subject": "الأحياء",
+   "grade": 10,
+   "semester": 2,
+   "source": "بوابة وزارة التربية والتعليم + أفدني",
+   "student": "https://home.moe.gov.om/files/manaheg/ict-g10-cls10-bio-talib-p2.pdf",
+   "activity": "https://home.moe.gov.om/files/manaheg/ict-g10-cls10-bio-ab-p2.pdf",
+   "guide": "https://om.afedne.com/library/file/333",
+   "index": "indexes/bio-10-2.json",
+   "lessons": "lessons/bio-10-2",
+   "tested": "٢٠٢٦-١٢-٠٣: ١١ درساً، صفحات الكتب الثلاثة تحقّقت بالنظر؛ تمارين كتاب النشاط وُزّعت بحسب موضوعها."
+  },
+  {
    "key": "sci-env-11-1",
    "subject": "العلوم البيئية",
    "grade": 11,

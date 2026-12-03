@@ -35,6 +35,17 @@
    "guide": true
   },
   {
+   "key": "bio-10-2",
+   "subject": "الأحياء",
+   "grade": 10,
+   "semester": 2,
+   "title": "الأحياء، الصف العاشر، الفصل الدراسي الثاني",
+   "folder": "lessons/bio-10-2",
+   "lessons": 11,
+   "activity": true,
+   "guide": true
+  },
+  {
    "key": "chem-10-1",
    "subject": "الكيمياء",
    "grade": 10,
