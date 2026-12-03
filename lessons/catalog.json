@@ -101,6 +101,17 @@
    "guide": true
   },
   {
+   "key": "it-10-2",
+   "subject": "تقنية المعلومات",
+   "grade": 10,
+   "semester": 2,
+   "title": "تقنية المعلومات، الصف العاشر، الفصل الدراسي الثاني",
+   "folder": "lessons/it-10-2",
+   "lessons": 4,
+   "activity": false,
+   "guide": false
+  },
+  {
    "key": "life-10",
    "subject": "المهارات الحياتية (ريادة الأعمال)",
    "grade": 10,

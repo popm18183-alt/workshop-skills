@@ -494,6 +494,19 @@
    "tested": "٢٠٢٦-١١-٢٧: ٥ دروس بكتاب الطالب (من أفدني لأن ملف البوابة فارغ) ودليل المعلم؛ تحقّق التقطيع بالنظر بلا تنبيهات."
   },
   {
+   "key": "it-10-2",
+   "subject": "تقنية المعلومات",
+   "grade": 10,
+   "semester": 2,
+   "source": "بوابة وزارة التربية والتعليم",
+   "student": "https://home.moe.gov.om/files/manaheg/ict-g10-cls10-it-p2.pdf",
+   "activity": null,
+   "guide": null,
+   "index": "indexes/it-10-2.json",
+   "lessons": "lessons/it-10-2",
+   "tested": "٢٠٢٦-١٢-٠٣: ٤ دروس، صفحات كتاب الطالب تحقّقت بالنظر؛ لا دليل معلّم للفصل الثاني."
+  },
+  {
    "key": "it-11-1",
    "subject": "تقنية المعلومات",
    "grade": 11,
