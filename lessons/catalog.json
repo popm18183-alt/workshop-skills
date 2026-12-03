@@ -244,6 +244,17 @@
    "guide": true
   },
   {
+   "key": "english-11-2",
+   "subject": "اللغة الإنجليزية",
+   "grade": 11,
+   "semester": 2,
+   "title": "اللغة الإنجليزية Engage with English 11B، الصف الحادي عشر، الفصل الدراسي الثاني",
+   "folder": "lessons/english-11-2",
+   "lessons": 28,
+   "activity": true,
+   "guide": false
+  },
+  {
    "key": "geo-econ-11",
    "subject": "الجغرافيا الاقتصادية",
    "grade": 11,

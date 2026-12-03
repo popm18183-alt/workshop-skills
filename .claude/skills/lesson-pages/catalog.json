@@ -455,6 +455,19 @@
    "tested": "٢٠٢٦-١١-٢٧: ٢٨ درساً (٤ محاور × ٧) بـ Coursebook وWorkbook وTeacher's Book (طبعة 2017، وحداتها مطابقة)؛ تحقّق التقطيع بالنظر بلا تنبيهات."
   },
   {
+   "key": "english-11-2",
+   "subject": "اللغة الإنجليزية",
+   "grade": 11,
+   "semester": 2,
+   "source": "بوابة وزارة التربية والتعليم",
+   "student": "https://home.moe.gov.om/files/manaheg/ict-g11-english-courseb-g11p2-classical.pdf",
+   "activity": "https://home.moe.gov.om/files/manaheg/ict-g11-cls11-wb-11b.pdf",
+   "guide": null,
+   "index": "indexes/english-11-2.json",
+   "lessons": "lessons/english-11-2",
+   "tested": "٢٠٢٦-١٢-٠٣: ٢٨ درساً، صفحات الكتابين تحقّقت بالنظر؛ لا دليل معلّم 11B."
+  },
+  {
    "key": "english-12-1",
    "subject": "اللغة الإنجليزية",
    "grade": 12,

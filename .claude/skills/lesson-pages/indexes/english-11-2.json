@@ -1,0 +1,410 @@
+{
+ "subject": "english",
+ "grade": 11,
+ "semester": 2,
+ "title": "اللغة الإنجليزية Engage with English 11B، الصف الحادي عشر، الفصل الدراسي الثاني",
+ "edition": "Engage with English 11B، Coursebook وWorkbook (بوابة الوزارة)",
+ "pdf_offsets": {
+  "student": 10,
+  "activity": 10
+ },
+ "note": "الكتاب مقسوم إلى أربعة محاور (Themes)، في كل محور خمس وحدات (Reading، Grammar، Vocabulary، Listening and Speaking، Writing) ثم Across Cultures وReading for Pleasure؛ كل منها درس هنا، وصفحة افتتاح المحور مع الوحدة الأولى. صفحات Workbook المقابلة بالعنوان نفسه. مستبعَد: Review and Reference (في الكتابين) والمسرد وملاحق آخر الكتاب. لم يُعثر على دليل معلّم 11B (أفدني ولا بوابة الوزارة).",
+ "page_numbers": "أرقام مطبوعة",
+ "units": {
+  "١": "The Brightest and Best",
+  "٢": "Sources of Inspiration",
+  "٣": "Connections",
+  "٤": "Beginnings and Endings"
+ },
+ "verified": "٢٠٢٦-١٢-٠٣: الفرق بين رقم PDF والمطبوع في الكتابين وبدايات الوحدات تحقّقت بالنظر؛ صور أول صفحة من دروس عيّنة.",
+ "lessons": [
+  {
+   "code": "١-١",
+   "title": "Unit 1 Olympic Fever (Reading)",
+   "unit": "The Brightest and Best",
+   "book_pages": [
+    1,
+    2,
+    3
+   ],
+   "activity_printed_pages": [
+    2,
+    3
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "١-٢",
+   "title": "Unit 2 Reach for the Sky (Grammar)",
+   "unit": "The Brightest and Best",
+   "book_pages": [
+    4,
+    5
+   ],
+   "activity_printed_pages": [
+    4,
+    5
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "١-٣",
+   "title": "Unit 3 Shining Stars (Vocabulary)",
+   "unit": "The Brightest and Best",
+   "book_pages": [
+    6,
+    7
+   ],
+   "activity_printed_pages": [
+    6,
+    7
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "١-٤",
+   "title": "Unit 4 Natural Record Breakers (Listening and Speaking)",
+   "unit": "The Brightest and Best",
+   "book_pages": [
+    8,
+    9
+   ],
+   "activity_printed_pages": [
+    8,
+    9
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "١-٥",
+   "title": "Unit 5 The Highest Mountain in the World (Writing)",
+   "unit": "The Brightest and Best",
+   "book_pages": [
+    10,
+    11
+   ],
+   "activity_printed_pages": [
+    10,
+    11
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "١-٦",
+   "title": "Across Cultures",
+   "unit": "The Brightest and Best",
+   "book_pages": [
+    12,
+    13
+   ],
+   "activity_printed_pages": [
+    12
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "١-٧",
+   "title": "Reading for Pleasure",
+   "unit": "The Brightest and Best",
+   "book_pages": [
+    14,
+    15
+   ],
+   "activity_printed_pages": [
+    13
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "٢-١",
+   "title": "Unit 1 House of Musical Drama (Reading)",
+   "unit": "Sources of Inspiration",
+   "book_pages": [
+    17,
+    18,
+    19
+   ],
+   "activity_printed_pages": [
+    16,
+    17
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "٢-٢",
+   "title": "Unit 2 Musical Genius (Grammar)",
+   "unit": "Sources of Inspiration",
+   "book_pages": [
+    20,
+    21
+   ],
+   "activity_printed_pages": [
+    18,
+    19
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "٢-٣",
+   "title": "Unit 3 A Jewel of a Ship (Vocabulary)",
+   "unit": "Sources of Inspiration",
+   "book_pages": [
+    22,
+    23
+   ],
+   "activity_printed_pages": [
+    20,
+    21
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "٢-٤",
+   "title": "Unit 4 Couch Potatoes (Listening and Speaking)",
+   "unit": "Sources of Inspiration",
+   "book_pages": [
+    24,
+    25
+   ],
+   "activity_printed_pages": [
+    22,
+    23
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "٢-٥",
+   "title": "Unit 5 Great Stories (Writing)",
+   "unit": "Sources of Inspiration",
+   "book_pages": [
+    26,
+    27
+   ],
+   "activity_printed_pages": [
+    24,
+    25
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "٢-٦",
+   "title": "Across Cultures",
+   "unit": "Sources of Inspiration",
+   "book_pages": [
+    28,
+    29
+   ],
+   "activity_printed_pages": [
+    26
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "٢-٧",
+   "title": "Reading for Pleasure",
+   "unit": "Sources of Inspiration",
+   "book_pages": [
+    30,
+    31
+   ],
+   "activity_printed_pages": [
+    27
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "٣-١",
+   "title": "Unit 1 No Man Is An Island (Reading)",
+   "unit": "Connections",
+   "book_pages": [
+    33,
+    34,
+    35
+   ],
+   "activity_printed_pages": [
+    30,
+    31
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "٣-٢",
+   "title": "Unit 2 Social Networking (Grammar)",
+   "unit": "Connections",
+   "book_pages": [
+    36,
+    37
+   ],
+   "activity_printed_pages": [
+    32,
+    33
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "٣-٣",
+   "title": "Unit 3 Remembering and Forgetting (Vocabulary)",
+   "unit": "Connections",
+   "book_pages": [
+    38,
+    39
+   ],
+   "activity_printed_pages": [
+    34,
+    35
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "٣-٤",
+   "title": "Unit 4 Dramatic Connections (Listening and Speaking)",
+   "unit": "Connections",
+   "book_pages": [
+    40,
+    41
+   ],
+   "activity_printed_pages": [
+    36,
+    37
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "٣-٥",
+   "title": "Unit 5 Volunteers (Writing)",
+   "unit": "Connections",
+   "book_pages": [
+    42,
+    43
+   ],
+   "activity_printed_pages": [
+    38,
+    39
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "٣-٦",
+   "title": "Across Cultures",
+   "unit": "Connections",
+   "book_pages": [
+    44,
+    45
+   ],
+   "activity_printed_pages": [
+    40
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "٣-٧",
+   "title": "Reading for Pleasure",
+   "unit": "Connections",
+   "book_pages": [
+    46,
+    47
+   ],
+   "activity_printed_pages": [
+    41
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "٤-١",
+   "title": "Unit 1 Life Changes (Reading)",
+   "unit": "Beginnings and Endings",
+   "book_pages": [
+    49,
+    50,
+    51
+   ],
+   "activity_printed_pages": [
+    44,
+    45
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "٤-٢",
+   "title": "Unit 2 Are You Old Enough? (Grammar)",
+   "unit": "Beginnings and Endings",
+   "book_pages": [
+    52,
+    53
+   ],
+   "activity_printed_pages": [
+    46,
+    47
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "٤-٣",
+   "title": "Unit 3 Tying the Knot (Vocabulary)",
+   "unit": "Beginnings and Endings",
+   "book_pages": [
+    54,
+    55
+   ],
+   "activity_printed_pages": [
+    48,
+    49
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "٤-٤",
+   "title": "Unit 4 New Year (Listening and Speaking)",
+   "unit": "Beginnings and Endings",
+   "book_pages": [
+    56,
+    57
+   ],
+   "activity_printed_pages": [
+    50,
+    51
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "٤-٥",
+   "title": "Unit 5 Fantastic Festivals (Writing)",
+   "unit": "Beginnings and Endings",
+   "book_pages": [
+    58,
+    59
+   ],
+   "activity_printed_pages": [
+    52,
+    53
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "٤-٦",
+   "title": "Across Cultures",
+   "unit": "Beginnings and Endings",
+   "book_pages": [
+    60,
+    61
+   ],
+   "activity_printed_pages": [
+    54
+   ],
+   "guide_pages": []
+  },
+  {
+   "code": "٤-٧",
+   "title": "Reading for Pleasure",
+   "unit": "Beginnings and Endings",
+   "book_pages": [
+    62,
+    63
+   ],
+   "activity_printed_pages": [
+    55
+   ],
+   "guide_pages": []
+  }
+ ]
+}
