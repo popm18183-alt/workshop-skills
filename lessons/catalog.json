@@ -365,6 +365,17 @@
    "guide": true
   },
   {
+   "key": "sci-env-11-2",
+   "subject": "العلوم البيئية",
+   "grade": 11,
+   "semester": 2,
+   "title": "العلوم البيئية، الصف الحادي عشر، الفصل الدراسي الثاني",
+   "folder": "lessons/sci-env-11-2",
+   "lessons": 9,
+   "activity": true,
+   "guide": true
+  },
+  {
    "key": "watani-11",
    "subject": "هذا وطني (الدراسات الاجتماعية)",
    "grade": 11,

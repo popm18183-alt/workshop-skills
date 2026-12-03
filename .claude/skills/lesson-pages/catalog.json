@@ -403,6 +403,19 @@
    "tested": "٢٠٢٦-١١-٢٧: ١٠ موضوعات بكتاب الطالب وكتاب التجارب والأنشطة؛ دليل المعلم للوحدتين ١ و٢ فقط؛ تحقّق التقطيع بالنظر بلا تنبيهات."
   },
   {
+   "key": "sci-env-11-2",
+   "subject": "العلوم البيئية",
+   "grade": 11,
+   "semester": 2,
+   "source": "بوابة وزارة التربية والتعليم + أفدني",
+   "student": "https://home.moe.gov.om/files/manaheg/ict-g11-cls11-student-science-environment-p2.pdf",
+   "activity": "https://home.moe.gov.om/files/manaheg/ict-g11-cls11-environmentsciences-practical-experiments-activities-s2-book.pdf",
+   "guide": "https://om.afedne.com/library/file/4588",
+   "index": "indexes/sci-env-11-2.json",
+   "lessons": "lessons/sci-env-11-2",
+   "tested": "٢٠٢٦-١٢-٠٣: ٩ دروس، صفحات الكتب الثلاثة تحقّقت؛ الأنشطة والاستقصاءات وُزّعت بحسب موضوعها."
+  },
+  {
    "key": "english-10-1",
    "subject": "اللغة الإنجليزية",
    "grade": 10,
