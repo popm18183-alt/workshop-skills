@@ -629,6 +629,17 @@
    "guide": true
   },
   {
+   "key": "watani-12-2",
+   "subject": "هذا وطني (الدراسات الاجتماعية)",
+   "grade": 12,
+   "semester": 2,
+   "title": "هذا وطني (الدراسات الاجتماعية)، الصف الثاني عشر، الفصل الدراسي الثاني",
+   "folder": "lessons/watani-12-2",
+   "lessons": 6,
+   "activity": false,
+   "guide": true
+  },
+  {
    "key": "world-12",
    "subject": "العالم من حولي",
    "grade": 12,
@@ -636,6 +647,17 @@
    "title": "العالم من حولي، الصف الثاني عشر، الفصل الدراسي الأول",
    "folder": "lessons/world-12",
    "lessons": 9,
+   "activity": false,
+   "guide": true
+  },
+  {
+   "key": "world-12-2",
+   "subject": "العالم من حولي",
+   "grade": 12,
+   "semester": 2,
+   "title": "العالم من حولي، الصف الثاني عشر، الفصل الدراسي الثاني",
+   "folder": "lessons/world-12-2",
+   "lessons": 10,
    "activity": false,
    "guide": true
   }
