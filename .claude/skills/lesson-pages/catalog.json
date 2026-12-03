@@ -286,6 +286,19 @@
    "tested": "٢٠٢٦-١١-٢٧: ١٣ موضوعاً بكتاب الطالب وكتاب التجارب والأنشطة ودليل المعلم؛ تحقّق التقطيع بالنظر بلا تنبيهات. البوابة تُدرج هذا الكتاب تحت «الأحياء» خطأً."
   },
   {
+   "key": "sci12-12-2",
+   "subject": "العلوم البيئية",
+   "grade": 12,
+   "semester": 2,
+   "source": "بوابة وزارة التربية والتعليم + أفدني",
+   "student": "https://om.afedne.com/library/file/6469",
+   "activity": "https://home.moe.gov.om/files/manaheg/ict-g12-cls12-sciact-p2.pdf",
+   "guide": "https://om.afedne.com/library/file/6470",
+   "index": "indexes/sci12-12-2.json",
+   "lessons": "lessons/sci12-12-2",
+   "tested": "٢٠٢٦-١٢-٠٣: ١٣ درساً، صفحات الكتب الثلاثة تحقّقت بالنظر؛ الأنشطة والاستقصاءات وُزّعت بحسب موضوعها."
+  },
+  {
    "key": "phys-12-1",
    "subject": "الفيزياء",
    "grade": 12,

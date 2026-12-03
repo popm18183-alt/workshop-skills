@@ -585,6 +585,17 @@
    "guide": true
   },
   {
+   "key": "sci12-12-2",
+   "subject": "العلوم البيئية",
+   "grade": 12,
+   "semester": 2,
+   "title": "العلوم البيئية، الصف الثاني عشر، الفصل الدراسي الثاني (منهج سلطنة عُمان، سلسلة كامبريدج)",
+   "folder": "lessons/sci12-12-2",
+   "lessons": 13,
+   "activity": true,
+   "guide": true
+  },
+  {
    "key": "watani-12",
    "subject": "هذا وطني (الدراسات الاجتماعية)",
    "grade": 12,
