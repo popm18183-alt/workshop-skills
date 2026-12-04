@@ -39,6 +39,19 @@
    "tested": "٢٠٢٦-١٢-٠٣: أُضيف دليل المعلّم (أفدني) وأُعيد تقطيع الدروس الـ١٩؛ تحقّق التقطيع بالنظر"
   },
   {
+   "key": "math-10-2",
+   "subject": "الرياضيات",
+   "grade": 10,
+   "semester": 2,
+   "source": "بوابة وزارة التربية والتعليم + أفدني",
+   "student": "https://home.moe.gov.om/files/manaheg/ict-g10-cls10-math-sb-p2.pdf",
+   "activity": "https://home.moe.gov.om/files/manaheg/ict-g10-cls10-math-ab-p2.pdf",
+   "guide": "https://om.afedne.com/library/file/332",
+   "index": "indexes/math-10-2.json",
+   "lessons": "lessons/math-10-2",
+   "tested": "مختبر: صور أول صفحة من دروس عيّنة في الكتب الثلاثة"
+  },
+  {
    "key": "math-adv-11-1",
    "subject": "الرياضيات المتقدمة",
    "grade": 11,
@@ -637,7 +650,7 @@
    "tested": "٢٠٢٦-١٢-٠٣: نُزِّل كتاب الطالب ودليل المعلّم (للسنة كاملة) وقُطِّعت الدروس الـ١١؛ لا كتاب نشاط؛ الدليل بلا درس ٤-٣؛ تحقّق التقطيع بالنظر"
   },
   {
-   "key": "watani-11",
+   "key": "watani-11-1",
    "subject": "هذا وطني (الدراسات الاجتماعية)",
    "grade": 11,
    "semester": 1,
@@ -645,8 +658,8 @@
    "student": "https://home.moe.gov.om/files/manaheg/ict-g11-cls11-watani.pdf",
    "activity": null,
    "guide": "https://om.afedne.com/library/file/2060",
-   "index": "indexes/watani-11.json",
-   "lessons": "lessons/watani-11",
+   "index": "indexes/watani-11-1.json",
+   "lessons": "lessons/watani-11-1",
    "tested": "٢٠٢٦-١١-٢٧: ٧ دروس (الفصل الأول من كتاب السنة) بكتاب الطالب ودليل المعلم؛ تحقّق التقطيع بالنظر بلا تنبيهات."
   },
   {
@@ -702,7 +715,7 @@
    "tested": "٢٠٢٦-١١-٢٧: ١٦ درساً (كتاب السنة) بكتاب الطالب ودليل المعلم؛ تحقّق التقطيع بالنظر بلا تنبيهات."
   },
   {
-   "key": "world-12",
+   "key": "world-12-1",
    "subject": "العالم من حولي",
    "grade": 12,
    "semester": 1,
@@ -710,8 +723,8 @@
    "student": "https://home.moe.gov.om/files/manaheg/ict-g12-cls12-alaalm-hawli.pdf",
    "activity": null,
    "guide": "https://om.afedne.com/library/file/385",
-   "index": "indexes/world-12.json",
-   "lessons": "lessons/world-12",
+   "index": "indexes/world-12-1.json",
+   "lessons": "lessons/world-12-1",
    "tested": "٢٠٢٦-١١-٢٧: ٩ موضوعات (الفصل الأول من كتاب السنة) بكتاب الطالب ودليل المعلم؛ تحقّق التقطيع بالنظر بلا تنبيهات."
   },
   {
@@ -728,7 +741,7 @@
    "tested": "مختبر: صور أول صفحة من ٤-١ إلى ٦-٣ في الكتاب والدليل"
   },
   {
-   "key": "watani-12",
+   "key": "watani-12-1",
    "subject": "هذا وطني (الدراسات الاجتماعية)",
    "grade": 12,
    "semester": 1,
@@ -736,8 +749,8 @@
    "student": "https://home.moe.gov.om/files/manaheg/ict-g12-cls12-watani.pdf",
    "activity": null,
    "guide": "https://om.afedne.com/library/file/360",
-   "index": "indexes/watani-12.json",
-   "lessons": "lessons/watani-12",
+   "index": "indexes/watani-12-1.json",
+   "lessons": "lessons/watani-12-1",
    "tested": "٢٠٢٦-١١-٢٧: ٦ دروس (الفصل الأول من كتاب السنة) بكتاب الطالب ودليل المعلم؛ تحقّق التقطيع بالنظر بلا تنبيهات."
   },
   {

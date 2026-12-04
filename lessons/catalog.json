@@ -135,7 +135,7 @@
   },
   {
    "key": "math-10-2",
-   "subject": "math",
+   "subject": "الرياضيات",
    "grade": 10,
    "semester": 2,
    "title": "الرياضيات، الصف العاشر، الفصل الدراسي الثاني (منهج سلطنة عُمان، سلسلة كامبريدج)",
@@ -420,12 +420,12 @@
    "guide": true
   },
   {
-   "key": "watani-11",
+   "key": "watani-11-1",
    "subject": "هذا وطني (الدراسات الاجتماعية)",
    "grade": 11,
    "semester": 1,
    "title": "هذا وطني (الدراسات الاجتماعية)، الصف الحادي عشر، الفصل الدراسي الأول",
-   "folder": "lessons/watani-11",
+   "folder": "lessons/watani-11-1",
    "lessons": 7,
    "activity": false,
    "guide": true
@@ -651,12 +651,12 @@
    "guide": true
   },
   {
-   "key": "watani-12",
+   "key": "watani-12-1",
    "subject": "هذا وطني (الدراسات الاجتماعية)",
    "grade": 12,
    "semester": 1,
    "title": "هذا وطني (الدراسات الاجتماعية)، الصف الثاني عشر، الفصل الدراسي الأول",
-   "folder": "lessons/watani-12",
+   "folder": "lessons/watani-12-1",
    "lessons": 6,
    "activity": false,
    "guide": true
@@ -673,12 +673,12 @@
    "guide": true
   },
   {
-   "key": "world-12",
+   "key": "world-12-1",
    "subject": "العالم من حولي",
    "grade": 12,
    "semester": 1,
    "title": "العالم من حولي، الصف الثاني عشر، الفصل الدراسي الأول",
-   "folder": "lessons/world-12",
+   "folder": "lessons/world-12-1",
    "lessons": 9,
    "activity": false,
    "guide": true
